@@ -1,5 +1,5 @@
 <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, user-scalable=yes, viewport-fit=cover">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Damage Calculator - Loomian Legacy</title>
     <meta name="description" content="The premier Loomian Legacy Damage Calculator. A must-have tool for competitive Loomian Legacy battling.">
     <meta name="keywords" content="Loomian Legacy, Loomian Legacy Damage Calculator, Loomian Legacy Damage Calc, Loomian Legacy PvP, LL Damage Calculator, LL Damage Calc, Damage Calculator, Swoldex">
@@ -10,6 +10,8 @@
 <script type="text/javascript" src="vendor/pako.min.js"></script>
 
 <body onpagehide="saveCookie()">
+    
+<div id="calcZoomControls" aria-label="Calculator zoom controls"><button type="button" id="calcZoomOut" aria-label="Zoom out">−</button><span id="calcZoomValue">100%</span><button type="button" id="calcZoomIn" aria-label="Zoom in">+</button><button type="button" id="calcZoomReset">Reset</button></div>
     <h1 id="title">Loomian Legacy Damage Calculator</h1>
     <div class="wrap">
         <div class="results">
@@ -1731,4 +1733,15 @@
             minimumResultsForSearch: 0
         });
     });
+</script>
+
+<script>
+(function(){
+ let level=100; const min=50,max=150,step=10;
+ const value=document.getElementById('calcZoomValue');
+ function apply(){document.body.style.zoom=(level/100);value.textContent=level+'%';}
+ document.getElementById('calcZoomIn').addEventListener('click',()=>{level=Math.min(max,level+step);apply()});
+ document.getElementById('calcZoomOut').addEventListener('click',()=>{level=Math.max(min,level-step);apply()});
+ document.getElementById('calcZoomReset').addEventListener('click',()=>{level=100;apply()});
+})();
 </script>
