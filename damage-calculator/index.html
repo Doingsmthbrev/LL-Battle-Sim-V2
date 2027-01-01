@@ -992,19 +992,19 @@
                         <div class="left">
                             <input type="checkbox" class="hiddenToUser" id="exportL" onchange="update()">
                             <label class="exportlbl rest" for="exportL">Export</label>
-<button type="button" class="backup-set-btn" onclick="uploadSetToBackup('loomian1')">Upload to backup</button>
+<input class="backup-set-name" id="backupNameL" type="text" maxlength="100" placeholder="Name this backup"><button type="button" class="backup-set-btn" onclick="uploadSetToBackup('loomian1','backupNameL')">Backup Loomian Set</button>
                         </div>
         
                         <div class="right">
                             <input type="checkbox" class="hiddenToUser" id="exportR" onchange="update()">
                             <label class="exportlbl rest" for="exportR">Export</label>
-<button type="button" class="backup-set-btn" onclick="uploadSetToBackup('loomian2')">Upload to backup</button>
+<input class="backup-set-name" id="backupNameR" type="text" maxlength="100" placeholder="Name this backup"><button type="button" class="backup-set-btn" onclick="uploadSetToBackup('loomian2','backupNameR')">Backup Loomian Set</button>
                         </div>
                     </div> 
                 </div>
 
                 <hr>
-                <legend align="center">Import / Export</legend>
+                <legend align="center">Import / Export</legend><div class="backup-recall-panel"><label for="backupSetSelect"><strong>Recall backup Loomian set</strong></label><div class="backup-recall-controls"><select id="backupSetSelect"><option value="">Loading saved backups...</option></select><button type="button" id="recallBackupSet" class="backup-set-btn">Recall Set</button><button type="button" id="refreshBackupSets" class="backup-set-btn">Refresh</button></div><small id="backupSetStatus" aria-live="polite">Your named backups appear here.</small></div>
                 <div class="bott">
                     <a href="https://dorogo.app/">You can make sets here</a>
                 </div>
