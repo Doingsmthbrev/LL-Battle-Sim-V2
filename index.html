@@ -773,6 +773,7 @@ foeTeam=makeAI();foeBattlePicks=foeTeam.slice(0,5).map(x=>x.id);renderFoePreview
 renderRoster();renderTeam();renderDex();refreshProfiles();renderSaved();
 ["speedSearch","speedNature","speedLevel","speedUP","speedTP"].forEach(id=>$(id).addEventListener(id==="speedSearch"?"input":"change",renderSpeedTiers));
 renderSpeedTiers();
+const legacyMecha=aiProfiles.some(p=>p.isMecha19);if(legacyMecha){aiProfiles=aiProfiles.filter(p=>!p.isMecha19);if(!aiProfiles.some(p=>p.id===selectedProfileId))selectedProfileId=aiProfiles[0]?.id||"";saveProfiles();}
 refreshProfiles();$("mecha19Output").innerHTML=mecha19Report();
 document.querySelectorAll("[data-ai-panel]").forEach(b=>b.addEventListener("click",()=>setAITrainerPanel(b.dataset.aiPanel)));
 $("mecha19Analyze").onclick=()=>{$("mecha19Output").innerHTML=mecha19Report()};$("mecha19ApplyTP").onclick=mecha19ApplyTP;$("mecha19BuildTeam").onclick=mecha19BuildForProfile;$("mecha19Challenge").onclick=mecha19Challenge;
