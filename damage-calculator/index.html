@@ -1030,6 +1030,152 @@
 
             </fieldset>
 
+        <div class="breakpoint">
+
+                    <fieldset>
+
+                        <legend align="center" style="font-size: 1.5em; font-weight: bold;">
+
+                            Energy Breakpoint Calculator
+
+                        </legend>
+
+                        <div>
+
+                            <label style="width: 240px;" align="right" class="divAlign">Type: </label>
+
+                            <select class="moveSelect" id="bpType" onchange="loadMoves()"></select>
+
+                         </div>
+
+                        <div>
+
+                            <label style="width: 240px;" align="right" class="divAlign">Ability: </label>
+
+                            <select class="moveSelect" id="abilityBPDropdown" onchange="loadMoves()">
+
+                                <option>None</option>
+
+                            </select>
+
+                        </div>
+
+        
+
+                        <div>
+
+                            <label style="width: 240px;" align="right" class="divAlign">Item: </label>
+
+                            <select class="moveSelect" id="itemBP" onchange="loadMoves()">
+
+                                 <option>None</option>
+
+                            </select>
+
+                         </div>
+
+                         <div align="center" style="padding-top: 1px;">
+
+                            <input type="checkbox" class="hiddenToUser" id="motivational3" onchange="loadMoves()">
+
+                            <label class="radiolbl fieldlbl entered" for="motivational3">Ally Has Motivational</label>
+
+                        </div>
+
+                        <div align="center" style="padding-top: 1px;">
+
+                            <input type="checkbox" class="hiddenToUser" id="coerce3" onchange="loadMoves()">
+
+                            <label class="radiolbl fieldlbl entered" for="coerce3">Enemy Has Reign</label>
+
+                        </div>
+
+                        <table>
+
+                            <thead>
+
+                                <span style="padding-right: 95px; padding-left: 120px;">Move:</span>
+
+                                <span style="padding-right: 15px">Cost:</span>
+
+                                <span style="padding-right: 10px"># of Uses:</span>
+
+                                <span>Breakpoint:</span>
+
+                            </thead>
+
+                        </table>    
+
+                        <div style="padding-left:120px">
+
+                            <select class="moveSelect" id="moveBPDropdown" onchange="loadMoves()">
+
+                            </select>
+
+                            <input id="moveBPEnergy" value="0" readonly>
+
+                            <input class="moveslbl" id="moveBPTimes" value=1 type=number min=0 max=999
+
+                                onkeyup="this.value = restrict(this.value, this.min, this.max)"
+
+                                onchange="loadMoves()">
+
+                            <span id="moveBPResult">300</span>
+
+                        </div>
+
+                        <div style="padding-left:120px">
+
+                            <select class="moveSelect" id="moveBPDropdown2" onchange="loadMoves()">
+
+                            </select>
+
+                            <input id="moveBPEnergy2" value="0" readonly>
+
+                            <input class="moveslbl" id="moveBPTimes2" value=0 type=number min=0 max=999
+
+                                onkeyup="this.value = restrict(this.value, this.min, this.max)"
+
+                                onchange="loadMoves()">
+
+                        </div>
+
+                        <div style="padding-left:120px">
+
+                            <select class="moveSelect" id="moveBPDropdown3" onchange="loadMoves()">
+
+                            </select>
+
+                            <input id="moveBPEnergy3" value="0" readonly>
+
+                            <input class="moveslbl" id="moveBPTimes3" value=0 type=number min=0 max=999
+
+                                onkeyup="this.value = restrict(this.value, this.min, this.max)"
+
+                                onchange="loadMoves()">
+
+                        </div>
+
+                        <div style="padding-left:120px">
+
+                            <select class="moveSelect" id="moveBPDropdown4" onchange="loadMoves()">
+
+                            </select>
+
+                            <input id="moveBPEnergy4" value="0" readonly>
+
+                            <input class="moveslbl" id="moveBPTimes4" value=0 type=number min=0 max=999
+
+                                onkeyup="this.value = restrict(this.value, this.min, this.max)"
+
+                                onchange="loadMoves()">
+
+                        </div>
+
+                    </fieldset>
+
+                </div>
+
         </div>
         <div class="panel loomian-info">
             <fieldset id="loomian2">
@@ -1612,79 +1758,7 @@
 
         </div>
           
-        <div class="breakpoint">
-            <fieldset>
-                <legend align="center" style="font-size: 1.5em; font-weight: bold;">
-                    Energy Breakpoint Calculator
-                </legend>
-                <div>
-                    <label style="width: 240px;" align="right" class="divAlign">Type: </label>
-                    <select class="moveSelect" id="bpType" onchange="loadMoves()"></select>
-                 </div>
-                <div>
-                    <label style="width: 240px;" align="right" class="divAlign">Ability: </label>
-                    <select class="moveSelect" id="abilityBPDropdown" onchange="loadMoves()">
-                        <option>None</option>
-                    </select>
-                </div>
-
-                <div>
-                    <label style="width: 240px;" align="right" class="divAlign">Item: </label>
-                    <select class="moveSelect" id="itemBP" onchange="loadMoves()">
-                         <option>None</option>
-                    </select>
-                 </div>
-                 <div align="center" style="padding-top: 1px;">
-                    <input type="checkbox" class="hiddenToUser" id="motivational3" onchange="loadMoves()">
-                    <label class="radiolbl fieldlbl entered" for="motivational3">Ally Has Motivational</label>
-                </div>
-                <div align="center" style="padding-top: 1px;">
-                    <input type="checkbox" class="hiddenToUser" id="coerce3" onchange="loadMoves()">
-                    <label class="radiolbl fieldlbl entered" for="coerce3">Enemy Has Reign</label>
-                </div>
-                <table>
-                    <thead>
-                        <span style="padding-right: 95px; padding-left: 120px;">Move:</span>
-                        <span style="padding-right: 15px">Cost:</span>
-                        <span style="padding-right: 10px"># of Uses:</span>
-                        <span>Breakpoint:</span>
-                    </thead>
-                </table>    
-                <div style="padding-left:120px">
-                    <select class="moveSelect" id="moveBPDropdown" onchange="loadMoves()">
-                    </select>
-                    <input id="moveBPEnergy" value="0" readonly>
-                    <input class="moveslbl" id="moveBPTimes" value=1 type=number min=0 max=999
-                        onkeyup="this.value = restrict(this.value, this.min, this.max)"
-                        onchange="loadMoves()">
-                    <span id="moveBPResult">300</span>
-                </div>
-                <div style="padding-left:120px">
-                    <select class="moveSelect" id="moveBPDropdown2" onchange="loadMoves()">
-                    </select>
-                    <input id="moveBPEnergy2" value="0" readonly>
-                    <input class="moveslbl" id="moveBPTimes2" value=0 type=number min=0 max=999
-                        onkeyup="this.value = restrict(this.value, this.min, this.max)"
-                        onchange="loadMoves()">
-                </div>
-                <div style="padding-left:120px">
-                    <select class="moveSelect" id="moveBPDropdown3" onchange="loadMoves()">
-                    </select>
-                    <input id="moveBPEnergy3" value="0" readonly>
-                    <input class="moveslbl" id="moveBPTimes3" value=0 type=number min=0 max=999
-                        onkeyup="this.value = restrict(this.value, this.min, this.max)"
-                        onchange="loadMoves()">
-                </div>
-                <div style="padding-left:120px">
-                    <select class="moveSelect" id="moveBPDropdown4" onchange="loadMoves()">
-                    </select>
-                    <input id="moveBPEnergy4" value="0" readonly>
-                    <input class="moveslbl" id="moveBPTimes4" value=0 type=number min=0 max=999
-                        onkeyup="this.value = restrict(this.value, this.min, this.max)"
-                        onchange="loadMoves()">
-                </div>
-            </fieldset>
-        </div>   
+        
     </div>
 
     <div class="contributors">
