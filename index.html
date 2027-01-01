@@ -61,7 +61,7 @@ button.primary,.primary,.tab.active,button:hover{background:#fff2b8!important;co
 .hp{background:#e5e5e5!important}.stats span{background:#f4f4f4!important;color:#050505!important}.move.battle-move,.battle-action{background:#fff!important;color:#050505!important;border:1px solid #bbb!important}
 .energy-bar{height:9px;background:#e5e5e5;border-radius:8px;overflow:hidden;margin:8px 0}.energy-bar i{display:block;height:100%;background:#d7b94e}
 .team-mon small,.foe-mon small,.mon small{color:#202020!important}
-</style>
+\n.type-pill{font-weight:700;border-color:#888!important;color:#111!important}.type-fire{background:#ffe1d6!important}.type-water{background:#dcecff!important}.type-plant{background:#e1f3d9!important}.type-electric{background:#fff3b8!important}.type-earth{background:#eadcc8!important}.type-air{background:#e7e9ff!important}.type-brawler{background:#f6dede!important}.type-mind{background:#eadfff!important}.type-dark{background:#dcdce5!important}.type-light{background:#fff8cf!important}.type-ice{background:#d9f5f5!important}.type-bug{background:#edf2c9!important}.type-toxic{background:#e8d8f2!important}.type-metal{background:#e4e7eb!important}.type-ancient{background:#f2e1c5!important}.type-spirit{background:#e8def7!important}.type-simple{background:#ededed!important}\n</style>
 </head>
 <body>
 <header><div><h1>RORIA <span>SHOWDOWN</span></h1><div class="sub">Loomian Legacy · browser battle lab · no animations</div></div>
@@ -214,7 +214,7 @@ function renderLoadout(id){
  </details>`;
 }
 const $=id=>document.getElementById(id);
-function typePills(x){return x.types.map(t=>`<span class="pill">${t}</span>`).join("")}
+function typePills(x){return x.types.map(t=>`<span class="pill type-pill type-${String(t).toLowerCase()}">${t}</span>`).join("")}
 function renderRoster(){
  let q=$("search").value.trim().toLowerCase(),t=$("typeFilter").value;
  let rows=roster.filter(x=>!x.isEmpty&&(x.name.toLowerCase().includes(q)||String(x.id).includes(q))&&(!t||x.types.includes(t))&&!chosen.includes(x.id)&&!foeTeam.some(f=>f.id===x.id)).slice(0,24);
