@@ -842,9 +842,9 @@ function startProfileTraining(){
  selectedProfileId=p.id;trainingMode=true;trainingSide=$("trainingLearnSide").value==="foe"?"foe":"you";
  trainingSessionName=$("trainingSessionNameInput").value.trim()||p.name+" · Session "+((p.trainingSessions||[]).length+1);
  trainingSessionId="session"+Date.now();trainingHistory=[];pendingTrainingActions={you:null,foe:null};
- const makeSide=(ids,profileSide)=>ids.map(id=>{const m=p.team.find(x=>x.id===id);if(profileSide&&m)return makeMon(id,profileSide==="you"?"you":"foe",m);const src=roster[id-1];return makeMon(id,profileSide==="you"?"you":"foe",aiLoadout(src,$("difficulty").value))});
+ const makeSide=(ids,sideName,isAgent)=>ids.map(id=>{const m=isAgent?p.team.find(x=>x.id===id):null;const src=roster[id-1];return makeMon(id,sideName,m||aiLoadout(src,$("difficulty").value))});
  const leftIsAgent=trainingSide==="you",leftIds=trainingLeftPicks.slice(),rightIds=trainingRightPicks.slice();
- myTeam=makeSide(leftIds,leftIsAgent?"you":null);foeTeam=makeSide(rightIds,!leftIsAgent?"foe":null);
+ myTeam=makeSide(leftIds,"you",leftIsAgent);foeTeam=makeSide(rightIds,"foe",!leftIsAgent);
  active=0;foeActive=0;turn=0;over=false;guarded=false;$("log").innerHTML="";
  p.trainingSessions??=[];p.trainingSessions.push({id:trainingSessionId,name:trainingSessionName,side:trainingSide,startedAt:Date.now(),turns:0,decisions:[]});saveProfiles();
  const battle=$("battle");$("trainingBattleMount").appendChild(battle);battle.classList.remove("hidden");
