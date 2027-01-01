@@ -135,6 +135,58 @@ nav::-webkit-scrollbar-thumb { background: #c8b15f; border-radius: 8px; }
 #updatePatchnotes .catalog-row{margin:10px 0;padding:16px}
 #updatePatchnotes .catalog-row h3{font-size:15px}
 
+
+/* Team Builder polish */
+#team{display:grid;gap:18px}
+#team>.row{align-items:center;padding:4px 2px}
+#team>.row h2{margin:0 0 5px;font-size:clamp(21px,3vw,28px);letter-spacing:-.025em}
+#team>.row #count,#team #teamStatus,#team #foePickStatus{
+ display:inline-flex;align-items:center;justify-content:center;gap:6px;
+ padding:8px 12px;border:1px solid #d8bd5c;border-radius:999px;
+ background:#fff7d6!important;color:#493900!important;font-size:13px;font-weight:800;
+ white-space:nowrap
+}
+#team>.card{padding:clamp(14px,2.4vw,22px);border:1px solid #dedede;border-radius:16px}
+#team>.card>.row{gap:12px;align-items:center;margin-bottom:14px}
+#team>.card h3{margin:0 0 5px;font-size:17px;letter-spacing:-.01em}
+#team .teamgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px}
+#team .team-mon,#team .foe-mon{
+ position:relative;display:flex;flex-direction:column;gap:7px;
+ min-width:0;padding:14px;border:1px solid #dedede;border-radius:13px;
+ background:linear-gradient(150deg,#fff,#f8f8f8)!important;
+ box-shadow:0 2px 8px rgba(20,30,40,.045)
+}
+#team .team-mon.battle-picked{border:2px solid #b89b32;background:linear-gradient(150deg,#fffdf3,#fff8dc)!important;padding:13px}
+#team .team-mon strong,#team .foe-mon strong{font-size:15px;line-height:1.3}
+#team .team-actions{gap:7px;margin:4px 0 0}
+#team .team-actions button{flex:1 1 auto;min-height:36px;border-radius:9px;font-size:12px}
+#team .selection-card{border:1px solid #d9d9d9;background:#fafafa!important}
+#team .selection-card>.controls{display:grid;grid-template-columns:minmax(180px,2fr) minmax(120px,1fr) minmax(145px,1fr) auto;gap:9px;align-items:center}
+#team .selection-card>.controls input,#team .selection-card>.controls select{width:100%;min-width:0;border-radius:10px;padding:11px 12px}
+#team #start{white-space:nowrap;border-radius:10px;font-weight:800}
+#team #selectionHint{margin:10px 0 12px;padding:10px 12px;border-left:3px solid #d5b84c;background:#fff9e4;border-radius:0 8px 8px 0}
+#team #roster{gap:11px}
+#saved .card{border:1px solid #dedede;border-radius:16px}
+#saved #savedDraftSlots{margin:14px 0}
+#saved #savedDraftSlots:empty{min-height:72px;border:1px dashed #c9c9c9;border-radius:12px;background:#fafafa}
+#saved #savedDraftSlots .team-mon{border-radius:12px}
+#saved #saveDraftTeam{font-weight:800}
+@media(max-width:700px){
+ #team>.row{align-items:flex-start;flex-direction:column}
+ #team>.row>div:last-child{align-self:flex-start}
+ #team>.card>.row{align-items:flex-start;flex-direction:column}
+ #team .selection-card>.controls{grid-template-columns:1fr 1fr}
+ #team .selection-card>.controls input{grid-column:1/-1}
+ #team #start{grid-column:1/-1;width:100%}
+ #team .teamgrid{grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr))}
+}
+@media(max-width:420px){
+ #team .selection-card>.controls{grid-template-columns:1fr}
+ #team .selection-card>.controls input,#team #start{grid-column:auto}
+ #team .teamgrid{grid-template-columns:1fr}
+ #team #teamStatus,#team #foePickStatus{align-self:flex-start}
+}
+
 </style>
 </head>
 <body>
