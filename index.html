@@ -300,10 +300,15 @@ nav::-webkit-scrollbar-thumb { background: #c8b15f; border-radius: 8px; }
 <div class="controls speed-subtabs"><button type="button" id="speedModeTable" class="primary">Nature comparison</button><button type="button" id="speedModeRank">All natures</button><button type="button" id="speedModeFast">Nimble + Very Nimble</button><button type="button" id="speedModeSlow">Sluggish + Very Sluggish</button></div><div class="muted" id="speedTierMeta"></div><div class="card" style="margin-top:12px;overflow:auto" id="speedTierTable"></div><div id="speedRankCards" class="hidden" style="margin-top:12px"></div>
 </section>
 <section id="profiles" class="hidden"><div class="card"><h2>AI Profiles · Practice opponents</h2><div class="controls"><input id="profileName" placeholder="Profile name"><button id="createProfile" class="primary">Create profile</button><select id="profileSelect"></select><button id="useProfile">Use as opponent</button><button id="trainProfile" class="primary">Train this profile</button><button id="randomProfile">Randomise</button><button id="deleteProfile" class="danger">Delete</button></div><div class="controls"><input id="profileSearch" list="profileNames" placeholder="Search Loomian"><datalist id="profileNames"></datalist><button id="addProfileMon">Add Loomian</button></div><div id="profileTeam"></div></div>
-<div class="card" id="mecha19Card" style="margin-top:14px;border:2px solid #b89b32;background:linear-gradient(145deg,#fffdf2,#fff 70%)">
- <div class="row"><div><h2>MECHA19 · Final Mega Boss</h2><p class="muted">A master intelligence layer that reads the bundled Loomian, move, ability, item, type-chart and speed data, and can advise on teams and TP builds.</p></div><b class="tag">ULTIMATE TRAINER</b></div>
- <div class="controls"><button id="mecha19Analyze" class="primary">Analyze game data</button><button id="mecha19ApplyTP">Recommend / apply TP settings</button><button id="mecha19BuildTeam">Build recommended team</button><button id="mecha19Challenge" class="primary">Load Mecha19 as opponent</button></div>
- <div id="mecha19Output" class="catalog-row" aria-live="polite">Mecha19 is initializing its battle intelligence…</div>
+<div class="controls" style="margin-top:14px" role="tablist" aria-label="AI Trainer sections">
+ <button type="button" class="tab active" data-ai-panel="agents" aria-selected="true">AI Agents</button>
+ <button type="button" class="tab" data-ai-panel="mecha19" aria-selected="false">Mecha19 · Final Boss</button>
+</div>
+<div id="aiAgentsPanel" data-ai-content="agents"><div class="card" style="margin-top:10px"><div id="profileTeam"></div></div></div>
+<div id="mecha19Card" data-ai-content="mecha19" class="card hidden" style="margin-top:10px;border:2px solid #b89b32;background:linear-gradient(145deg,#fffdf2,#fff 70%)">
+ <div class="row"><div><h2>MECHA19 · Final Mega Boss</h2><p class="muted">A separate master intelligence that synthesizes the teams, training logs, learned tendencies and battle knowledge of every AI agent, alongside the full game browser.</p></div><b class="tag">ULTIMATE TRAINER</b></div>
+ <div class="controls"><button id="mecha19Analyze" class="primary">Analyze all agent knowledge</button><button id="mecha19ApplyTP">Suggest / apply TP settings</button><button id="mecha19BuildTeam">Build a team from learned data</button><button id="mecha19Challenge" class="primary">Challenge Mecha19</button></div>
+ <div id="mecha19Output" class="catalog-row" aria-live="polite">Mecha19 is gathering knowledge from all AI agents…</div>
 </div>
 </section><section id="coverage" class="hidden"><div class="card"><h2>Type Coverage Calculator</h2><p class="muted">Select up to four attacking types to find Loomians weak to those types. This tool works offline using the bundled type chart and Loomian roster.</p><div class="controls" id="coverageTypeInputs"></div><div class="controls"><label><input type="checkbox" id="coverageAll"> Weak to ALL selected types</label><button id="runCoverage" class="primary">Calculate coverage</button></div><div id="coverageResults"></div></div></section><section id="teamtools" class="hidden"><div class="card"><h2>Offline Team Tools</h2><p class="muted">Type chart, full-team defensive/offensive coverage, and move search using the bundled data. Individual Loomian learnsets are not verified, so the move searcher does not claim a move is learnable by a particular Loomian.</p><div class="controls"><button class="tab active" data-teamtool="coverage">Team Coverage</button><button class="tab" data-teamtool="chart">Type Chart</button><button class="tab" data-teamtool="moves">Moveset Search</button></div><div id="teamToolCoverage"><div class="row"><h3>Current team coverage</h3><button class="primary" id="analyzeTeamTools">Analyze current roster</button></div><div id="teamToolCoverageResults"></div></div><div id="teamToolChart" class="hidden"></div><div id="teamToolMoves" class="hidden"><h3>Move Search</h3><div class="controls"><input id="toolMoveSearch" placeholder="Search moves…" style="flex:1"><select id="toolMoveType"><option value="">All types</option></select><select id="toolMoveCategory"><option value="">All categories</option><option>Melee</option><option>Ranged</option><option>Status</option></select><input id="toolMovePower" type="number" min="0" placeholder="Min power" style="width:110px"></div><div class="muted" id="toolMoveMeta"></div><div id="toolMoveResults" class="grid"></div></div></div></section><section id="calculator" class="hidden">
 <div class="card">
@@ -615,59 +620,71 @@ let trainingMode=false;
 let aiProfiles=(()=>{try{return JSON.parse(localStorage.getItem("roria-ai-profiles")||"[]")}catch(e){return []}})();
 let selectedProfileId=aiProfiles[0]?.id||"";
 const profileStats=["hp","energy","attack","defense","rattack","rdefense","speed"];
+
+let mecha19Team=(()=>{try{return JSON.parse(localStorage.getItem("roria-mecha19-team")||"[]")}catch(e){return []}})();
+function mecha19Knowledge(){
+ const agents=aiProfiles.filter(p=>!p.isMecha19),monUse={},moveUse={},typeUse={},abilityUse={},itemUse={},natureUse={},tpTotals={},tpCounts={},learnedTurns=agents.reduce((n,p)=>n+(p.learning?.turns||0),0);
+ let logEntries=0;
+ for(const p of agents){
+  for(const m of p.team||[]){monUse[m.id]=(monUse[m.id]||0)+1;if(m.ability)abilityUse[m.ability]=(abilityUse[m.ability]||0)+1;if(m.item)itemUse[m.item]=(itemUse[m.item]||0)+1;if(m.speedNature)natureUse[m.speedNature]=(natureUse[m.speedNature]||0)+1;
+   for(const [key,value] of Object.entries(m.tps||{})){tpTotals[m.id]??={};tpCounts[m.id]??={};tpTotals[m.id][key]=(tpTotals[m.id][key]||0)+(Number(value)||0);tpCounts[m.id][key]=(tpCounts[m.id][key]||0)+1}
+   for(const name of m.moves||[])if(name)moveUse[name]=(moveUse[name]||0)+1;
+  }
+  for(const [name,value] of Object.entries(p.learning?.moveNames||{}))moveUse[name]=(moveUse[name]||0)+value;
+  for(const [name,value] of Object.entries(p.learning?.moveTypes||{}))typeUse[name]=(typeUse[name]||0)+value;
+  for(const entry of p.trainingLog||[]){logEntries++;const action=entry.action||{};if(action.kind==="move"&&action.move)moveUse[action.move]=(moveUse[action.move]||0)+1}
+ }
+ return {agents,monUse,moveUse,typeUse,abilityUse,itemUse,natureUse,tpTotals,tpCounts,learnedTurns,logEntries};
+}
 function mecha19BuildTeamData(){
- const pool=roster.filter(x=>!x.isEmpty&&x.baseStats&&x.types?.length);
- const picked=[],covered=new Set();
+ const k=mecha19Knowledge(),pool=roster.filter(x=>!x.isEmpty&&x.baseStats&&x.types?.length),picked=[],covered=new Set();
  while(picked.length<7&&pool.length){
   let best=null,bestScore=-Infinity;
-  for(const mon of pool){
-   const st=mon.baseStats,total=profileStats.reduce((n,k)=>n+(Number(st[k])||0),0);
-   const fresh=mon.types.filter(t=>!covered.has(t)).length;
-   const score=total+fresh*34+(mon.verified?8:0);
-   if(score>bestScore){best=mon;bestScore=score}
-  }
-  if(!best)break;
-  picked.push(best);best.types.forEach(t=>covered.add(t));pool.splice(pool.indexOf(best),1);
+  for(const mon of pool){const st=mon.baseStats,total=profileStats.reduce((n,key)=>n+(Number(st[key])||0),0),fresh=mon.types.filter(t=>!covered.has(t)).length;const score=total+fresh*32+(mon.verified?8:0)+(k.monUse[mon.id]||0)*55;if(score>bestScore){best=mon;bestScore=score}}
+  if(!best)break;picked.push(best);best.types.forEach(t=>covered.add(t));pool.splice(pool.indexOf(best),1);
  }
  return picked.map(src=>{
-  const st=src.baseStats,physical=(st.attack||0)>=(st.rattack||0),off=physical?"attack":"rattack",def=(st.defense||0)>=(st.rdefense||0)?"defense":"rdefense";
-  const ups={hp:40,energy:0,attack:0,defense:0,rattack:0,rdefense:0,speed:40};
-  const tps={hp:0,energy:0,attack:0,defense:0,rattack:0,rdefense:0,speed:0};tps[off]=200;tps.speed=200;
-  const matching=moveCatalog.filter(m=>src.types.includes(m.type)&&m.category!=="Status").sort((a,b)=>(Number(b.power)||0)-(Number(a.power)||0)).slice(0,3);
-  const status=moveCatalog.find(m=>src.types.includes(m.type)&&m.category==="Status");
-  const opts=personalityOptions(src);
-  return {id:src.id,moves:[...matching.map(m=>m.name),...(status?[status.name]:[])].slice(0,4),ability:validAbilities(src)[0]||"",item:"",speedNature:opts.includes("Very Nimble")?"Very Nimble":opts.includes("Nimble")?"Nimble":opts[0]||"Nothing",ups,tps};
+  const st=src.baseStats,physical=(st.attack||0)>=(st.rattack||0),off=physical?"attack":"rattack";
+  const moves=moveCatalog.filter(m=>src.types.includes(m.type)&&m.category!=="Status").sort((a,b)=>((k.moveUse[b.name]||0)-(k.moveUse[a.name]||0))||((Number(b.power)||0)-(Number(a.power)||0))).slice(0,3);
+  const status=moveCatalog.filter(m=>m.category==="Status"&&src.types.includes(m.type)).sort((a,b)=>(k.moveUse[b.name]||0)-(k.moveUse[a.name]||0))[0];
+  const ups={hp:40,energy:0,attack:0,defense:0,rattack:0,rdefense:0,speed:40},tps={hp:0,energy:0,attack:0,defense:0,rattack:0,rdefense:0,speed:0};tps[off]=200;tps.speed=200;
+  const learned=Object.entries(k.tpTotals[src.id]||{}).filter(([key])=>k.tpCounts[src.id]?.[key]);
+  if(learned.length)for(const [key,total] of learned)tps[key]=Math.round(total/k.tpCounts[src.id][key]);
+  const opts=personalityOptions(src),preferred=opts.includes("Very Nimble")?"Very Nimble":opts.includes("Nimble")?"Nimble":opts[0]||"Nothing";
+  return {id:src.id,moves:[...moves.map(m=>m.name),...(status?[status.name]:[])].slice(0,4),ability:validAbilities(src).sort((a,b)=>(k.abilityUse[b]||0)-(k.abilityUse[a]||0))[0]||"",item:Object.keys(k.itemUse).sort((a,b)=>k.itemUse[b]-k.itemUse[a])[0]||"",speedNature:preferred,ups,tps};
  });
 }
-function mecha19Ensure(){
- let p=aiProfiles.find(x=>x.name==="Mecha19"&&x.isMecha19);
- if(!p){p={id:"mecha19-core",name:"Mecha19",isMecha19:true,team:mecha19BuildTeamData(),trainingLog:[],learning:{moveTypes:{},moveCategories:{},moveNames:{},turns:0},description:"Final Mega Boss"};aiProfiles.unshift(p)}
- else if(!Array.isArray(p.team)||p.team.length!==7)p.team=mecha19BuildTeamData();
- selectedProfileId=selectedProfileId||p.id;saveProfiles();
-}
 function mecha19Report(){
- const verified=roster.filter(x=>!x.isEmpty&&x.verified).length,all=roster.filter(x=>!x.isEmpty);
- const bst=all.map(x=>({name:x.name,total:profileStats.reduce((n,k)=>n+(Number(x.baseStats?.[k])||0),0)})).sort((a,b)=>b.total-a.total).slice(0,5);
- const types=typeList.map(t=>({t,n:all.filter(x=>x.types.includes(t)).length})).sort((a,b)=>b.n-a.n);
- return "<b>Data scan complete.</b> Mecha19 indexed "+all.length+" Loomian entries ("+verified+" marked verified), "+moveCatalog.length+" moves, "+abilityData.length+" ability records, "+itemCatalog.length+" item records, "+typeList.length+" types and the bundled matchup chart. "+
- "<p><b>Highest base-stat totals:</b> "+bst.map(x=>escapeHtml(x.name)+" ("+x.total+")").join(" · ")+".</p><p><b>Most represented types:</b> "+types.slice(0,5).map(x=>x.t+" ("+x.n+")").join(" · ")+".</p>"+
- "<p class='muted'>Recommendations are generated locally from the bundled data. Move learnsets are not fully verified, and listed item/ability effects may not all be implemented in battle.</p>";
+ const k=mecha19Knowledge(),all=roster.filter(x=>!x.isEmpty),verified=all.filter(x=>x.verified).length;
+ const topMoves=Object.entries(k.moveUse).sort((a,b)=>b[1]-a[1]).slice(0,8),topMons=Object.entries(k.monUse).sort((a,b)=>b[1]-a[1]).slice(0,7).map(([id,n])=>({name:roster[Number(id)-1]?.name||"Unknown",n}));
+ return "<b>Collective intelligence synchronized.</b> Mecha19 is separate from the individual agents and currently aggregates <b>"+k.agents.length+" AI agents</b>, <b>"+k.logEntries+" recorded decisions</b>, and <b>"+k.learnedTurns+" learned move observations</b>.<p><b>Most-used agent Loomians:</b> "+(topMons.map(x=>escapeHtml(x.name)+" ("+x.n+")").join(" · ")||"No agent teams yet.")+"</p><p><b>Most-used moves:</b> "+(topMoves.map(x=>escapeHtml(x[0])+" ("+x[1]+")").join(" · ")||"No move knowledge yet.")+"</p><p><b>Game browser indexed:</b> "+all.length+" Loomians ("+verified+" verified), "+moveCatalog.length+" moves, "+abilityData.length+" ability records, "+itemCatalog.length+" items, "+typeList.length+" types, type chart and speed data.</p><p class='muted'>Knowledge updates from every saved agent profile. Recommendations blend observed team/move/TP preferences with roster stats and game-browser data. Unverified learnsets and unimplemented effects are flagged for manual review.</p>";
 }
 function mecha19RecommendTP(mon){
- const st=mon.baseStats||{},physical=(st.attack||0)>=(st.rattack||0),off=physical?"attack":"rattack",def=(st.defense||0)>=(st.rdefense||0)?"defense":"rdefense";
- const tps={hp:0,energy:0,attack:0,defense:0,rattack:0,rdefense:0,speed:0};tps[off]=200;tps.speed=200;
- if((st.speed||0)<65){tps.speed=120;tps.hp=80}
- return tps;
+ const k=mecha19Knowledge(),known=k.tpTotals[mon.id],counts=k.tpCounts[mon.id],st=mon.baseStats||{},physical=(st.attack||0)>=(st.rattack||0),off=physical?"attack":"rattack";
+ if(known&&counts){const out={hp:0,energy:0,attack:0,defense:0,rattack:0,rdefense:0,speed:0};for(const key of profileStats)if(counts[key])out[key]=Math.round(known[key]/counts[key]);return out}
+ const out={hp:0,energy:0,attack:0,defense:0,rattack:0,rdefense:0,speed:0};out[off]=200;out.speed=(st.speed||0)<65?120:200;if(out.speed===120)out.hp=80;return out;
 }
 function mecha19ApplyTP(){
- const p=profileNow();if(!p||!p.team.length){$("mecha19Output").innerHTML="Select a profile with at least one Loomian first.";return}
- const rows=[];p.team.forEach(m=>{const src=roster[m.id-1];if(!src||src.isEmpty)return;m.tps=mecha19RecommendTP(src);rows.push("<b>"+escapeHtml(src.name)+"</b>: "+Object.entries(m.tps).filter(x=>x[1]).map(x=>x[0].toUpperCase()+" "+x[1]).join(" / "))});
- saveProfiles();refreshProfiles();$("mecha19Output").innerHTML="<b>TP plan applied to "+escapeHtml(p.name)+".</b><p>"+rows.join("<br>")+"</p><p class='muted'>Fast attackers receive 200 offensive TP + 200 Speed; slower attackers trade some Speed for HP. Review each build before battling.</p>";
+ if(!mecha19Team.length)mecha19Team=mecha19BuildTeamData();
+ const rows=mecha19Team.map(m=>{const src=roster[m.id-1];m.tps=mecha19RecommendTP(src);return "<b>"+escapeHtml(src.name)+"</b>: "+Object.entries(m.tps).filter(x=>x[1]).map(x=>x[0].toUpperCase()+" "+x[1]).join(" / ")});
+ localStorage.setItem("roria-mecha19-team",JSON.stringify(mecha19Team));$("mecha19Output").innerHTML="<b>Collective TP recommendations applied to Mecha19's boss team.</b><p>"+rows.join("<br>")+"</p>";
 }
 function mecha19BuildForProfile(){
- const p=profileNow();if(!p){$("mecha19Output").textContent="Create or select a profile first.";return}
- p.team=mecha19BuildTeamData();saveProfiles();refreshProfiles();$("mecha19Output").innerHTML="Built a seven-Loomian recommendation for <b>"+escapeHtml(p.name)+"</b> using base-stat strength, type diversity, matching move types, abilities and speed-nature options. Check move learnsets before relying on them.";
+ mecha19Team=mecha19BuildTeamData();localStorage.setItem("roria-mecha19-team",JSON.stringify(mecha19Team));
+ $("mecha19Output").innerHTML="<b>Mecha19's team has been synthesized from the collective agent data.</b><p>"+mecha19Team.map(m=>escapeHtml(roster[m.id-1].name)+" — "+m.moves.map(escapeHtml).join(", ")).join("<br>")+"</p>"+mecha19Report();
 }
+function mecha19Challenge(){
+ if(mecha19Team.length!==7)mecha19Team=mecha19BuildTeamData();
+ if(mecha19Team.length!==7){$("mecha19Output").textContent="Not enough valid roster data to assemble the boss team.";return}
+ foeTeam=mecha19Team.map(m=>makeMon(m.id,"foe",m));foeTeam.forEach((m,i)=>foeConfigs[m.id]=foeConfig(mecha19Team[i]));foeBattlePicks=foeTeam.slice(0,5).map(m=>m.id);
+ renderFoePreview();renderRoster();show("team");$("mecha19Output").innerHTML="Mecha19's seven-Loomian boss roster has been loaded into Team Preview. Select your five and face the final boss.";
+}
+function setAITrainerPanel(panel){
+ document.querySelectorAll("[data-ai-panel]").forEach(b=>{const active=b.dataset.aiPanel===panel;b.classList.toggle("active",active);b.setAttribute("aria-selected",String(active))});
+ document.querySelectorAll("[data-ai-content]").forEach(x=>x.classList.toggle("hidden",x.dataset.aiContent!==panel));
+ if(panel==="mecha19")$("mecha19Output").innerHTML=mecha19Report();
+}
+
 
 function saveProfiles(){localStorage.setItem("roria-ai-profiles",JSON.stringify(aiProfiles))}
 function profileNow(){return aiProfiles.find(p=>p.id===selectedProfileId)||null}
@@ -756,8 +773,9 @@ foeTeam=makeAI();foeBattlePicks=foeTeam.slice(0,5).map(x=>x.id);renderFoePreview
 renderRoster();renderTeam();renderDex();refreshProfiles();renderSaved();
 ["speedSearch","speedNature","speedLevel","speedUP","speedTP"].forEach(id=>$(id).addEventListener(id==="speedSearch"?"input":"change",renderSpeedTiers));
 renderSpeedTiers();
-mecha19Ensure();refreshProfiles();$("mecha19Output").innerHTML=mecha19Report();
-$("mecha19Analyze").onclick=()=>{$("mecha19Output").innerHTML=mecha19Report()};$("mecha19ApplyTP").onclick=mecha19ApplyTP;$("mecha19BuildTeam").onclick=mecha19BuildForProfile;$("mecha19Challenge").onclick=()=>{const p=aiProfiles.find(x=>x.isMecha19);if(p){selectedProfileId=p.id;refreshProfiles();if(loadProfileIntoPreview())show("team")}};
+refreshProfiles();$("mecha19Output").innerHTML=mecha19Report();
+document.querySelectorAll("[data-ai-panel]").forEach(b=>b.addEventListener("click",()=>setAITrainerPanel(b.dataset.aiPanel)));
+$("mecha19Analyze").onclick=()=>{$("mecha19Output").innerHTML=mecha19Report()};$("mecha19ApplyTP").onclick=mecha19ApplyTP;$("mecha19BuildTeam").onclick=mecha19BuildForProfile;$("mecha19Challenge").onclick=mecha19Challenge;
 
 checkCloudSession();
 
