@@ -5274,5 +5274,20 @@ function capitalizeFirstLetter(string) {
     return string.charAt(0).toUpperCase() + string.substring(1);
 }
 
-// Place energy breakpoints alongside the saved-backup database.
-document.addEventListener("DOMContentLoaded",function(){const backup=document.querySelector(".backup-recall-panel");const breakpoint=document.querySelector(".breakpoint");if(backup&&breakpoint&&!backup.closest(".backup-tools-layout")){const layout=document.createElement("div");layout.className="backup-tools-layout";backup.parentNode.insertBefore(layout,backup);layout.appendChild(backup);layout.appendChild(breakpoint);}});
+// Keep both Loomian panels in their original side-by-side positions.
+// Move only the backup/recall and energy-breakpoint tools into a shared row below them.
+document.addEventListener("DOMContentLoaded",function(){
+ const backup=document.querySelector(".backup-recall-panel");
+ const breakpoint=document.querySelector(".breakpoint");
+ if(!backup||!breakpoint)return;
+ const loomianPanel=backup.closest(".panel.loomian-info");
+ const layout=document.createElement("div");
+ layout.className="backup-tools-layout";
+ if(loomianPanel&&loomianPanel.parentNode){
+   loomianPanel.parentNode.insertBefore(layout,loomianPanel.nextSibling);
+ }else{
+   backup.parentNode.insertBefore(layout,backup);
+ }
+ layout.appendChild(backup);
+ layout.appendChild(breakpoint);
+});
