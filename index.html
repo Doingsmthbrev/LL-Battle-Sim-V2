@@ -299,12 +299,18 @@ nav::-webkit-scrollbar-thumb { background: #c8b15f; border-radius: 8px; }
 </div>
 <div class="controls speed-subtabs"><button type="button" id="speedModeTable" class="primary">Nature comparison</button><button type="button" id="speedModeRank">All natures</button><button type="button" id="speedModeFast">Nimble + Very Nimble</button><button type="button" id="speedModeSlow">Sluggish + Very Sluggish</button></div><div class="muted" id="speedTierMeta"></div><div class="card" style="margin-top:12px;overflow:auto" id="speedTierTable"></div><div id="speedRankCards" class="hidden" style="margin-top:12px"></div>
 </section>
-<section id="profiles" class="hidden"><div class="card"><h2>AI Profiles · Practice opponents</h2><div class="controls"><input id="profileName" placeholder="Profile name"><button id="createProfile" class="primary">Create profile</button><select id="profileSelect"></select><button id="useProfile">Use as opponent</button><button id="trainProfile" class="primary">Train this profile</button><button id="randomProfile">Randomise</button><button id="deleteProfile" class="danger">Delete</button></div><div class="controls"><input id="profileSearch" list="profileNames" placeholder="Search Loomian"><datalist id="profileNames"></datalist><button id="addProfileMon">Add Loomian</button></div><div id="profileTeam"></div></div>
+<section id="profiles" class="hidden"><h2>AI Trainer</h2>
 <div class="controls" style="margin-top:14px" role="tablist" aria-label="AI Trainer sections">
  <button type="button" class="tab active" data-ai-panel="agents" aria-selected="true">AI Agents</button>
  <button type="button" class="tab" data-ai-panel="mecha19" aria-selected="false">Mecha19 · Final Boss</button>
 </div>
-<div id="aiAgentsPanel" data-ai-content="agents"><div class="card" style="margin-top:10px"><div id="profileTeam"></div></div></div>
+<div id="aiAgentsPanel" data-ai-content="agents">
+ <div class="card" style="margin-top:10px"><h2>AI Agents · Practice opponents</h2>
+  <div class="controls"><input id="profileName" placeholder="Profile name"><button id="createProfile" class="primary">Create profile</button><select id="profileSelect"></select><button id="useProfile">Use as opponent</button><button id="trainProfile" class="primary">Train this profile</button><button id="randomProfile">Randomise</button><button id="deleteProfile" class="danger">Delete</button></div>
+  <div class="controls"><input id="profileSearch" list="profileNames" placeholder="Search Loomian"><datalist id="profileNames"></datalist><button id="addProfileMon">Add Loomian</button></div>
+  <div id="profileTeam"></div>
+ </div>
+</div>
 <div id="mecha19Card" data-ai-content="mecha19" class="card hidden" style="margin-top:10px;border:2px solid #b89b32;background:linear-gradient(145deg,#fffdf2,#fff 70%)">
  <div class="row"><div><h2>MECHA19 · Final Mega Boss</h2><p class="muted">A separate master intelligence that synthesizes the teams, training logs, learned tendencies and battle knowledge of every AI agent, alongside the full game browser.</p></div><b class="tag">ULTIMATE TRAINER</b></div>
  <div class="controls"><button id="mecha19Analyze" class="primary">Analyze all agent knowledge</button><button id="mecha19ApplyTP">Suggest / apply TP settings</button><button id="mecha19BuildTeam">Build a team from learned data</button><button id="mecha19Challenge" class="primary">Challenge Mecha19</button></div>
