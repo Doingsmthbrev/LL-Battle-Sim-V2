@@ -348,57 +348,22 @@ th {
   color: black !important;
 }
 
-/* Responsive calculator layout: preserve the original two-column Loomian arrangement. */
-html,body{width:100%;max-width:100%;min-width:0;margin:0;overflow-x:hidden;box-sizing:border-box}
-*,*:before,*:after{box-sizing:border-box}
-body{min-height:100vh;padding:8px;font-size:14px}
-#title{font-size:clamp(1.15rem,3vw,1.8rem);margin:0 0 8px;padding:6px}
-.wrap{width:100%;max-width:100%;margin:0;display:flex;flex-flow:row wrap;align-items:flex-start;gap:0}
-.results{width:50%;float:none;flex:0 0 50%;margin:0;padding:0 4px}
-.detailedReport{width:100%;flex:0 0 100%;float:none;clear:both;margin:8px 0}
-.panel.loomian-info{float:none;display:block;width:50%;max-width:50%;min-width:0;flex:0 0 50%;margin:0;padding:4px}
-.panel fieldset{width:100%;min-width:0;margin:0;padding:8px}
-.panel table{width:100%;table-layout:fixed}
-.panel input{max-width:100%;min-width:0}
-.panel select{max-width:100%}
-.infogroup{margin:.45em 0}
-.backup-tools-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:start;width:100%;min-width:0;max-width:100%;margin:8px 0}
-.backup-recall-panel,.breakpoint{width:100%;min-width:0;max-width:100%;margin:0;padding:0;float:none}
+/* Preserve the calculator's original wide layout; users can zoom the page normally. */
+body{min-width:116em;min-height:50em;overflow-x:auto;touch-action:auto}
+.wrap{width:auto;max-width:none;margin-right:5%;margin-left:20%;display:block}
+.results{width:44%;float:left;flex:none;margin:0;padding:0}
+.detailedReport{width:100%;float:left;display:block;clear:both}
+.panel.loomian-info{float:left;display:inline-block;width:auto;max-width:none;min-width:0;flex:none;margin:0;padding:0}
+.panel fieldset{width:auto;max-width:none;min-width:0}
+.backup-tools-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:start;width:100%;max-width:none;margin:8px 0;clear:both}
+.backup-recall-panel,.backup-tools-layout .breakpoint{width:auto;max-width:100%;min-width:0;margin:0;padding:0;float:none}
 .backup-recall-panel{overflow-wrap:anywhere}
 .backup-recall-controls{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .backup-recall-controls select{flex:1 1 100%;min-width:0;width:100%}
-.backup-set-name,.backup-editor-field,.backup-editor-data{width:100%;max-width:100%}
-.breakpoint fieldset{width:100%;min-width:0;padding:8px}
-.breakpoint .divAlign{width:4.2em!important;text-align:left!important}
-.breakpoint .moveSelect{width:min(100%,9em)}
-.breakpoint [style*="padding-left:120px"]{padding-left:0!important;display:flex;flex-wrap:wrap;gap:3px;align-items:center}
-.breakpoint input{max-width:4.5em}
-.backup-tab,.backup-set-btn{font:inherit}
-.contributors{position:static;margin-top:12px;font-size:12px}
-@media(max-width:600px){
- body{padding:4px;font-size:12px}
- .results{padding:0 2px}
- .panel.loomian-info{padding:2px}
- .panel fieldset{padding:4px}
- .panel table{font-size:10px}
- .panel input{width:2.7em}
- .panel .moveslbl{width:3.8em;padding-right:2px}
- .panel .moveSelect{width:100%;max-width:100%}
- .panel .infogroup{margin:.3em 0}
- .backup-tools-layout{gap:4px}
- .backup-tabs{gap:3px;flex-wrap:wrap}
- .backup-tab,.backup-set-btn{font-size:11px;padding:5px 6px}
- .breakpoint fieldset{padding:4px}
- .breakpoint .moveSelect{width:100%;max-width:100%}
- .breakpoint [style*="padding-left:120px"]{padding-left:0!important}
- .breakpoint input{width:3.2em}
- .breakpoint legend{font-size:1.05em!important}
- .import-team-text{min-height:5rem}
-}
-@media(max-width:360px){
- .panel.loomian-info{padding:1px}
- .panel fieldset{padding:2px}
- .panel table{font-size:9px}
- .panel input{width:2.3em}
- .backup-tools-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-}
+.backup-tools-layout .breakpoint{padding:0;width:auto}
+.backup-tools-layout .breakpoint fieldset{width:100%;min-width:0;padding:8px}
+.backup-tools-layout .breakpoint [style*="padding-left:120px"]{padding-left:0!important}
+.backup-tools-layout .breakpoint .divAlign{width:5em!important;text-align:left!important}
+.backup-tools-layout .breakpoint .moveSelect{width:10em;max-width:100%}
+.backup-tools-layout .breakpoint input{max-width:4.5em}
+.select2-container{max-width:100%}
