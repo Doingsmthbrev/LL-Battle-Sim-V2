@@ -1811,11 +1811,12 @@
 
 <script>
 (function(){
- let level=100; const min=50,max=150,step=10;
+ let level=50; const min=50,max=150,step=10;
  const value=document.getElementById('calcZoomValue');
  function apply(){document.body.style.zoom=(level/100);value.textContent=level+'%';}
  document.getElementById('calcZoomIn').addEventListener('click',()=>{level=Math.min(max,level+step);apply()});
  document.getElementById('calcZoomOut').addEventListener('click',()=>{level=Math.max(min,level-step);apply()});
- document.getElementById('calcZoomReset').addEventListener('click',()=>{level=100;apply()});
+ document.getElementById('calcZoomReset').addEventListener('click',()=>{level=50;apply()});
+ apply();
 })();
 </script>
