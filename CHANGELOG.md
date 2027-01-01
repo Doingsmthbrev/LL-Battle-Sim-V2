@@ -37,3 +37,12 @@ All dates are 2 January 2027 (project-local development date).
 - Calculator default zoom set to 50%; Energy Breakpoint layout adjusted.
 - Team Builder layout refinements and saved team workflow.
 - Consult **Update Log → Patch Notes** in the simulator for the consolidated feature history.
+
+## 2 January 2027 — Dedicated Training Arena redesign
+- Added a separate **Training Arena** subtab under AI Trainer, with an AI-agent selector and named training sessions.
+- Added an independent two-sided team preview. Choose the agent's side, prepare the practice roster, and select five from each seven-Loomian team.
+- Added a dedicated training battle workspace while keeping normal battles separate.
+- Added **Undo last turn**, which restores both teams, active Loomians, HP/Energy, battle log and the selected agent's training records/learning state. If only one side has queued an action, Undo clears the pending choices.
+- Polished the responsive training controls and corrected team-side loadout assignment.
+- GitHub commits: `2853188b04cbffff964be887c79526767e4a78fe`, `95e174987b93e2154bc4c8680e966583bafef22a`, `e07a4fed7eb363c22a548b7dedf18218202c7485`.
+- Render deployment: LIVE after deployment `dep-dcs1iu67bikc73f8gg4g`; subsequent changelog commits deploy automatically.
