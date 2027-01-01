@@ -393,7 +393,8 @@ function deleteSavedTeam(i){savedTeams.splice(i,1);saveStore();renderSaved()}
 function saveCalcSet(){let d=$("calcSetData").value.trim();if(!d){alert("Paste calculator set data first.");return}savedCalcSets.push({name:$("calcSetName").value.trim()||"Set "+(savedCalcSets.length+1),data:d});saveStore();renderSaved()}
 function loadCalcSet(i){$("calcSetData").value=savedCalcSets[i].data||"";show("calculator");if(savedCalcSets[i].frameState){setTimeout(()=>restoreFrameCalc(savedCalcSets[i].frameState),350)}}
 function deleteCalcSet(i){savedCalcSets.splice(i,1);saveStore();renderSaved();renderFrameCalcSets()}
-const CLOUD_BACKUP_API="https://ll-battle-sim-backup-api.onrender.com";\nlet cloudSessionToken="";
+const CLOUD_BACKUP_API="https://ll-battle-sim-backup-api.onrender.com";
+let cloudSessionToken="";
 function makeBackupData(){return {app:"Roria Showdown",version:2,exportedAt:new Date().toISOString(),savedTeams,savedCalcSets,aiProfiles:typeof aiProfiles!=="undefined"?aiProfiles:[],loadouts:typeof loadouts!=="undefined"?loadouts:{},currentTeam:typeof chosen!=="undefined"?chosen:[],lead:typeof lead!=="undefined"?lead:null,battlePicks:typeof battlePicks!=="undefined"?battlePicks:[]}}
 function cloudStatus(m){$("cloudBackupStatus").textContent=m}
 function cloudButtons(ok){$("cloudBackupUpload").disabled=!ok;$("cloudBackupRestore").disabled=!ok;$("cloudBackupSignOut").disabled=!ok;$("cloudBackupLogin").classList.toggle("hidden",ok)}
