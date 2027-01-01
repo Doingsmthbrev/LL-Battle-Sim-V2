@@ -1350,7 +1350,11 @@ function loadBackupIntoSide(id,side){
  }
  selectSavedValue(abilitySelect,set.ability);
  selectSavedValue(itemSelect,set.item);
- updateAbility(abilitySelect.value);
+ // Re-assert the saved selections after all calculator callbacks have run.
+ abilitySelect.value=String(set.ability||"None");
+ itemSelect.value=String(set.item||"None");
+ if(window.jQuery){jQuery(abilitySelect).trigger("change");jQuery(itemSelect).trigger("change");}
+ updateAbility(side==="left"?"ability1":"ability2");
  updateItem(side==="left"?"item1":"item2");
  update();
  const status=document.getElementById("backupSetStatus");if(status)status.textContent=record.name+" loaded into the "+(side==="left"?"Left":"Right")+" side.";
