@@ -323,7 +323,20 @@ function dmg(user,target,m){
  if(user.status==="Frostbite"&&m.cat==="Ranged")boost*=.5;
  return Math.max(1,Math.floor((m.power*(atk/Math.max(1,def))*.55+8)*mult(m,target)*stab*boost));
 }
-function chooseAI(){let user=foeTeam[foeActive],target=myTeam[active],d=$("difficulty").value;let options=user.moves.map((m,i)=>({m,i,score:dmg(user,target,m)}));if(!options.length)return 0;if(d==="easy")return options[Math.floor(Math.random()*options.length)].i;if(d==="medium")return options.sort((a,b)=>b.score-a.score)[0].i;let best=options.sort((a,b)=>b.score-a.score)[0];const profile=profileNow(),learned=profile?.learning?.moveTypes||{},commonType=Object.entries(learned).sort((a,b)=>b[1]-a[1])[0]?.[0];if(commonType){const multFor=(mon)=>mon.types.reduce((v,t)=>v*(effectiveness[commonType]?.[t]??1),1);const currentMult=multFor(user);const counter=foeTeam.map((m,i)=>({m,i,mult:multFor(m)})).filter(x=>x.i!==foeActive&&x.m.hp>0).sort((a,b)=>a.mult-b.mult)[0];if(counter&&counter.mult<1&&counter.mult<currentMult&&Math.random()<.55)return -1-counter.i;}let switchCandidate=foeTeam.map((m,i)=>({m,i,score:Math.max(...user.moves.map(x=>dmg(m,target,x)))})).filter(x=>x.i!==foeActive&&x.m.hp>0).sort((a,b)=>a.score-b.score)[0];if(switchCandidate&&switchCandidate.score<best.score*.45&&Math.random()<.35)return -1-switchCandidate.i;return best.i}
+function chooseAI(){
+ const user=foeTeam[foeActive],target=myTeam[active],difficulty=$("difficulty").value;
+ const options=user.moves.map((m,i)=>({m,i,score:dmg(user,target,m)}));if(!options.length)return 0;
+ if(difficulty==="easy")return options[Math.floor(Math.random()*options.length)].i;
+ const best=options.slice().sort((a,b)=>b.score-a.score)[0];if(difficulty==="medium")return best.i;
+ const threats=target.moves.filter(m=>m.power&&m.cat!=="Status");
+ if(threats.length){const incoming=mon=>Math.max(...threats.map(m=>dmg(target,mon,m)),0);const current=incoming(user);
+  const switchTo=foeTeam.map((m,i)=>({m,i,damage:incoming(m)})).filter(x=>x.i!==foeActive&&x.m.hp>0).sort((a,b)=>a.damage-b.damage)[0];
+  if(switchTo&&switchTo.damage<current*.68&&user.hp<user.maxHp*.9)return -1-switchTo.i;
+ }
+ const learned=profileNow()?.learning?.moveTypes||{},common=Object.entries(learned).sort((a,b)=>b[1]-a[1])[0]?.[0];
+ if(common){const resistance=m=>m.types.reduce((v,t)=>v*(effectiveness[common]?.[t]??1),1);const counter=foeTeam.map((m,i)=>({m,i,v:resistance(m)})).filter(x=>x.i!==foeActive&&x.m.hp>0).sort((a,b)=>a.v-b.v)[0];if(counter&&counter.v<1&&Math.random()<.45)return -1-counter.i}
+ return best.i;
+}
 function playerMove(i){if(over||!myTeam[active]?.moves[i])return;const m=myTeam[active],target=foeTeam[foeActive];recordProfileLearning(m.moves[i],target);resolvePlayerAction({kind:"move",index:i})}
 function playerRecover(rest){if(over)return;resolvePlayerAction({kind:rest?"rest":"wait"})}
 function resolvePlayerAction(action){const player=myTeam[active];if(!player||player.hp<=0)return;const choice=chooseAI(),foe=foeTeam[foeActive];const ps=player.stats.speed,fs=foe.stats.speed;const first=ps>=fs;const playerAct=()=>{if(action.kind==="move")act(player,foeTeam[foeActive],player.moves[action.index]);else{const fraction=action.kind==="rest"?.66:.33,gain=Math.max(1,Math.floor(player.maxEnergy*fraction));player.energy=Math.min(player.maxEnergy,player.energy+gain);if(action.kind==="rest"){player.stats.defense=Math.max(1,player.stats.defense*.67);player.stats.rdefense=Math.max(1,player.stats.rdefense*.67)}say(player.name+" chose "+action.kind.toUpperCase()+" and recovered "+gain+" Energy"+(action.kind==="rest"?"; defences fell for this turn.":"."))}};const foeAct=()=>{if(over||player.hp<=0)return;if(choice<0){const ix=-1-choice;if(foeTeam[ix]?.hp>0){foeActive=ix;foeTeam[ix].justEntered=true;say("Opponent switched to "+foeTeam[ix].name+"!");return}}const f=foeTeam[foeActive],move=f.moves[choice];if(player.guarding){say(player.name+" guarded against the attack.");player.guarding=false}else if(move)act(f,player,move)};if(first){playerAct();if(player.hp>0&&!over)foeAct()}else{foeAct();if(player.hp>0&&!over)playerAct()}turn++;finishCheck();renderBattle()}
