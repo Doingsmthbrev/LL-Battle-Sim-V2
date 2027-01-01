@@ -1,5 +1,5 @@
 <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, user-scalable=yes, viewport-fit=cover">
     <title>Damage Calculator - Loomian Legacy</title>
     <meta name="description" content="The premier Loomian Legacy Damage Calculator. A must-have tool for competitive Loomian Legacy battling.">
     <meta name="keywords" content="Loomian Legacy, Loomian Legacy Damage Calculator, Loomian Legacy Damage Calc, Loomian Legacy PvP, LL Damage Calculator, LL Damage Calc, Damage Calculator, Swoldex">
@@ -1722,5 +1722,13 @@
     });
     $(document).ready(function () {
         $('.moveSelect').select2();
+    });
+
+    $(document).ready(function () {
+        // Add searchable Select2 lists to both Loomian panels and the breakpoint controls.
+        $('.trait, #item1, #item2, #abilityBPDropdown, #itemBP').select2({
+            width: 'resolve',
+            minimumResultsForSearch: 0
+        });
     });
 </script>
