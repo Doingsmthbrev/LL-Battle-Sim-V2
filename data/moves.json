@@ -1,0 +1,3730 @@
+[
+  {
+    "name": "Accelerate",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Aim",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "10"
+  },
+  {
+    "name": "Bait",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "30"
+  },
+  {
+    "name": "Banana Split",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "100"
+  },
+  {
+    "name": "Barter",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "50"
+  },
+  {
+    "name": "Battle Chime",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "50"
+  },
+  {
+    "name": "Battle Horn",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "30"
+  },
+  {
+    "name": "Bequeath",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "50"
+  },
+  {
+    "name": "Binding Oath",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "40"
+  },
+  {
+    "name": "Body Slam",
+    "type": "Simple",
+    "category": "Melee",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Brace",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "15"
+  },
+  {
+    "name": "Chase Down",
+    "type": "Simple",
+    "category": "Melee",
+    "power": 50,
+    "accuracy": "N/A",
+    "energy": "30"
+  },
+  {
+    "name": "Climate Cannon",
+    "type": "Simple",
+    "category": "Ranged",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Conclusion",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "40"
+  },
+  {
+    "name": "Dawdle",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "100%",
+    "energy": "10"
+  },
+  {
+    "name": "Daydream",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "0"
+  },
+  {
+    "name": "Dissonant Chord",
+    "type": "Simple",
+    "category": "Ranged",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Dodge",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "10%"
+  },
+  {
+    "name": "Drudge",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Ear Slap",
+    "type": "Simple",
+    "category": "Melee",
+    "power": 15,
+    "accuracy": "85%",
+    "energy": "18"
+  },
+  {
+    "name": "Eerie Stare",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "100%",
+    "energy": "25"
+  },
+  {
+    "name": "Enamor",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Examine",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "15"
+  },
+  {
+    "name": "Explosion",
+    "type": "Simple",
+    "category": "Ranged",
+    "power": 200,
+    "accuracy": "100%",
+    "energy": "75"
+  },
+  {
+    "name": "Give Up",
+    "type": "Simple",
+    "category": "Ranged",
+    "power": 1,
+    "accuracy": "100%",
+    "energy": "0"
+  },
+  {
+    "name": "Gloominous Fangs",
+    "type": "Simple",
+    "category": "Melee",
+    "power": 85,
+    "accuracy": "100%",
+    "energy": "46"
+  },
+  {
+    "name": "Gloominous Roar",
+    "type": "Simple",
+    "category": "Ranged",
+    "power": 85,
+    "accuracy": "100%",
+    "energy": "46"
+  },
+  {
+    "name": "Gnaw",
+    "type": "Simple",
+    "category": "Melee",
+    "power": 40,
+    "accuracy": "100%",
+    "energy": "15"
+  },
+  {
+    "name": "Grapple Grip",
+    "type": "Simple",
+    "category": "Melee",
+    "power": 60,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Growl",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "100%",
+    "energy": "10"
+  },
+  {
+    "name": "Harmonious Chord",
+    "type": "Simple",
+    "category": "Ranged",
+    "power": 60,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Hasten",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Headbutt",
+    "type": "Simple",
+    "category": "Melee",
+    "power": 60,
+    "accuracy": "100%",
+    "energy": "25"
+  },
+  {
+    "name": "High-Pitch Screech",
+    "type": "Simple",
+    "category": "Ranged",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Hoodwink",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Hullabaloo",
+    "type": "Simple",
+    "category": "Ranged",
+    "power": 75,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Ill Will",
+    "type": "Simple",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Insist",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "50"
+  },
+  {
+    "name": "Nab",
+    "type": "Simple",
+    "category": "Melee",
+    "power": 75,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Parasomnia",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25%"
+  },
+  {
+    "name": "Pounce",
+    "type": "Simple",
+    "category": "Melee",
+    "power": 40,
+    "accuracy": "100%",
+    "energy": "15"
+  },
+  {
+    "name": "Power Focus",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Quick Pounce",
+    "type": "Simple",
+    "category": "Melee",
+    "power": 40,
+    "accuracy": "100%",
+    "energy": "25"
+  },
+  {
+    "name": "Raging Howl",
+    "type": "Simple",
+    "category": "Ranged",
+    "power": 120,
+    "accuracy": "100%",
+    "energy": "60"
+  },
+  {
+    "name": "Raging Tackle",
+    "type": "Simple",
+    "category": "Melee",
+    "power": 120,
+    "accuracy": "100%",
+    "energy": "60"
+  },
+  {
+    "name": "Rainbow Blast",
+    "type": "Simple",
+    "category": "Ranged",
+    "power": 100,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Recycle",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Rejuvenate",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "72"
+  },
+  {
+    "name": "Repeating Tune",
+    "type": "Simple",
+    "category": "Ranged",
+    "power": 25,
+    "accuracy": "100%",
+    "energy": "25"
+  },
+  {
+    "name": "Resonate",
+    "type": "Simple",
+    "category": "Ranged",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Safeguard",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "35"
+  },
+  {
+    "name": "Scapegoat",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "20"
+  },
+  {
+    "name": "Shriek",
+    "type": "Simple",
+    "category": "Ranged",
+    "power": 40,
+    "accuracy": "100%",
+    "energy": "15"
+  },
+  {
+    "name": "Slash",
+    "type": "Simple",
+    "category": "Melee",
+    "power": 75,
+    "accuracy": "100%",
+    "energy": "36"
+  },
+  {
+    "name": "Slumber",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "50"
+  },
+  {
+    "name": "Spare",
+    "type": "Simple",
+    "category": "Melee",
+    "power": 40,
+    "accuracy": "100%",
+    "energy": "15"
+  },
+  {
+    "name": "Spit",
+    "type": "Simple",
+    "category": "Ranged",
+    "power": 50,
+    "accuracy": "100%",
+    "energy": "25"
+  },
+  {
+    "name": "Spit Out",
+    "type": "Simple",
+    "category": "Ranged",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Spring-Loaded Smash",
+    "type": "Simple",
+    "category": "Melee",
+    "power": 100,
+    "accuracy": "Sure Hit",
+    "energy": "0"
+  },
+  {
+    "name": "Squawk",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "100%",
+    "energy": "10"
+  },
+  {
+    "name": "Stalk",
+    "type": "Simple",
+    "category": "Melee",
+    "power": 80,
+    "accuracy": "Sure Hit",
+    "energy": "40"
+  },
+  {
+    "name": "Stampede",
+    "type": "Simple",
+    "category": "Melee",
+    "power": 30,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Stare",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "100%",
+    "energy": "10"
+  },
+  {
+    "name": "Stretch",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "15"
+  },
+  {
+    "name": "Strike",
+    "type": "Simple",
+    "category": "Melee",
+    "power": 40,
+    "accuracy": "100%",
+    "energy": "15"
+  },
+  {
+    "name": "Summon",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Swipe",
+    "type": "Simple",
+    "category": "Melee",
+    "power": 60,
+    "accuracy": "100%",
+    "energy": "22"
+  },
+  {
+    "name": "Tail Slap",
+    "type": "Simple",
+    "category": "Melee",
+    "power": 40,
+    "accuracy": "100%",
+    "energy": "10"
+  },
+  {
+    "name": "Teamwork",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "20"
+  },
+  {
+    "name": "Tear Down",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "35"
+  },
+  {
+    "name": "Tone Barrier",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "10%"
+  },
+  {
+    "name": "Tribute",
+    "type": "Simple",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "50"
+  },
+  {
+    "name": "Blaze Chomp",
+    "type": "Fire",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Blaze of Glory",
+    "type": "Fire",
+    "category": "Melee",
+    "power": 120,
+    "accuracy": "100%",
+    "energy": "60"
+  },
+  {
+    "name": "Blaze Punch",
+    "type": "Fire",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Blaze Rush",
+    "type": "Fire",
+    "category": "Melee",
+    "power": 60,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Boiling Press",
+    "type": "Fire",
+    "category": "Melee",
+    "power": 75,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Burn True",
+    "type": "Fire",
+    "category": "Melee",
+    "power": 85,
+    "accuracy": "100%",
+    "energy": "48"
+  },
+  {
+    "name": "Burn Up",
+    "type": "Fire",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "40"
+  },
+  {
+    "name": "Charred Claws",
+    "type": "Fire",
+    "category": "Melee",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Eruption",
+    "type": "Fire",
+    "category": "Ranged",
+    "power": 125,
+    "accuracy": "Sure Hit",
+    "energy": "0"
+  },
+  {
+    "name": "Fiery Fondant",
+    "type": "Fire",
+    "category": "Melee",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "55"
+  },
+  {
+    "name": "Fire Breath",
+    "type": "Fire",
+    "category": "Ranged",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Fire Slam",
+    "type": "Fire",
+    "category": "Melee",
+    "power": 65,
+    "accuracy": "100%",
+    "energy": "26"
+  },
+  {
+    "name": "Flaming Kick",
+    "type": "Fire",
+    "category": "Melee",
+    "power": 90,
+    "accuracy": "90%",
+    "energy": "40"
+  },
+  {
+    "name": "Flare Blast",
+    "type": "Fire",
+    "category": "Ranged",
+    "power": 110,
+    "accuracy": "80%",
+    "energy": "60"
+  },
+  {
+    "name": "Heat Wave",
+    "type": "Fire",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Hellstorm",
+    "type": "Fire",
+    "category": "Ranged",
+    "power": 100,
+    "accuracy": "Sure Hit",
+    "energy": "0"
+  },
+  {
+    "name": "Incinerate",
+    "type": "Fire",
+    "category": "Ranged",
+    "power": 130,
+    "accuracy": "100%",
+    "energy": "60"
+  },
+  {
+    "name": "Kindled Rage",
+    "type": "Fire",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Lava Slash",
+    "type": "Fire",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Magma Block",
+    "type": "Fire",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "10%"
+  },
+  {
+    "name": "Magma Burst",
+    "type": "Fire",
+    "category": "Ranged",
+    "power": 85,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Meltdown",
+    "type": "Fire",
+    "category": "Ranged",
+    "power": 100,
+    "accuracy": "Sure Hit",
+    "energy": "0"
+  },
+  {
+    "name": "Pepper Burst",
+    "type": "Fire",
+    "category": "Ranged",
+    "power": 35,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Phoenix Flame",
+    "type": "Fire",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "0"
+  },
+  {
+    "name": "Pile Bunker",
+    "type": "Fire",
+    "category": "Melee",
+    "power": 20,
+    "accuracy": "90%",
+    "energy": "42"
+  },
+  {
+    "name": "Pyrokinesis",
+    "type": "Fire",
+    "category": "Ranged",
+    "power": 65,
+    "accuracy": "100%",
+    "energy": "38"
+  },
+  {
+    "name": "Raging Flame",
+    "type": "Fire",
+    "category": "Support",
+    "power": null,
+    "accuracy": "90%",
+    "energy": "35"
+  },
+  {
+    "name": "Rapid Fire",
+    "type": "Fire",
+    "category": "Ranged",
+    "power": 20,
+    "accuracy": "95%",
+    "energy": "32"
+  },
+  {
+    "name": "Singe",
+    "type": "Fire",
+    "category": "Ranged",
+    "power": 40,
+    "accuracy": "100%",
+    "energy": "20"
+  },
+  {
+    "name": "Aqua Jaws",
+    "type": "Water",
+    "category": "Melee",
+    "power": 65,
+    "accuracy": "90%",
+    "energy": "38"
+  },
+  {
+    "name": "Douse",
+    "type": "Water",
+    "category": "Ranged",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Downpour",
+    "type": "Water",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Fountain Beam",
+    "type": "Water",
+    "category": "Ranged",
+    "power": 100,
+    "accuracy": "100%",
+    "energy": "55"
+  },
+  {
+    "name": "Geyser",
+    "type": "Water",
+    "category": "Ranged",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Gulp",
+    "type": "Water",
+    "category": "Ranged",
+    "power": 65,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Heedless Rush",
+    "type": "Water",
+    "category": "Melee",
+    "power": 100,
+    "accuracy": "Sure Hit",
+    "energy": "0"
+  },
+  {
+    "name": "Hydro Blast",
+    "type": "Water",
+    "category": "Ranged",
+    "power": 110,
+    "accuracy": "80%",
+    "energy": "60"
+  },
+  {
+    "name": "Hydro Slash",
+    "type": "Water",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "36"
+  },
+  {
+    "name": "Maroon",
+    "type": "Water",
+    "category": "Ranged",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Marsh Wave",
+    "type": "Water",
+    "category": "Ranged",
+    "power": 75,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Piercing Drive",
+    "type": "Water",
+    "category": "Melee",
+    "power": 85,
+    "accuracy": "90%",
+    "energy": "40"
+  },
+  {
+    "name": "Plunge",
+    "type": "Water",
+    "category": "Melee",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Reservoir Deluge",
+    "type": "Water",
+    "category": "Ranged",
+    "power": 110,
+    "accuracy": "100%",
+    "energy": "55"
+  },
+  {
+    "name": "Sea Song",
+    "type": "Water",
+    "category": "Ranged",
+    "power": 60,
+    "accuracy": "100%",
+    "energy": "60"
+  },
+  {
+    "name": "Shell Bash",
+    "type": "Water",
+    "category": "Melee",
+    "power": 110,
+    "accuracy": "100%",
+    "energy": "56"
+  },
+  {
+    "name": "Shell Shrapnel",
+    "type": "Water",
+    "category": "Ranged",
+    "power": 110,
+    "accuracy": "100%",
+    "energy": "56"
+  },
+  {
+    "name": "Soft Water",
+    "type": "Water",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "50"
+  },
+  {
+    "name": "Spray",
+    "type": "Water",
+    "category": "Ranged",
+    "power": 40,
+    "accuracy": "100%",
+    "energy": "20"
+  },
+  {
+    "name": "Submerge",
+    "type": "Water",
+    "category": "Melee",
+    "power": 75,
+    "accuracy": "100%",
+    "energy": "30"
+  },
+  {
+    "name": "Torrential Slash",
+    "type": "Water",
+    "category": "Melee",
+    "power": 95,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Tsunami",
+    "type": "Water",
+    "category": "Ranged",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Vicious Snap",
+    "type": "Water",
+    "category": "Melee",
+    "power": 75,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Water Bomb",
+    "type": "Water",
+    "category": "Ranged",
+    "power": 60,
+    "accuracy": "100%",
+    "energy": "26"
+  },
+  {
+    "name": "Wave Wrecker",
+    "type": "Water",
+    "category": "Melee",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Briar Block",
+    "type": "Plant",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "10%"
+  },
+  {
+    "name": "Bush Whack",
+    "type": "Plant",
+    "category": "Melee",
+    "power": 65,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Carnivorous Snap",
+    "type": "Plant",
+    "category": "Melee",
+    "power": 100,
+    "accuracy": "Sure Hit",
+    "energy": "0"
+  },
+  {
+    "name": "Coconut Bomb",
+    "type": "Plant",
+    "category": "Melee",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Druidic Cleanse",
+    "type": "Plant",
+    "category": "Ranged",
+    "power": 20,
+    "accuracy": "Sure Hit",
+    "energy": "0"
+  },
+  {
+    "name": "Flora Blast",
+    "type": "Plant",
+    "category": "Ranged",
+    "power": 100,
+    "accuracy": "Sure Hit",
+    "energy": "0"
+  },
+  {
+    "name": "Fungus Curse",
+    "type": "Plant",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Harvest",
+    "type": "Plant",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "72"
+  },
+  {
+    "name": "Herbal Remedy",
+    "type": "Plant",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "70"
+  },
+  {
+    "name": "Leaf Barrage",
+    "type": "Plant",
+    "category": "Ranged",
+    "power": 65,
+    "accuracy": "90%",
+    "energy": "30"
+  },
+  {
+    "name": "Life Drain",
+    "type": "Plant",
+    "category": "Ranged",
+    "power": 75,
+    "accuracy": "100%",
+    "energy": "48"
+  },
+  {
+    "name": "Nature's Force",
+    "type": "Plant",
+    "category": "Ranged",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Nature's Rage",
+    "type": "Plant",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "55"
+  },
+  {
+    "name": "Petal Pummel",
+    "type": "Plant",
+    "category": "Melee",
+    "power": 40,
+    "accuracy": "100%",
+    "energy": "20"
+  },
+  {
+    "name": "Photosynthesis",
+    "type": "Plant",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "72"
+  },
+  {
+    "name": "Pine Shot",
+    "type": "Plant",
+    "category": "Ranged",
+    "power": 25,
+    "accuracy": "100%",
+    "energy": "30"
+  },
+  {
+    "name": "Sap Plant",
+    "type": "Plant",
+    "category": "Support",
+    "power": null,
+    "accuracy": "90%",
+    "energy": "30"
+  },
+  {
+    "name": "Snore Spores",
+    "type": "Plant",
+    "category": "Support",
+    "power": null,
+    "accuracy": "90%",
+    "energy": "40"
+  },
+  {
+    "name": "Static Spores",
+    "type": "Plant",
+    "category": "Support",
+    "power": null,
+    "accuracy": "90%",
+    "energy": "25"
+  },
+  {
+    "name": "Take Root",
+    "type": "Plant",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "40"
+  },
+  {
+    "name": "Thistle Slash",
+    "type": "Plant",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "36"
+  },
+  {
+    "name": "Thorn Slam",
+    "type": "Plant",
+    "category": "Melee",
+    "power": 110,
+    "accuracy": "100%",
+    "energy": "55"
+  },
+  {
+    "name": "Timber Sweep",
+    "type": "Plant",
+    "category": "Melee",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Timber Thrash",
+    "type": "Plant",
+    "category": "Melee",
+    "power": 120,
+    "accuracy": "100%",
+    "energy": "60"
+  },
+  {
+    "name": "Trip Root",
+    "type": "Plant",
+    "category": "Ranged",
+    "power": null,
+    "accuracy": "100%",
+    "energy": "30"
+  },
+  {
+    "name": "Vine Lash",
+    "type": "Plant",
+    "category": "Melee",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Wonder Herb",
+    "type": "Plant",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "35"
+  },
+  {
+    "name": "Blindspot Batter",
+    "type": "Light",
+    "category": "Melee",
+    "power": 75,
+    "accuracy": "100%",
+    "energy": "38"
+  },
+  {
+    "name": "Dazzling Barrage",
+    "type": "Light",
+    "category": "Melee",
+    "power": 25,
+    "accuracy": "100%",
+    "energy": "30"
+  },
+  {
+    "name": "Disperse",
+    "type": "Light",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Energy Surge",
+    "type": "Light",
+    "category": "Ranged",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Flare",
+    "type": "Light",
+    "category": "Ranged",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Flash",
+    "type": "Light",
+    "category": "Support",
+    "power": null,
+    "accuracy": "90%",
+    "energy": "25"
+  },
+  {
+    "name": "Flash 'n Flee",
+    "type": "Light",
+    "category": "Ranged",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Flash Pulse",
+    "type": "Light",
+    "category": "Ranged",
+    "power": 85,
+    "accuracy": "90%",
+    "energy": "42"
+  },
+  {
+    "name": "Focus Beam",
+    "type": "Light",
+    "category": "Ranged",
+    "power": 120,
+    "accuracy": "100%",
+    "energy": "60"
+  },
+  {
+    "name": "Gamma Pulse",
+    "type": "Light",
+    "category": "Ranged",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Glow Beam",
+    "type": "Light",
+    "category": "Ranged",
+    "power": 130,
+    "accuracy": "90%",
+    "energy": "60"
+  },
+  {
+    "name": "Hyper Sting",
+    "type": "Light",
+    "category": "Melee",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "55"
+  },
+  {
+    "name": "Light Dash",
+    "type": "Light",
+    "category": "Melee",
+    "power": 40,
+    "accuracy": "100%",
+    "energy": "25"
+  },
+  {
+    "name": "Lightspeed Ray",
+    "type": "Light",
+    "category": "Ranged",
+    "power": 40,
+    "accuracy": "100%",
+    "energy": "25"
+  },
+  {
+    "name": "Luminous Roar",
+    "type": "Light",
+    "category": "Ranged",
+    "power": 75,
+    "accuracy": "90%",
+    "energy": "36"
+  },
+  {
+    "name": "Luster Loot",
+    "type": "Light",
+    "category": "Ranged",
+    "power": 50,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Magnify",
+    "type": "Light",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Miracle Beam",
+    "type": "Light",
+    "category": "Ranged",
+    "power": 100,
+    "accuracy": "Sure Hit",
+    "energy": "0"
+  },
+  {
+    "name": "Nova Blast",
+    "type": "Light",
+    "category": "Ranged",
+    "power": 95,
+    "accuracy": "100%",
+    "energy": "52"
+  },
+  {
+    "name": "Radiant Forecast",
+    "type": "Light",
+    "category": "Ranged",
+    "power": 110,
+    "accuracy": "100%",
+    "energy": "44"
+  },
+  {
+    "name": "Radiant Rush",
+    "type": "Light",
+    "category": "Melee",
+    "power": 100,
+    "accuracy": "90%",
+    "energy": "50"
+  },
+  {
+    "name": "Shine",
+    "type": "Light",
+    "category": "Ranged",
+    "power": 40,
+    "accuracy": "100%",
+    "energy": "20"
+  },
+  {
+    "name": "Solar Punch",
+    "type": "Light",
+    "category": "Melee",
+    "power": 100,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Swiften",
+    "type": "Light",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "40"
+  },
+  {
+    "name": "Aggravate",
+    "type": "Dark",
+    "category": "Ranged",
+    "power": 30,
+    "accuracy": "100%",
+    "energy": "20"
+  },
+  {
+    "name": "Baffle",
+    "type": "Dark",
+    "category": "Support",
+    "power": null,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Bag of Tricks",
+    "type": "Dark",
+    "category": "Support",
+    "power": null,
+    "accuracy": "100%",
+    "energy": "25"
+  },
+  {
+    "name": "Bamboozle",
+    "type": "Dark",
+    "category": "Melee",
+    "power": 60,
+    "accuracy": "Sure Hit",
+    "energy": "26"
+  },
+  {
+    "name": "Blood Drain",
+    "type": "Dark",
+    "category": "Melee",
+    "power": 20,
+    "accuracy": "90%",
+    "energy": "30"
+  },
+  {
+    "name": "Calamitous Crash",
+    "type": "Dark",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Charade",
+    "type": "Dark",
+    "category": "Support",
+    "power": null,
+    "accuracy": "100%",
+    "energy": "25"
+  },
+  {
+    "name": "Chomp",
+    "type": "Dark",
+    "category": "Melee",
+    "power": 45,
+    "accuracy": "100%",
+    "energy": "20"
+  },
+  {
+    "name": "Dark Surge",
+    "type": "Dark",
+    "category": "Ranged",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Dive Bomb",
+    "type": "Dark",
+    "category": "Melee",
+    "power": 60,
+    "accuracy": "90%",
+    "energy": "26"
+  },
+  {
+    "name": "Egg Lob",
+    "type": "Dark",
+    "category": "Ranged",
+    "power": 100,
+    "accuracy": "100%",
+    "energy": "46"
+  },
+  {
+    "name": "Egg Onslaught",
+    "type": "Dark",
+    "category": "Ranged",
+    "power": 125,
+    "accuracy": "Sure Hit",
+    "energy": "0"
+  },
+  {
+    "name": "Egg Storm",
+    "type": "Dark",
+    "category": "Ranged",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "52"
+  },
+  {
+    "name": "Gain Drain",
+    "type": "Dark",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "30"
+  },
+  {
+    "name": "Gloom Fangs",
+    "type": "Dark",
+    "category": "Melee",
+    "power": 75,
+    "accuracy": "90%",
+    "energy": "36"
+  },
+  {
+    "name": "Gnarly Gash",
+    "type": "Dark",
+    "category": "Melee",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Lash Out",
+    "type": "Dark",
+    "category": "Ranged",
+    "power": 140,
+    "accuracy": "100%",
+    "energy": "50%"
+  },
+  {
+    "name": "Last Laugh",
+    "type": "Dark",
+    "category": "Ranged",
+    "power": 100,
+    "accuracy": "Sure Hit",
+    "energy": "0"
+  },
+  {
+    "name": "Mega Chomp",
+    "type": "Dark",
+    "category": "Melee",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Pilfer",
+    "type": "Dark",
+    "category": "Melee",
+    "power": 60,
+    "accuracy": "100%",
+    "energy": "32"
+  },
+  {
+    "name": "Provoke",
+    "type": "Dark",
+    "category": "Support",
+    "power": null,
+    "accuracy": "100%",
+    "energy": "25"
+  },
+  {
+    "name": "Rancorous Rollout",
+    "type": "Dark",
+    "category": "Melee",
+    "power": 85,
+    "accuracy": "100%",
+    "energy": "44"
+  },
+  {
+    "name": "Rant",
+    "type": "Dark",
+    "category": "Ranged",
+    "power": 65,
+    "accuracy": "90%",
+    "energy": "32"
+  },
+  {
+    "name": "Revolution",
+    "type": "Dark",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Shadow Lurk",
+    "type": "Dark",
+    "category": "Ranged",
+    "power": 100,
+    "accuracy": "Sure Hit",
+    "energy": "55"
+  },
+  {
+    "name": "Shadow Pulse",
+    "type": "Dark",
+    "category": "Ranged",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Sharpen",
+    "type": "Dark",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Sinister Shackles",
+    "type": "Dark",
+    "category": "Ranged",
+    "power": 100,
+    "accuracy": "Sure Hit",
+    "energy": "0"
+  },
+  {
+    "name": "Slap Down",
+    "type": "Dark",
+    "category": "Melee",
+    "power": 65,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Soul Drain",
+    "type": "Dark",
+    "category": "Ranged",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Square One",
+    "type": "Dark",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "30"
+  },
+  {
+    "name": "Talent Trade",
+    "type": "Dark",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "40"
+  },
+  {
+    "name": "Tease",
+    "type": "Dark",
+    "category": "Support",
+    "power": null,
+    "accuracy": "100%",
+    "energy": "20"
+  },
+  {
+    "name": "Tricky Tactics",
+    "type": "Dark",
+    "category": "Melee",
+    "power": 95,
+    "accuracy": "100%",
+    "energy": "55"
+  },
+  {
+    "name": "Bitter Cold",
+    "type": "Ice",
+    "category": "Support",
+    "power": null,
+    "accuracy": "90%",
+    "energy": "35"
+  },
+  {
+    "name": "Brain Freeze",
+    "type": "Ice",
+    "category": "Ranged",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "44"
+  },
+  {
+    "name": "Chilly Chomp",
+    "type": "Ice",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Deep Freeze",
+    "type": "Ice",
+    "category": "Ranged",
+    "power": 75,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Dual Frostblade",
+    "type": "Ice",
+    "category": "Melee",
+    "power": 50,
+    "accuracy": "90%",
+    "energy": "50"
+  },
+  {
+    "name": "Flurry",
+    "type": "Ice",
+    "category": "Ranged",
+    "power": 40,
+    "accuracy": "100%",
+    "energy": "22"
+  },
+  {
+    "name": "Frigid Frenzy",
+    "type": "Ice",
+    "category": "Melee",
+    "power": 25,
+    "accuracy": "100%",
+    "energy": "30"
+  },
+  {
+    "name": "Frost Beam",
+    "type": "Ice",
+    "category": "Ranged",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Frost Blast",
+    "type": "Ice",
+    "category": "Ranged",
+    "power": 110,
+    "accuracy": "80%",
+    "energy": "60"
+  },
+  {
+    "name": "Frost Breath",
+    "type": "Ice",
+    "category": "Ranged",
+    "power": 60,
+    "accuracy": "100%",
+    "energy": "38"
+  },
+  {
+    "name": "Frost Punch",
+    "type": "Ice",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Frostspine Surge",
+    "type": "Ice",
+    "category": "Melee",
+    "power": 125,
+    "accuracy": "Sure Hit",
+    "energy": "0"
+  },
+  {
+    "name": "Ice Hammer",
+    "type": "Ice",
+    "category": "Melee",
+    "power": 95,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Icicle Fangs",
+    "type": "Ice",
+    "category": "Melee",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Icicle Trap",
+    "type": "Ice",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "45"
+  },
+  {
+    "name": "Icicle Tremor",
+    "type": "Ice",
+    "category": "Melee",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Out of Order",
+    "type": "Ice",
+    "category": "Ranged",
+    "power": 150,
+    "accuracy": "100%",
+    "energy": "60"
+  },
+  {
+    "name": "Peppermint Breath",
+    "type": "Ice",
+    "category": "Ranged",
+    "power": 75,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Sleet Shot",
+    "type": "Ice",
+    "category": "Ranged",
+    "power": 55,
+    "accuracy": "95%",
+    "energy": "28"
+  },
+  {
+    "name": "Snot Shot",
+    "type": "Ice",
+    "category": "Ranged",
+    "power": 60,
+    "accuracy": "100%",
+    "energy": "30"
+  },
+  {
+    "name": "Snowdozer",
+    "type": "Ice",
+    "category": "Melee",
+    "power": 30,
+    "accuracy": "90%",
+    "energy": "24"
+  },
+  {
+    "name": "Spike Rush",
+    "type": "Ice",
+    "category": "Melee",
+    "power": 40,
+    "accuracy": "100%",
+    "energy": "25"
+  },
+  {
+    "name": "Winter's Fury",
+    "type": "Ice",
+    "category": "Melee",
+    "power": 30,
+    "accuracy": "100%",
+    "energy": "55"
+  },
+  {
+    "name": "Electro Blast",
+    "type": "Electric",
+    "category": "Ranged",
+    "power": 125,
+    "accuracy": "Sure Hit",
+    "energy": "0"
+  },
+  {
+    "name": "Electro-Punch",
+    "type": "Electric",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Electroburst",
+    "type": "Electric",
+    "category": "Ranged",
+    "power": 100,
+    "accuracy": "90%",
+    "energy": "54"
+  },
+  {
+    "name": "Energize",
+    "type": "Electric",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Fulgur Fangs",
+    "type": "Electric",
+    "category": "Melee",
+    "power": 100,
+    "accuracy": "Sure Hit",
+    "energy": "0"
+  },
+  {
+    "name": "Jolt",
+    "type": "Electric",
+    "category": "Ranged",
+    "power": 40,
+    "accuracy": "100%",
+    "energy": "25"
+  },
+  {
+    "name": "Jump Start",
+    "type": "Electric",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "40"
+  },
+  {
+    "name": "Power Draw",
+    "type": "Electric",
+    "category": "Ranged",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Power Siphon",
+    "type": "Electric",
+    "category": "Melee",
+    "power": 20,
+    "accuracy": "90%",
+    "energy": "32"
+  },
+  {
+    "name": "Power Surge",
+    "type": "Electric",
+    "category": "Ranged",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Precision Bolt",
+    "type": "Electric",
+    "category": "Ranged",
+    "power": 60,
+    "accuracy": "Sure Hit",
+    "energy": "26"
+  },
+  {
+    "name": "Recharge",
+    "type": "Electric",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "50"
+  },
+  {
+    "name": "Static Shock",
+    "type": "Electric",
+    "category": "Ranged",
+    "power": 40,
+    "accuracy": "100%",
+    "energy": "20"
+  },
+  {
+    "name": "Storm Summon",
+    "type": "Electric",
+    "category": "Ranged",
+    "power": 50,
+    "accuracy": "100%",
+    "energy": "46"
+  },
+  {
+    "name": "Strategic Surge",
+    "type": "Electric",
+    "category": "Ranged",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Stun",
+    "type": "Electric",
+    "category": "Support",
+    "power": null,
+    "accuracy": "90%",
+    "energy": "35"
+  },
+  {
+    "name": "Tase",
+    "type": "Electric",
+    "category": "Melee",
+    "power": 20,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Thunder Blast",
+    "type": "Electric",
+    "category": "Ranged",
+    "power": 110,
+    "accuracy": "80%",
+    "energy": "60"
+  },
+  {
+    "name": "Thunder Chomp",
+    "type": "Electric",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Thunder Clap",
+    "type": "Electric",
+    "category": "Melee",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Thunder Crash",
+    "type": "Electric",
+    "category": "Melee",
+    "power": 95,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Thunder Slam",
+    "type": "Electric",
+    "category": "Melee",
+    "power": 65,
+    "accuracy": "100%",
+    "energy": "26"
+  },
+  {
+    "name": "Thunderstorm",
+    "type": "Electric",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Thunderstrike",
+    "type": "Electric",
+    "category": "Ranged",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Zip-Zap",
+    "type": "Electric",
+    "category": "Ranged",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Air Blade",
+    "type": "Air",
+    "category": "Ranged",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Air Shot",
+    "type": "Air",
+    "category": "Ranged",
+    "power": 40,
+    "accuracy": "100%",
+    "energy": "20"
+  },
+  {
+    "name": "Air Whip",
+    "type": "Air",
+    "category": "Ranged",
+    "power": 60,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Bluster Burst",
+    "type": "Air",
+    "category": "Melee",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Cyclone Slam",
+    "type": "Air",
+    "category": "Melee",
+    "power": 60,
+    "accuracy": "Sure Hit",
+    "energy": "26"
+  },
+  {
+    "name": "Cyclone Vortex",
+    "type": "Air",
+    "category": "Melee",
+    "power": 100,
+    "accuracy": "80%",
+    "energy": "52"
+  },
+  {
+    "name": "Double Beat",
+    "type": "Air",
+    "category": "Melee",
+    "power": 40,
+    "accuracy": "90%",
+    "energy": "40"
+  },
+  {
+    "name": "Gale Force",
+    "type": "Air",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Gust",
+    "type": "Air",
+    "category": "Support",
+    "power": null,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Jet Stream",
+    "type": "Air",
+    "category": "Ranged",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Nosedive",
+    "type": "Air",
+    "category": "Melee",
+    "power": 95,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Peck",
+    "type": "Air",
+    "category": "Melee",
+    "power": 35,
+    "accuracy": "100%",
+    "energy": "15"
+  },
+  {
+    "name": "Perch",
+    "type": "Air",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "72"
+  },
+  {
+    "name": "Ruffled Feathers",
+    "type": "Air",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "10%"
+  },
+  {
+    "name": "Scavenge",
+    "type": "Air",
+    "category": "Melee",
+    "power": 60,
+    "accuracy": "100%",
+    "energy": "32"
+  },
+  {
+    "name": "Second Wind",
+    "type": "Air",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "0"
+  },
+  {
+    "name": "Tempest",
+    "type": "Air",
+    "category": "Ranged",
+    "power": null,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Typhoon",
+    "type": "Air",
+    "category": "Ranged",
+    "power": 110,
+    "accuracy": "80%",
+    "energy": "60"
+  },
+  {
+    "name": "Wing Slap",
+    "type": "Air",
+    "category": "Melee",
+    "power": 60,
+    "accuracy": "100%",
+    "energy": "26"
+  },
+  {
+    "name": "Battering Ram",
+    "type": "Bug",
+    "category": "Melee",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Bloodmeal",
+    "type": "Bug",
+    "category": "Melee",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Bug Bite",
+    "type": "Bug",
+    "category": "Melee",
+    "power": 30,
+    "accuracy": "100%",
+    "energy": "20"
+  },
+  {
+    "name": "Clamp Claw",
+    "type": "Bug",
+    "category": "Melee",
+    "power": 85,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Counter Poise",
+    "type": "Bug",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Discordance",
+    "type": "Bug",
+    "category": "Ranged",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Double Sting",
+    "type": "Bug",
+    "category": "Melee",
+    "power": 25,
+    "accuracy": "100%",
+    "energy": "28"
+  },
+  {
+    "name": "Lunge",
+    "type": "Bug",
+    "category": "Melee",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Molt",
+    "type": "Bug",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Mystic Breeze",
+    "type": "Bug",
+    "category": "Ranged",
+    "power": 60,
+    "accuracy": "100%",
+    "energy": "30"
+  },
+  {
+    "name": "Parasitize",
+    "type": "Bug",
+    "category": "Melee",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Pester",
+    "type": "Bug",
+    "category": "Ranged",
+    "power": 50,
+    "accuracy": "100%",
+    "energy": "32"
+  },
+  {
+    "name": "Pestilence",
+    "type": "Bug",
+    "category": "Ranged",
+    "power": 60,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Pheroblast",
+    "type": "Bug",
+    "category": "Ranged",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Savage Horn",
+    "type": "Bug",
+    "category": "Melee",
+    "power": 120,
+    "accuracy": "85%",
+    "energy": "60"
+  },
+  {
+    "name": "Stealth Assault",
+    "type": "Bug",
+    "category": "Melee",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "60"
+  },
+  {
+    "name": "Twirly Whirl",
+    "type": "Bug",
+    "category": "Ranged",
+    "power": 75,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Web Shot",
+    "type": "Bug",
+    "category": "Support",
+    "power": null,
+    "accuracy": "90%",
+    "energy": "10"
+  },
+  {
+    "name": "Boulder Blast",
+    "type": "Earth",
+    "category": "Ranged",
+    "power": 25,
+    "accuracy": "100%",
+    "energy": "30"
+  },
+  {
+    "name": "Burrow",
+    "type": "Earth",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "15"
+  },
+  {
+    "name": "Capriole",
+    "type": "Earth",
+    "category": "Melee",
+    "power": 105,
+    "accuracy": "85%",
+    "energy": "52"
+  },
+  {
+    "name": "Clay Slap",
+    "type": "Earth",
+    "category": "Melee",
+    "power": 60,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Earthquake",
+    "type": "Earth",
+    "category": "Melee",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Hyper Blitz",
+    "type": "Earth",
+    "category": "Melee",
+    "power": 120,
+    "accuracy": "100%",
+    "energy": "85"
+  },
+  {
+    "name": "Landslide",
+    "type": "Earth",
+    "category": "Ranged",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Muck Buck",
+    "type": "Earth",
+    "category": "Melee",
+    "power": 95,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Mud Spatter",
+    "type": "Earth",
+    "category": "Ranged",
+    "power": 55,
+    "accuracy": "100%",
+    "energy": "30"
+  },
+  {
+    "name": "Mudslide",
+    "type": "Earth",
+    "category": "Ranged",
+    "power": 50,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Pebble Toss",
+    "type": "Earth",
+    "category": "Ranged",
+    "power": 30,
+    "accuracy": "100%",
+    "energy": "15"
+  },
+  {
+    "name": "Quicksand",
+    "type": "Earth",
+    "category": "Ranged",
+    "power": 60,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Rock Slide",
+    "type": "Earth",
+    "category": "Ranged",
+    "power": 60,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Tamp",
+    "type": "Earth",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Undermine",
+    "type": "Earth",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Yeti's Wrath",
+    "type": "Earth",
+    "category": "Melee",
+    "power": 120,
+    "accuracy": "100%",
+    "energy": "60"
+  },
+  {
+    "name": "Baneful Bash",
+    "type": "Toxic",
+    "category": "Melee",
+    "power": 85,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Baneful Gnash",
+    "type": "Toxic",
+    "category": "Melee",
+    "power": 95,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Barb Trap",
+    "type": "Toxic",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "10%"
+  },
+  {
+    "name": "Bone Crunch",
+    "type": "Toxic",
+    "category": "Melee",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "46"
+  },
+  {
+    "name": "Canister Burst",
+    "type": "Toxic",
+    "category": "Ranged",
+    "power": 25,
+    "accuracy": "95%",
+    "energy": "35"
+  },
+  {
+    "name": "Corrode",
+    "type": "Toxic",
+    "category": "Ranged",
+    "power": 40,
+    "accuracy": "100%",
+    "energy": "24"
+  },
+  {
+    "name": "Gobble Goop",
+    "type": "Toxic",
+    "category": "Ranged",
+    "power": 60,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Graffiti",
+    "type": "Toxic",
+    "category": "Ranged",
+    "power": 70,
+    "accuracy": "90%",
+    "energy": "50"
+  },
+  {
+    "name": "Muck Blast",
+    "type": "Toxic",
+    "category": "Ranged",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Oil Leak",
+    "type": "Toxic",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "10"
+  },
+  {
+    "name": "Overconsume",
+    "type": "Toxic",
+    "category": "Melee",
+    "power": 110,
+    "accuracy": "100%",
+    "energy": "30"
+  },
+  {
+    "name": "Paint Shower",
+    "type": "Toxic",
+    "category": "Ranged",
+    "power": 110,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Poison",
+    "type": "Toxic",
+    "category": "Support",
+    "power": null,
+    "accuracy": "90%",
+    "energy": "25"
+  },
+  {
+    "name": "Poison Barbs",
+    "type": "Toxic",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Slime",
+    "type": "Toxic",
+    "category": "Ranged",
+    "power": 65,
+    "accuracy": "100%",
+    "energy": "28"
+  },
+  {
+    "name": "Sting",
+    "type": "Toxic",
+    "category": "Melee",
+    "power": 15,
+    "accuracy": "100%",
+    "energy": "10"
+  },
+  {
+    "name": "Toxiblast",
+    "type": "Toxic",
+    "category": "Ranged",
+    "power": 75,
+    "accuracy": "100%",
+    "energy": "36"
+  },
+  {
+    "name": "Toxic Spores",
+    "type": "Toxic",
+    "category": "Support",
+    "power": null,
+    "accuracy": "90%",
+    "energy": "25"
+  },
+  {
+    "name": "Toxic Tail",
+    "type": "Toxic",
+    "category": "Melee",
+    "power": 50,
+    "accuracy": "100%",
+    "energy": "30"
+  },
+  {
+    "name": "Venom Chomp",
+    "type": "Toxic",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Venom Slash",
+    "type": "Toxic",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Airstrike",
+    "type": "Metal",
+    "category": "Ranged",
+    "power": 125,
+    "accuracy": "Sure Hit",
+    "energy": "0"
+  },
+  {
+    "name": "Armor Down",
+    "type": "Metal",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Barbs",
+    "type": "Metal",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "20"
+  },
+  {
+    "name": "Bash",
+    "type": "Metal",
+    "category": "Melee",
+    "power": 50,
+    "accuracy": "100%",
+    "energy": "20"
+  },
+  {
+    "name": "Clamp",
+    "type": "Metal",
+    "category": "Melee",
+    "power": 45,
+    "accuracy": "100%",
+    "energy": "22"
+  },
+  {
+    "name": "Clean Up",
+    "type": "Metal",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "50"
+  },
+  {
+    "name": "Complete Demolition",
+    "type": "Metal",
+    "category": "Melee",
+    "power": 150,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Cosmic Chime",
+    "type": "Metal",
+    "category": "Ranged",
+    "power": 100,
+    "accuracy": "100%",
+    "energy": "58"
+  },
+  {
+    "name": "Dart Burst",
+    "type": "Metal",
+    "category": "Ranged",
+    "power": 15,
+    "accuracy": "85%",
+    "energy": "40"
+  },
+  {
+    "name": "Double Whack",
+    "type": "Metal",
+    "category": "Melee",
+    "power": 35,
+    "accuracy": "90%",
+    "energy": "34"
+  },
+  {
+    "name": "Forged Claws",
+    "type": "Metal",
+    "category": "Melee",
+    "power": 100,
+    "accuracy": "80%",
+    "energy": "52"
+  },
+  {
+    "name": "Heavy Bash",
+    "type": "Metal",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "36"
+  },
+  {
+    "name": "Holy Slash",
+    "type": "Metal",
+    "category": "Ranged",
+    "power": 75,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Mandible Crusher",
+    "type": "Metal",
+    "category": "Melee",
+    "power": 100,
+    "accuracy": "80%",
+    "energy": "54"
+  },
+  {
+    "name": "Mass Impact",
+    "type": "Metal",
+    "category": "Melee",
+    "power": null,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Metal Blast",
+    "type": "Metal",
+    "category": "Ranged",
+    "power": 85,
+    "accuracy": "100%",
+    "energy": "42"
+  },
+  {
+    "name": "Metal Shriek",
+    "type": "Metal",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Metal Swipes",
+    "type": "Metal",
+    "category": "Melee",
+    "power": 20,
+    "accuracy": "95%",
+    "energy": "20"
+  },
+  {
+    "name": "Razor Slash",
+    "type": "Metal",
+    "category": "Melee",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Reflection Burst",
+    "type": "Metal",
+    "category": "Ranged",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Rocket Jab",
+    "type": "Metal",
+    "category": "Melee",
+    "power": 40,
+    "accuracy": "100%",
+    "energy": "25"
+  },
+  {
+    "name": "Ruthless Feast",
+    "type": "Metal",
+    "category": "Melee",
+    "power": 35,
+    "accuracy": "Sure Hit",
+    "energy": "0"
+  },
+  {
+    "name": "Searing Steel",
+    "type": "Metal",
+    "category": "Melee",
+    "power": 85,
+    "accuracy": "100%",
+    "energy": "48"
+  },
+  {
+    "name": "Shard Storm",
+    "type": "Metal",
+    "category": "Ranged",
+    "power": 100,
+    "accuracy": "90%",
+    "energy": "55"
+  },
+  {
+    "name": "Skilled Swipe",
+    "type": "Metal",
+    "category": "Melee",
+    "power": 20,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Steel Crusher",
+    "type": "Metal",
+    "category": "Melee",
+    "power": 90,
+    "accuracy": "90%",
+    "energy": "50"
+  },
+  {
+    "name": "Steel Grit",
+    "type": "Metal",
+    "category": "Melee",
+    "power": null,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Steel Trap",
+    "type": "Metal",
+    "category": "Melee",
+    "power": 60,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Steelspine Surge",
+    "type": "Metal",
+    "category": "Melee",
+    "power": 125,
+    "accuracy": "Sure Hit",
+    "energy": "0"
+  },
+  {
+    "name": "Tune-up",
+    "type": "Metal",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "15"
+  },
+  {
+    "name": "Vice Jaws",
+    "type": "Metal",
+    "category": "Melee",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Ancient Roar",
+    "type": "Ancient",
+    "category": "Support",
+    "power": null,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Augment",
+    "type": "Ancient",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Bane of Haste",
+    "type": "Ancient",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "50"
+  },
+  {
+    "name": "Bane of Wielding",
+    "type": "Ancient",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "50"
+  },
+  {
+    "name": "Beast's Slumber",
+    "type": "Ancient",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "65"
+  },
+  {
+    "name": "Confound",
+    "type": "Ancient",
+    "category": "Ranged",
+    "power": 40,
+    "accuracy": "100%",
+    "energy": "18"
+  },
+  {
+    "name": "Dino Claws",
+    "type": "Ancient",
+    "category": "Melee",
+    "power": 45,
+    "accuracy": "100%",
+    "energy": "24"
+  },
+  {
+    "name": "Draco Beam",
+    "type": "Ancient",
+    "category": "Ranged",
+    "power": 130,
+    "accuracy": "90%",
+    "energy": "60"
+  },
+  {
+    "name": "Dragon Horn",
+    "type": "Ancient",
+    "category": "Melee",
+    "power": 100,
+    "accuracy": "80%",
+    "energy": "50"
+  },
+  {
+    "name": "Elemental Burst",
+    "type": "Ancient",
+    "category": "Ranged",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Energy Break",
+    "type": "Ancient",
+    "category": "Ranged",
+    "power": 85,
+    "accuracy": "100%",
+    "energy": "54"
+  },
+  {
+    "name": "Far Enchantment",
+    "type": "Ancient",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "40"
+  },
+  {
+    "name": "Goop Spout",
+    "type": "Ancient",
+    "category": "Support",
+    "power": null,
+    "accuracy": "90%",
+    "energy": "35"
+  },
+  {
+    "name": "Meteor Crash",
+    "type": "Ancient",
+    "category": "Ranged",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Meteor Smash",
+    "type": "Ancient",
+    "category": "Melee",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Near Enchantment",
+    "type": "Ancient",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "40"
+  },
+  {
+    "name": "Outburst",
+    "type": "Ancient",
+    "category": "Melee",
+    "power": 125,
+    "accuracy": "100%",
+    "energy": "60"
+  },
+  {
+    "name": "Primal Slash",
+    "type": "Ancient",
+    "category": "Melee",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Savage Greed",
+    "type": "Ancient",
+    "category": "Melee",
+    "power": 95,
+    "accuracy": "90%",
+    "energy": "52"
+  },
+  {
+    "name": "Shrewd Blast",
+    "type": "Ancient",
+    "category": "Ranged",
+    "power": 70,
+    "accuracy": "Sure Hit",
+    "energy": "42"
+  },
+  {
+    "name": "Apparition",
+    "type": "Spirit",
+    "category": "Ranged",
+    "power": 90,
+    "accuracy": "Sure Hit",
+    "energy": "55"
+  },
+  {
+    "name": "Emulate",
+    "type": "Spirit",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Fade Away",
+    "type": "Spirit",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Final Ruse",
+    "type": "Spirit",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "40"
+  },
+  {
+    "name": "Frightful Surprise",
+    "type": "Spirit",
+    "category": "Melee",
+    "power": 100,
+    "accuracy": "100%",
+    "energy": "0"
+  },
+  {
+    "name": "Ghostly Howl",
+    "type": "Spirit",
+    "category": "Ranged",
+    "power": 75,
+    "accuracy": "Sure Hit",
+    "energy": "38"
+  },
+  {
+    "name": "Harrow",
+    "type": "Spirit",
+    "category": "Melee",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Hazy Shroud",
+    "type": "Spirit",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Impersonate",
+    "type": "Spirit",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "45"
+  },
+  {
+    "name": "Oppress",
+    "type": "Spirit",
+    "category": "Ranged",
+    "power": 60,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Phantom Blast",
+    "type": "Spirit",
+    "category": "Ranged",
+    "power": 110,
+    "accuracy": "80%",
+    "energy": "60"
+  },
+  {
+    "name": "Phantom Slash",
+    "type": "Spirit",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "36"
+  },
+  {
+    "name": "Revival",
+    "type": "Spirit",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "72"
+  },
+  {
+    "name": "Shadow Sprint",
+    "type": "Spirit",
+    "category": "Melee",
+    "power": 40,
+    "accuracy": "100%",
+    "energy": "25"
+  },
+  {
+    "name": "Shatter",
+    "type": "Spirit",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "90%",
+    "energy": "50"
+  },
+  {
+    "name": "Skulk",
+    "type": "Spirit",
+    "category": "Ranged",
+    "power": null,
+    "accuracy": "100%",
+    "energy": "30"
+  },
+  {
+    "name": "Soul Harvest",
+    "type": "Spirit",
+    "category": "Melee",
+    "power": 60,
+    "accuracy": "100%",
+    "energy": "30"
+  },
+  {
+    "name": "Soul Storm",
+    "type": "Spirit",
+    "category": "Melee",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Spectral Burst",
+    "type": "Spirit",
+    "category": "Ranged",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Spite",
+    "type": "Spirit",
+    "category": "Ranged",
+    "power": null,
+    "accuracy": "90%",
+    "energy": "40"
+  },
+  {
+    "name": "Startle",
+    "type": "Spirit",
+    "category": "Melee",
+    "power": 30,
+    "accuracy": "100%",
+    "energy": "15"
+  },
+  {
+    "name": "Stupefy",
+    "type": "Spirit",
+    "category": "Ranged",
+    "power": 30,
+    "accuracy": "100%",
+    "energy": "25"
+  },
+  {
+    "name": "Trick Shot",
+    "type": "Spirit",
+    "category": "Ranged",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "All or Nothing",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": 150,
+    "accuracy": "100%",
+    "energy": "60"
+  },
+  {
+    "name": "Aura Burst",
+    "type": "Brawler",
+    "category": "Ranged",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Banana Slam",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": 95,
+    "accuracy": "Sure Hit",
+    "energy": "55"
+  },
+  {
+    "name": "Bludgeon",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": 65,
+    "accuracy": "100%",
+    "energy": "36"
+  },
+  {
+    "name": "Body Crash",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Boom Bash",
+    "type": "Brawler",
+    "category": "Ranged",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Brawn Boost",
+    "type": "Brawler",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Buck Up",
+    "type": "Brawler",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "20"
+  },
+  {
+    "name": "Bulk Up",
+    "type": "Brawler",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Chop",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": 60,
+    "accuracy": "90%",
+    "energy": "30"
+  },
+  {
+    "name": "Clawber",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": 100,
+    "accuracy": "100%",
+    "energy": "55"
+  },
+  {
+    "name": "Counter Assault",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": null,
+    "accuracy": "100%",
+    "energy": "25"
+  },
+  {
+    "name": "Counter Stance",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Discipline",
+    "type": "Brawler",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "50"
+  },
+  {
+    "name": "Double Swipe",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": 50,
+    "accuracy": "90%",
+    "energy": "45"
+  },
+  {
+    "name": "Driving Force",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": 60,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Heart Break",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": 50,
+    "accuracy": "100%",
+    "energy": "25"
+  },
+  {
+    "name": "Hook Wave",
+    "type": "Brawler",
+    "category": "Ranged",
+    "power": 50,
+    "accuracy": "100%",
+    "energy": "20"
+  },
+  {
+    "name": "Hop Kick",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": 60,
+    "accuracy": "90%",
+    "energy": "30"
+  },
+  {
+    "name": "Horn-Dashi",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Junglejutsu",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Mega Kick",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": 100,
+    "accuracy": "90%",
+    "energy": "45"
+  },
+  {
+    "name": "Mega Punch",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Pep Jab",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Preemptive Strike",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": 20,
+    "accuracy": "100%",
+    "energy": "25"
+  },
+  {
+    "name": "Punch",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": 45,
+    "accuracy": "100%",
+    "energy": "20"
+  },
+  {
+    "name": "Quick Punch",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": 40,
+    "accuracy": "100%",
+    "energy": "25"
+  },
+  {
+    "name": "Rogue Assault",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": 120,
+    "accuracy": "100%",
+    "energy": "60"
+  },
+  {
+    "name": "Rough Up",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Shadowbox",
+    "type": "Brawler",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Swat",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": 45,
+    "accuracy": "100%",
+    "energy": "32"
+  },
+  {
+    "name": "Vital Jab",
+    "type": "Brawler",
+    "category": "Melee",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Vital Surge",
+    "type": "Brawler",
+    "category": "Ranged",
+    "power": 110,
+    "accuracy": "80%",
+    "energy": "55"
+  },
+  {
+    "name": "Brain Exercise",
+    "type": "Mind",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Brainwash",
+    "type": "Mind",
+    "category": "Ranged",
+    "power": 50,
+    "accuracy": "100%",
+    "energy": "24"
+  },
+  {
+    "name": "Cerebral Slash",
+    "type": "Mind",
+    "category": "Melee",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "36"
+  },
+  {
+    "name": "Dissipate",
+    "type": "Mind",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "45"
+  },
+  {
+    "name": "Déjà Vu",
+    "type": "Mind",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "30"
+  },
+  {
+    "name": "Empathize",
+    "type": "Mind",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "40"
+  },
+  {
+    "name": "Flabbergast",
+    "type": "Mind",
+    "category": "Ranged",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "36"
+  },
+  {
+    "name": "Foul Chant",
+    "type": "Mind",
+    "category": "Ranged",
+    "power": 110,
+    "accuracy": "70%",
+    "energy": "45"
+  },
+  {
+    "name": "Health Gift",
+    "type": "Mind",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "40"
+  },
+  {
+    "name": "Hypnotize",
+    "type": "Mind",
+    "category": "Support",
+    "power": null,
+    "accuracy": "90%",
+    "energy": "40"
+  },
+  {
+    "name": "Judgement",
+    "type": "Mind",
+    "category": "Melee",
+    "power": 85,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Memorize",
+    "type": "Mind",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Mind Drain",
+    "type": "Mind",
+    "category": "Ranged",
+    "power": 75,
+    "accuracy": "100%",
+    "energy": "48"
+  },
+  {
+    "name": "Mind's Eye",
+    "type": "Mind",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "15"
+  },
+  {
+    "name": "Peace of Mind",
+    "type": "Mind",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "25"
+  },
+  {
+    "name": "Psychal Chomp",
+    "type": "Mind",
+    "category": "Melee",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Psychal Slap",
+    "type": "Mind",
+    "category": "Melee",
+    "power": 85,
+    "accuracy": "100%",
+    "energy": "45"
+  },
+  {
+    "name": "Psycho Blast",
+    "type": "Mind",
+    "category": "Ranged",
+    "power": 90,
+    "accuracy": "100%",
+    "energy": "50"
+  },
+  {
+    "name": "Return to Sender",
+    "type": "Mind",
+    "category": "Ranged",
+    "power": null,
+    "accuracy": "100%",
+    "energy": "25"
+  },
+  {
+    "name": "Serene Gift",
+    "type": "Mind",
+    "category": "Support",
+    "power": null,
+    "accuracy": "N/A",
+    "energy": "72"
+  },
+  {
+    "name": "Splitting Headache",
+    "type": "Mind",
+    "category": "Ranged",
+    "power": 70,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Stratagem",
+    "type": "Mind",
+    "category": "Ranged",
+    "power": 80,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Telekinetic Sweep",
+    "type": "Mind",
+    "category": "Melee",
+    "power": 90,
+    "accuracy": "90%",
+    "energy": "45"
+  },
+  {
+    "name": "Adaptive Assault",
+    "type": "Various",
+    "category": "Various",
+    "power": 75,
+    "accuracy": "100%",
+    "energy": "35"
+  },
+  {
+    "name": "Expert Onslaught",
+    "type": "Various",
+    "category": "Various",
+    "power": 75,
+    "accuracy": "100%",
+    "energy": "40"
+  },
+  {
+    "name": "Fusion Barrage",
+    "type": "Various",
+    "category": "Various",
+    "power": 25,
+    "accuracy": "Sure Hit",
+    "energy": "0"
+  }
+]

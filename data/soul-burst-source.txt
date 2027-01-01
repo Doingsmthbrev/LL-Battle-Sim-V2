@@ -1,0 +1,482 @@
+Regular Form	Burst Crystal	Soul Burst Form
+Loomian	Base Stats	Abilities	Loomian	Base Stats	Ability	Soul Move
+Florant-menu
+#036
+Florant
+Plant/Bug	Health:	105	Mystery Toxins / Woodsman
+Secret: Drainage	
+Floraburst
+Floraburst
+Florant-Flychomp-menu
+Flychomp
+Florant
+Plant/Bug	Health:	105	
+Power Jaw
+Carnivorous Snap
+Energy:	88	Energy:	88
+M. Atk:	55	M. Atk:	123
+M. Def:	105	M. Def:	112
+R. Atk:	82	R. Atk:	55
+R. Def:	105	R. Def:	112
+Speed:	35	Speed:	50
+Total:	575	Total:	645
+Gastroak-menu
+#049
+Gastroak
+Plant	Health:	120	Mystery Toxins / Ungracious Host
+Secret: Slimy	
+Gastroburst
+Gastroburst
+Gastroak-Terraform-menu
+Terraform
+Gastroak
+Plant/Earth	Health:	140	
+Insulated
+Flora Blast
+Energy:	88	Energy:	88
+M. Atk:	60	M. Atk:	60
+M. Def:	40	M. Def:	45
+R. Atk:	92	R. Atk:	107
+R. Def:	120	R. Def:	140
+Speed:	55	Speed:	65
+Total:	575	Total:	645
+Eruptidon-menu
+#066
+Eruptidon
+Fire	Health:	81	Combustible / Scorching Skin
+Secret: Pyro	
+Eruptiburst
+Eruptiburst
+Eruptidon-Magmadire-menu
+Magmadire
+Eruptidon
+Fire/Earth	Health:	81	
+Pyro Pro
+Hellstorm
+Energy:	90	Energy:	90
+M. Atk:	94	M. Atk:	104
+M. Def:	74	M. Def:	90
+R. Atk:	105	R. Atk:	127
+R. Def:	89	R. Def:	94
+Speed:	77	Speed:	80
+Total:	610	Total:	666
+Krakaloa-menu
+#068
+Krakaloa
+Fire	Health:	95	Volcanic / Scorching Skin
+Secret: Combustible	
+Krakaburst
+Krakaburst
+Krakaloa-Lavafiend-menu
+Lavafiend
+Krakaloa
+Fire/Spirit	Health:	115	
+Heat Summon
+Eruption
+Energy:	125	Energy:	125
+M. Atk:	58	M. Atk:	63
+M. Def:	95	M. Def:	105
+R. Atk:	91	R. Atk:	126
+R. Def:	99	R. Def:	109
+Speed:	22	Speed:	12
+Total:	585	Total:	655
+Icigool-menu
+#078
+Icigool
+Spirit/Ice	Health:	95	Parting Gift / Expertise
+Secret: Power Jaw	
+Iciburst
+Iciburst
+Icigool-Incarnate-menu
+Incarnate
+Icigool
+Spirit/Ice	Health:	105	
+Party Trick
+Frightful Surprise
+Energy:	69	Energy:	99
+M. Atk:	112	M. Atk:	132
+M. Def:	94	M. Def:	104
+R. Atk:	35	R. Atk:	44
+R. Def:	81	R. Def:	91
+Speed:	39	Speed:	50
+Total:	525	Total:	625
+Stratusoar-menu
+#084
+Stratusoar
+Metal/Air	Health:	100	Clutch / Frail Armor
+Secret: Toxic Filter	
+Stratuburst
+Stratuburst
+Stratusoar-Jetwing-menu
+Jetwing
+Stratusoar
+Metal/Air	Health:	100	
+Turbulent
+Airstrike
+Energy:	80	Energy:	100
+M. Atk:	49	M. Atk:	66
+M. Def:	77	M. Def:	67
+R. Atk:	105	R. Atk:	135
+R. Def:	108	R. Def:	78
+Speed:	81	Speed:	119
+Total:	600	Total:	665
+Skelic-menu
+#100
+Skelic
+Ancient/Water	Health:	89	Combative / Bitter Touch
+Secret: Brute Force	
+Skeliburst
+Skeliburst
+Skelic-Seascourge-menu
+Seascourge
+Skelic
+Ancient/Water	Health:	109	
+Rain Rush
+Heedless Rush
+Energy:	100	Energy:	100
+M. Atk:	104	M. Atk:	134
+M. Def:	82	M. Def:	92
+R. Atk:	55	R. Atk:	65
+R. Def:	73	R. Def:	78
+Speed:	87	Speed:	77
+Total:	590	Total:	655
+Joltooth-menu
+#102
+Joltooth
+Ancient/Electric	Health:	94	Ambush / Driven
+Secret: Overcharged	
+Joltburst
+Joltburst
+Joltooth-Thunderking-menu
+Thunderking
+Joltooth
+Ancient/Electric	Health:	94	
+Royal Decree
+Fulgur Fangs
+Energy:	89	Energy:	89
+M. Atk:	126	M. Atk:	136
+M. Def:	87	M. Def:	87
+R. Atk:	56	R. Atk:	66
+R. Def:	84	R. Def:	84
+Speed:	69	Speed:	109
+Total:	605	Total:	665
+Hoganosh-menu
+#125
+Hoganosh
+Fire	Health:	84	Caddie / Madcap
+Secret: Sweet Touch	
+Noshburst
+Noshburst
+Hoganosh-Atomic-menu
+Atomic
+Hoganosh
+Fire	Health:	89	
+Gorge
+Meltdown
+Energy:	88	Energy:	93
+M. Atk:	109	M. Atk:	129
+M. Def:	90	M. Def:	95
+R. Atk:	57	R. Atk:	67
+R. Def:	109	R. Def:	114
+Speed:	41	Speed:	61
+Total:	578	Total:	648
+Bunnecki-menu
+#192
+Bunnecki
+Plant/Earth	Health:	77	Adorable / Noxious Weeds
+Secret: Glutton	
+Bunburst
+Bunburst
+Bunnecki-Archdruid-menu
+Archdruid
+Bunnecki
+Plant/Earth	Health:	87	
+Sharpshooter
+Druidic Cleanse
+Energy:	94	Energy:	94
+M. Atk:	73	M. Atk:	73
+M. Def:	72	M. Def:	72
+R. Atk:	102	R. Atk:	132
+R. Def:	80	R. Def:	80
+Speed:	102	Speed:	122
+Total:	600	Total:	660
+Imperior-menu
+#200
+Imperior
+Dark	Health:	97	Resentful / Devious
+Secret: Handy	
+Imperiburst
+Imperiburst
+Imperior-Archfiend-menu
+Archfiend
+Imperior
+Dark	Health:	97	
+Ace
+Last Laugh
+Energy:	91	Energy:	91
+M. Atk:	93	M. Atk:	133
+M. Def:	62	M. Def:	52
+R. Atk:	115	R. Atk:	140
+R. Def:	57	R. Def:	47
+Speed:	100	Speed:	110
+Total:	615	Total:	670
+Dreggodyne-menu
+#207
+Dreggodyne
+Dark/Air	Health:	96	Vivid Sight / Staunch
+Secret: Vicious	
+Dreggoburst
+Dreggoburst
+Dreggodyne-Tempereign-menu
+Tempereign
+Dreggodyne
+Dark/Air	Health:	96	
+Remorseless
+Egg Onslaught
+Energy:	92	Energy:	92
+M. Atk:	73	M. Atk:	93
+M. Def:	77	M. Def:	77
+R. Atk:	135	R. Atk:	145
+R. Def:	82	R. Def:	82
+Speed:	70	Speed:	95
+Total:	625	Total:	680
+Kramboss-menu
+#237
+Kramboss
+Ice/Dark	Health:	79	Ravenous / Battle Armor
+Secret: Designated Chompers	
+Kramburst
+Kramburst
+Kramboss-Frostshackled-menu
+Frostshackled
+Kramboss
+Ice/Dark	Health:	99	
+Metallic
+Ruthless Feast
+Energy:	98	Energy:	88
+M. Atk:	110	M. Atk:	130
+M. Def:	91	M. Def:	101
+R. Atk:	66	R. Atk:	66
+R. Def:	86	R. Def:	96
+Speed:	95	Speed:	100
+Total:	625	Total:	680
+Erspring-menu
+#281
+Erspring
+Simple	Health:	85	Aggressive / Ambush
+Secret: Rush Hour	
+Springburst
+Springburst
+Erspring-Springpop-menu
+Springpop
+Erspring
+Simple	Health:	115	
+Packed Punch
+Spring-Loaded Smash
+Energy:	89	Energy:	99
+M. Atk:	96	M. Atk:	106
+M. Def:	86	M. Def:	106
+R. Atk:	54	R. Atk:	54
+R. Def:	72	R. Def:	92
+Speed:	94	Speed:	74
+Total:	576	Total:	646
+Fenreign-Metal-menu
+#283
+Fenreign (Metal)
+Metal/Simple	Health:	67	Dust Devil / Finesse
+Secret: Combative	
+Fenburst M
+Fenburst M
+Fenreign-Solmane-menu
+Solmane
+Fenreign
+Metal/Light	Health:	87	
+Illuminate
+Steelspine Surge
+Energy:	78	Energy:	78
+M. Atk:	120	M. Atk:	130
+M. Def:	94	M. Def:	119
+R. Atk:	54	R. Atk:	54
+R. Def:	64	R. Def:	64
+Speed:	102	Speed:	117
+Total:	579	Total:	649
+Fenreign-Ice-menu
+#283
+Fenreign (Ice)
+Ice/Simple	Health:	67	Arctic / Finesse
+Secret: Combative	
+Fenburst I
+Fenburst I
+Fenreign-Lunamane-menu
+Lunamane
+Fenreign
+Ice/Dark	Health:	87	
+Overshadow
+Frostspine Surge
+Energy:	78	Energy:	78
+M. Atk:	120	M. Atk:	130
+M. Def:	94	M. Def:	119
+R. Atk:	54	R. Atk:	54
+R. Def:	64	R. Def:	64
+Speed:	102	Speed:	117
+Total:	579	Total:	649
+Glintera-menu
+#316
+Glintera (Fire)
+Earth/Fire	Health:	50	Clutch / Tank
+Secret: Combative	
+Glintburst
+Glintburst
+Glintera-Geoknight-menu
+Geoknight
+Glintera
+Earth/Fire	Health:	111	
+Merge
+Fusion Barrage
+Energy:	75	Energy:	0
+M. Atk:	111	M. Atk:	111
+M. Def:	96	M. Def:	111
+R. Atk:	60	R. Atk:	111
+R. Def:	93	R. Def:	111
+Speed:	40	Speed:	70
+Total:	525	Total:	625
+Glintera-Water-menu
+#316
+Glintera (Water)
+Earth/Water	Health:	111	Clutch / Cavernous
+Secret: Sponge	
+Glintburst
+Glintburst
+Glintera-Geoknight-Water-menu
+Geoknight
+Glintera
+Earth/Water	Health:	111	
+Merge
+Fusion Barrage
+Energy:	75	Energy:	0
+M. Atk:	50	M. Atk:	111
+M. Def:	60	M. Def:	111
+R. Atk:	93	R. Atk:	111
+R. Def:	96	R. Def:	111
+Speed:	40	Speed:	70
+Total:	525	Total:	625
+Glintera-Electric-menu
+#316
+Glintera (Electric)
+Earth/Electric	Health:	60	Clutch / Electrify
+Secret: Analyze	
+Glintburst
+Glintburst
+Glintera-Geoknight-Electric-menu
+Geoknight
+Glintera
+Earth/Electric	Health:	111	
+Merge
+Fusion Barrage
+Energy:	75	Energy:	0
+M. Atk:	96	M. Atk:	111
+M. Def:	93	M. Def:	111
+R. Atk:	111	R. Atk:	111
+R. Def:	50	R. Def:	111
+Speed:	40	Speed:	70
+Total:	525	Total:	625
+Glintera-Light-menu
+#316
+Glintera (Light)
+Earth/Light	Health:	93	Clutch / Mysterious Cloak
+Secret: Seize	
+Glintburst
+Glintburst
+Glintera-Geoknight-Light-menu
+Geoknight
+Glintera
+Earth/Light	Health:	111	
+Merge
+Fusion Barrage
+Energy:	75	Energy:	0
+M. Atk:	60	M. Atk:	111
+M. Def:	50	M. Def:	111
+R. Atk:	96	R. Atk:	111
+R. Def:	111	R. Def:	111
+Speed:	40	Speed:	70
+Total:	525	Total:	625
+Glintera-Dark-menu
+#316
+Glintera (Dark)
+Earth/Dark	Health:	96	Clutch / Bitter Touch
+Secret: Ignorant	
+Glintburst
+Glintburst
+Glintera-Geoknight-Dark-menu
+Geoknight
+Glintera
+Earth/Dark	Health:	111	
+Merge
+Fusion Barrage
+Energy:	75	Energy:	0
+M. Atk:	93	M. Atk:	111
+M. Def:	111	M. Def:	111
+R. Atk:	50	R. Atk:	111
+R. Def:	60	R. Def:	111
+Speed:	40	Speed:	70
+Total:	525	Total:	625
+Dakuda-menu
+#370
+Dakuda
+Water	Health:	99	Brute Force
+Secret: Hydrate	
+Dakuburst
+Dakuburst
+Dakuda-Overcharged-menu
+Overcharged
+Dakuda
+Water/Electric	Health:	119	
+Railgun
+Electro Blast
+Energy:	119	Energy:	119
+M. Atk:	127	M. Atk:	95
+M. Def:	86	M. Def:	96
+R. Atk:	95	R. Atk:	157
+R. Def:	77	R. Def:	87
+Speed:	97	Speed:	77
+Total:	700	Total:	750
+Metronette-menu
+#389
+Metronette
+Dark/Mind	Health:	83	Mysterious Cloak
+Secret: Applied Frustration	
+Metroburst
+Metroburst
+Metronette-Willbound-menu
+Willbound
+Metronette
+Dark/Mind	Health:	83	
+Demanding
+Sinister Shackles
+Energy:	128	Energy:	98
+M. Atk:	84	M. Atk:	134
+M. Def:	69	M. Def:	69
+R. Atk:	127	R. Atk:	147
+R. Def:	79	R. Def:	79
+Speed:	105	Speed:	115
+Total:	675	Total:	725
+Celesting-menu
+#396
+Celesting
+Metal/Light	Health:	125	Reverberate
+Secret: Mystic Tone	
+Celeburst
+Celeburst
+Celesting-Stellarchime-menu
+Stellarchime
+Celesting
+Metal/Light	Health:	150	
+Effulgent
+Miracle Beam
+Energy:	125	Energy:	111
+M. Atk:	63	M. Atk:	82
+M. Def:	79	M. Def:	19
+R. Atk:	108	R. Atk:	128
+R. Def:	84	R. Def:	114
+Speed:	91	Speed:	121
+Total:	675	Total:	725

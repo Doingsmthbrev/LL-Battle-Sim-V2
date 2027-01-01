@@ -1,0 +1,1594 @@
+[
+  [
+    "Embit",
+    "Fire"
+  ],
+  [
+    "Rabburn",
+    "Fire"
+  ],
+  [
+    "Searknight",
+    "Fire,Metal"
+  ],
+  [
+    "Dripple",
+    "Water"
+  ],
+  [
+    "Reptide",
+    "Water"
+  ],
+  [
+    "Luminami",
+    "Water,Light"
+  ],
+  [
+    "Fevine",
+    "Plant"
+  ],
+  [
+    "Felver",
+    "Plant"
+  ],
+  [
+    "Tahtab",
+    "Plant,Brawler"
+  ],
+  [
+    "Eaglit",
+    "Light"
+  ],
+  [
+    "Torprey",
+    "Light"
+  ],
+  [
+    "Falkyrie",
+    "Light,Metal"
+  ],
+  [
+    "Vambat",
+    "Dark"
+  ],
+  [
+    "Dimpire",
+    "Dark"
+  ],
+  [
+    "Vesperatu",
+    "Dark,Spirit"
+  ],
+  [
+    "Snocub",
+    "Ice"
+  ],
+  [
+    "Snowki",
+    "Ice"
+  ],
+  [
+    "Himbrr",
+    "Ice,Earth"
+  ],
+  [
+    "Weevolt",
+    "Electric"
+  ],
+  [
+    "Stozap",
+    "Electric"
+  ],
+  [
+    "Zuelong",
+    "Electric,Ancient"
+  ],
+  [
+    "Twilat",
+    "Simple"
+  ],
+  [
+    "Umbrat",
+    "Dark"
+  ],
+  [
+    "Luxoar",
+    "Light"
+  ],
+  [
+    "Tiklipse",
+    "Light,Dark"
+  ],
+  [
+    "Cathorn",
+    "Bug"
+  ],
+  [
+    "Propae",
+    "Bug"
+  ],
+  [
+    "Cynamoth",
+    "Bug,Air"
+  ],
+  [
+    "Sumobito",
+    "Bug,Brawler"
+  ],
+  [
+    "Twittle",
+    "Air"
+  ],
+  [
+    "Paratweet",
+    "Air"
+  ],
+  [
+    "Avitross",
+    "Air"
+  ],
+  [
+    "Pyder",
+    "Bug,Toxic"
+  ],
+  [
+    "Swolder",
+    "Bug,Toxic"
+  ],
+  [
+    "Antsee",
+    "Bug,Plant"
+  ],
+  [
+    "Florant",
+    "Bug,Plant"
+  ],
+  [
+    "Grubby",
+    "Bug"
+  ],
+  [
+    "Coonucopia",
+    "Bug"
+  ],
+  [
+    "Terrafly",
+    "Bug,Toxic"
+  ],
+  [
+    "Terraclaw",
+    "Bug"
+  ],
+  [
+    "Kleptyke",
+    "Dark"
+  ],
+  [
+    "Ragoon",
+    "Dark"
+  ],
+  [
+    "Babore",
+    "Earth"
+  ],
+  [
+    "Boarrok",
+    "Earth"
+  ],
+  [
+    "Geklow",
+    "Electric,Light"
+  ],
+  [
+    "Eleguana",
+    "Electric,Light"
+  ],
+  [
+    "Slugling",
+    "Plant"
+  ],
+  [
+    "Escargrow",
+    "Plant"
+  ],
+  [
+    "Gastroak",
+    "Plant"
+  ],
+  [
+    "Kabunga",
+    "Plant"
+  ],
+  [
+    "Wiki-Wiki",
+    "Plant"
+  ],
+  [
+    "Chartiki",
+    "Plant,Fire"
+  ],
+  [
+    "Waka-Laka",
+    "Plant,Mind"
+  ],
+  [
+    "Shawchi",
+    "Mind"
+  ],
+  [
+    "Rakrawla",
+    "Earth"
+  ],
+  [
+    "Sedimars",
+    "Earth"
+  ],
+  [
+    "Gumpod",
+    "Water"
+  ],
+  [
+    "Ventacean",
+    "Water"
+  ],
+  [
+    "Phancub",
+    "Spirit,Brawler"
+  ],
+  [
+    "Ursoul",
+    "Spirit,Brawler"
+  ],
+  [
+    "Ursnac",
+    "Spirit,Brawler"
+  ],
+  [
+    "Whispup",
+    "Spirit,Fire"
+  ],
+  [
+    "Revenine",
+    "Spirit,Fire"
+  ],
+  [
+    "Skilava",
+    "Fire"
+  ],
+  [
+    "Geksplode",
+    "Fire"
+  ],
+  [
+    "Eruptidon",
+    "Fire"
+  ],
+  [
+    "Craytal",
+    "Fire"
+  ],
+  [
+    "Krakaloa",
+    "Fire"
+  ],
+  [
+    "Volkaloa",
+    "Fire,Ancient"
+  ],
+  [
+    "Festifir",
+    "Ice,Plant"
+  ],
+  [
+    "Igneol",
+    "Ancient"
+  ],
+  [
+    "Chrysite",
+    "Ancient"
+  ],
+  [
+    "Obsidrugon",
+    "Ancient"
+  ],
+  [
+    "Cafnote",
+    "Simple"
+  ],
+  [
+    "Trumbull",
+    "Simple"
+  ],
+  [
+    "Mootune",
+    "Simple"
+  ],
+  [
+    "Gobbidemic",
+    "Toxic"
+  ],
+  [
+    "Icigool",
+    "Spirit,Ice"
+  ],
+  [
+    "Pyramind",
+    "Mind"
+  ],
+  [
+    "Pharoglyph",
+    "Mind"
+  ],
+  [
+    "Burroach",
+    "Bug,Earth"
+  ],
+  [
+    "Garbantis",
+    "Bug,Earth"
+  ],
+  [
+    "Whimpor",
+    "Metal,Air"
+  ],
+  [
+    "Stratusoar",
+    "Metal,Air"
+  ],
+  [
+    "Territi",
+    "Toxic,Metal"
+  ],
+  [
+    "Dyeborg",
+    "Toxic,Metal"
+  ],
+  [
+    "Operaptor",
+    "Metal,Earth"
+  ],
+  [
+    "Concredon",
+    "Metal,Earth"
+  ],
+  [
+    "Tyrecks",
+    "Metal,Earth"
+  ],
+  [
+    "Chompactor",
+    "Metal"
+  ],
+  [
+    "Munchweel",
+    "Metal"
+  ],
+  [
+    "Scorb",
+    "Metal"
+  ],
+  [
+    "Veylens",
+    "Metal"
+  ],
+  [
+    "Gardrone",
+    "Metal"
+  ],
+  [
+    "Poochrol",
+    "Metal,Electric"
+  ],
+  [
+    "Hunder",
+    "Metal,Electric"
+  ],
+  [
+    "Goppie",
+    "Water"
+  ],
+  [
+    "Arapaigo",
+    "Water"
+  ],
+  [
+    "Pyke",
+    "Ancient,Water"
+  ],
+  [
+    "Skelic",
+    "Ancient,Water"
+  ],
+  [
+    "Zaleo",
+    "Ancient,Electric"
+  ],
+  [
+    "Joltooth",
+    "Ancient,Electric"
+  ],
+  [
+    "Dobo",
+    "Ancient,Fire"
+  ],
+  [
+    "Infernix",
+    "Ancient,Fire"
+  ],
+  [
+    "Kyogo",
+    "Ancient,Dark"
+  ],
+  [
+    "Dorogo",
+    "Ancient,Dark"
+  ],
+  [
+    "Wiledile",
+    "Water,Plant"
+  ],
+  [
+    "Mawamurk",
+    "Water,Plant"
+  ],
+  [
+    "Ampole",
+    "Electric"
+  ],
+  [
+    "Amphiton",
+    "Electric,Mind"
+  ],
+  [
+    "Meditoad",
+    "Electric,Mind"
+  ],
+  [
+    "Pwuff",
+    "Water,Toxic"
+  ],
+  [
+    "Bloatox",
+    "Water,Toxic"
+  ],
+  [
+    "Barblast",
+    "Water,Toxic"
+  ],
+  [
+    "Swimp",
+    "Water"
+  ],
+  [
+    "Snapr",
+    "Water"
+  ],
+  [
+    "Garlash",
+    "Water"
+  ],
+  [
+    "Hydrini",
+    "Water,Bug"
+  ],
+  [
+    "Bezeldew",
+    "Water,Bug"
+  ],
+  [
+    "Deludrix",
+    "Water,Bug"
+  ],
+  [
+    "Ceratot",
+    "Ancient,Plant"
+  ],
+  [
+    "Trepodon",
+    "Ancient,Plant"
+  ],
+  [
+    "Colossotrops",
+    "Ancient,Plant"
+  ],
+  [
+    "Cupoink",
+    "Fire"
+  ],
+  [
+    "Hoganosh",
+    "Fire"
+  ],
+  [
+    "Mochibi",
+    "Ice"
+  ],
+  [
+    "Totemochi",
+    "Ice"
+  ],
+  [
+    "Mocho",
+    "Ice"
+  ],
+  [
+    "Gwurm",
+    "Bug"
+  ],
+  [
+    "Odasho",
+    "Bug"
+  ],
+  [
+    "Spreezy",
+    "Bug"
+  ],
+  [
+    "Pipsee",
+    "Plant,Air"
+  ],
+  [
+    "Dandylil",
+    "Plant,Air"
+  ],
+  [
+    "Whippledriff",
+    "Plant,Air"
+  ],
+  [
+    "Vari",
+    "Simple"
+  ],
+  [
+    "Cervolen",
+    "Simple"
+  ],
+  [
+    "Wendolen",
+    "Spirit"
+  ],
+  [
+    "Kirolen",
+    "Ancient"
+  ],
+  [
+    "Zepholen",
+    "Air"
+  ],
+  [
+    "Venolen",
+    "Toxic"
+  ],
+  [
+    "Wresolen",
+    "Brawler"
+  ],
+  [
+    "Buzzolen",
+    "Bug"
+  ],
+  [
+    "Tundrolen",
+    "Ice"
+  ],
+  [
+    "Pyrolen",
+    "Fire"
+  ],
+  [
+    "Hydrolen",
+    "Water"
+  ],
+  [
+    "UNVERIFIED #146",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #147",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #148",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #149",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #150",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #151",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #152",
+    "Unknown"
+  ],
+  [
+    "Copling",
+    "Ancient,Metal"
+  ],
+  [
+    "Copperage",
+    "Ancient,Metal"
+  ],
+  [
+    "Oxidrake",
+    "Ancient,Metal"
+  ],
+  [
+    "Spirivii",
+    "Bug,Spirit"
+  ],
+  [
+    "Eidohusk",
+    "Bug,Spirit"
+  ],
+  [
+    "Harvesect",
+    "Bug,Spirit"
+  ],
+  [
+    "Snowl",
+    "Ice"
+  ],
+  [
+    "Stricicle",
+    "Ice,Air"
+  ],
+  [
+    "Wintrix",
+    "Ice,Air"
+  ],
+  [
+    "Snagull",
+    "Air"
+  ],
+  [
+    "Snagulp",
+    "Air,Toxic"
+  ],
+  [
+    "Snagoop",
+    "Air,Toxic"
+  ],
+  [
+    "Makame",
+    "Water"
+  ],
+  [
+    "Makoro",
+    "Water"
+  ],
+  [
+    "Tsukame",
+    "Water"
+  ],
+  [
+    "Cavenish",
+    "Water,Plant"
+  ],
+  [
+    "Banfino",
+    "Water,Plant"
+  ],
+  [
+    "Kanki",
+    "Water,Brawler"
+  ],
+  [
+    "Kanibo",
+    "Water,Brawler"
+  ],
+  [
+    "Sharpod",
+    "Water,Metal"
+  ],
+  [
+    "Samarine",
+    "Water,Metal"
+  ],
+  [
+    "Lumica",
+    "Water"
+  ],
+  [
+    "Lumello",
+    "Water"
+  ],
+  [
+    "Polypi",
+    "Water,Light"
+  ],
+  [
+    "Laphyra",
+    "Water,Light"
+  ],
+  [
+    "Jellusa",
+    "Water,Light"
+  ],
+  [
+    "Taoshi",
+    "Simple"
+  ],
+  [
+    "Taoshinu",
+    "Simple"
+  ],
+  [
+    "Kittone",
+    "Simple"
+  ],
+  [
+    "Lyricat",
+    "Simple"
+  ],
+  [
+    "Boonary",
+    "Spirit"
+  ],
+  [
+    "Somata",
+    "Water,Mind"
+  ],
+  [
+    "Clionae",
+    "Water,Mind"
+  ],
+  [
+    "Cinnaboo",
+    "Spirit"
+  ],
+  [
+    "Cinnogre",
+    "Spirit"
+  ],
+  [
+    "Swirelle",
+    "Air"
+  ],
+  [
+    "Swishy",
+    "Water"
+  ],
+  [
+    "Fiscarna",
+    "Water"
+  ],
+  [
+    "Bunpuff",
+    "Plant,Earth"
+  ],
+  [
+    "Bunnecki",
+    "Plant,Earth"
+  ],
+  [
+    "Dractus",
+    "Plant"
+  ],
+  [
+    "Frutress",
+    "Plant"
+  ],
+  [
+    "Seedrake",
+    "Plant"
+  ],
+  [
+    "Volpup",
+    "Electric,Toxic"
+  ],
+  [
+    "Halvantic",
+    "Electric,Toxic"
+  ],
+  [
+    "Impkin",
+    "Dark"
+  ],
+  [
+    "Grimmick",
+    "Dark"
+  ],
+  [
+    "Imperior",
+    "Dark"
+  ],
+  [
+    "Mistlebud",
+    "Plant"
+  ],
+  [
+    "Hollibunch",
+    "Plant,Light"
+  ],
+  [
+    "Cryocub",
+    "Ice"
+  ],
+  [
+    "Barbadger",
+    "Ice,Brawler"
+  ],
+  [
+    "Kyeggo",
+    "Dark"
+  ],
+  [
+    "Doreggo",
+    "Dark,Air"
+  ],
+  [
+    "Dreggodyne",
+    "Dark,Air"
+  ],
+  [
+    "Wispur",
+    "Spirit,Light"
+  ],
+  [
+    "Lampurge",
+    "Spirit,Light"
+  ],
+  [
+    "Charonyx",
+    "Spirit,Light"
+  ],
+  [
+    "Smoal",
+    "Fire,Toxic"
+  ],
+  [
+    "Charkiln",
+    "Fire,Toxic"
+  ],
+  [
+    "Billoforge",
+    "Fire,Toxic"
+  ],
+  [
+    "Sherbot",
+    "Ice,Metal"
+  ],
+  [
+    "UNVERIFIED #215",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #216",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #217",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #218",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #219",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #220",
+    "Unknown"
+  ],
+  [
+    "Moreel",
+    "Electric,Dark"
+  ],
+  [
+    "Crabushi",
+    "Metal,Brawler"
+  ],
+  [
+    "Crabtana",
+    "Metal,Brawler"
+  ],
+  [
+    "Teripod",
+    "Light,Ancient"
+  ],
+  [
+    "Teridescent",
+    "Light,Ancient"
+  ],
+  [
+    "Skampi",
+    "Water"
+  ],
+  [
+    "Prawnsu",
+    "Water"
+  ],
+  [
+    "Shrimposte",
+    "Water"
+  ],
+  [
+    "Dokan",
+    "Earth,Toxic"
+  ],
+  [
+    "Dokumori",
+    "Earth,Toxic"
+  ],
+  [
+    "Mirrami",
+    "Spirit,Metal"
+  ],
+  [
+    "Mirraith",
+    "Spirit,Metal"
+  ],
+  [
+    "Thawmin",
+    "Ice,Mind"
+  ],
+  [
+    "Leshent",
+    "Plant,Dark"
+  ],
+  [
+    "Kayute",
+    "Ice,Dark"
+  ],
+  [
+    "Kayappa",
+    "Ice,Dark"
+  ],
+  [
+    "Kramboss",
+    "Ice,Dark"
+  ],
+  [
+    "Leopaw",
+    "Light,Ice"
+  ],
+  [
+    "Chienta",
+    "Light,Ice"
+  ],
+  [
+    "Eyebrella",
+    "Water"
+  ],
+  [
+    "Parasoul",
+    "Water,Dark"
+  ],
+  [
+    "Lissen",
+    "Mind"
+  ],
+  [
+    "Biwarned",
+    "Mind,Simple"
+  ],
+  [
+    "Lantot",
+    "Fire"
+  ],
+  [
+    "Lantorch",
+    "Fire,Light"
+  ],
+  [
+    "Milgoo",
+    "Toxic"
+  ],
+  [
+    "Rancidor",
+    "Toxic,Ancient"
+  ],
+  [
+    "Nautling",
+    "Ancient,Simple"
+  ],
+  [
+    "Nautillect",
+    "Ancient,Mind"
+  ],
+  [
+    "Naukout",
+    "Ancient,Brawler"
+  ],
+  [
+    "Yutiny",
+    "Ancient,Air"
+  ],
+  [
+    "UNVERIFIED #252",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #253",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #254",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #255",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #256",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #257",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #258",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #259",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #260",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #261",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #262",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #263",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #264",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #265",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #266",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #267",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #268",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #269",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #270",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #271",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #272",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #273",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #274",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #275",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #276",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #277",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #278",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #279",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #280",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #281",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #282",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #283",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #284",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #285",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #286",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #287",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #288",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #289",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #290",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #291",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #292",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #293",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #294",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #295",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #296",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #297",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #298",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #299",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #300",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #301",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #302",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #303",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #304",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #305",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #306",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #307",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #308",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #309",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #310",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #311",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #312",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #313",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #314",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #315",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #316",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #317",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #318",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #319",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #320",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #321",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #322",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #323",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #324",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #325",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #326",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #327",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #328",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #329",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #330",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #331",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #332",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #333",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #334",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #335",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #336",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #337",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #338",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #339",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #340",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #341",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #342",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #343",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #344",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #345",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #346",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #347",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #348",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #349",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #350",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #351",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #352",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #353",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #354",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #355",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #356",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #357",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #358",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #359",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #360",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #361",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #362",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #363",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #364",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #365",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #366",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #367",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #368",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #369",
+    "Unknown"
+  ],
+  [
+    "Dakuda",
+    "Water"
+  ],
+  [
+    "UNVERIFIED #371",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #372",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #373",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #374",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #375",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #376",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #377",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #378",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #379",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #380",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #381",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #382",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #383",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #384",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #385",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #386",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #387",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #388",
+    "Unknown"
+  ],
+  [
+    "Metronette",
+    "Dark,Mind"
+  ],
+  [
+    "UNVERIFIED #390",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #391",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #392",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #393",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #394",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #395",
+    "Unknown"
+  ],
+  [
+    "Celesting",
+    "Metal,Light"
+  ],
+  [
+    "UNVERIFIED #397",
+    "Unknown"
+  ],
+  [
+    "UNVERIFIED #398",
+    "Unknown"
+  ]
+]

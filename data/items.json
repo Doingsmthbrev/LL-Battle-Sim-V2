@@ -1,0 +1,230 @@
+[
+  {
+    "name": "Ancient Scepter",
+    "effect": "Evolves Pyramind into Pharoglyph when used on."
+  },
+  {
+    "name": "Champion's Crown",
+    "effect": "Adds a Champion's Crown with blue star particles above a Loomian's model when equipped."
+  },
+  {
+    "name": "Chocolate Bar",
+    "effect": "Reduces the Energy consumption of the first move a Loomian uses in a battle to zero."
+  },
+  {
+    "name": "Clutch Plushie",
+    "effect": "When equipped, a Loomian at full Health may barely withstand an attack that would otherwise knock it out. The item will be used up for the remainder of the battle."
+  },
+  {
+    "name": "Copper Nugget",
+    "effect": "Evolves Copperage into Oxidrake when used on."
+  },
+  {
+    "name": "Doro Feather",
+    "effect": "Decreases the hatch time of a Loomian Egg by one hour."
+  },
+  {
+    "name": "Drain Orb",
+    "effect": "Increases the Health drained from Health-draining moves by 20%."
+  },
+  {
+    "name": "Drop of Youth",
+    "effect": "Boosts the Ranged and Melee Defense stats of the holder by 40% but prevents it from evolving. Has no effect if the holder is fully evolved."
+  },
+  {
+    "name": "Dry Ice",
+    "effect": "Inflicts frostbite on the holder."
+  },
+  {
+    "name": "Energy Orb",
+    "effect": "Decreases the Energy Cost of the holder's moves by 25%."
+  },
+  {
+    "name": "Essence",
+    "effect": "Increases the damage of the holder's offensive moves of a certain type by 20%, depending on the Essence."
+  },
+  {
+    "name": "Exchane Gem",
+    "effect": "Evolves Loomians that normally evolve through trading."
+  },
+  {
+    "name": "Glimmering Scale",
+    "effect": "Evolves Goppie into Arapaigo or Snicle into Slivyce when used on."
+  },
+  {
+    "name": "Health Amulet",
+    "effect": "The holder recovers 1/16 of its max Health every turn."
+  },
+  {
+    "name": "Heavy Armor",
+    "effect": "Increases the Melee Defense stats to the holder by 20%, but increases the Energy Cost of the holder's moves by 15%."
+  },
+  {
+    "name": "Heavy Shackles",
+    "effect": "Makes the holder go last in battle."
+  },
+  {
+    "name": "Heavy Shield",
+    "effect": "Increases the Ranged Defense stats to the holder by 20%, but increases the Energy Cost of the holder's moves by 15%."
+  },
+  {
+    "name": "Ice Crown",
+    "effect": "Adds a Ice Crown above a Loomian's model when equipped."
+  },
+  {
+    "name": "Kabunga Coffee",
+    "effect": "Gives the holder a 10% chance to replenish 1/8 of its max Energy per turn. Evolves Fentern into Weaselin when held by one."
+  },
+  {
+    "name": "Milkshake",
+    "effect": "If the holder drops below 50% Health, it restores 25% of its maximum Health."
+  },
+  {
+    "name": "Molted Claw",
+    "effect": "Evolves Coonucopia into Terraclaw when held by one and reaching Level 18."
+  },
+  {
+    "name": "Mysterious Dust",
+    "effect": "Gives the holder a 1/3 chance to be cured of any major status ailments it has every turn."
+  },
+  {
+    "name": "Mystic Wand",
+    "effect": "When held by Shawchi, increases the Ranged Attack and Ranged Defense stats by 50%."
+  },
+  {
+    "name": "Pearl",
+    "effect": "Halves damage taken from a specific type of move once per battle."
+  },
+  {
+    "name": "Petrolith",
+    "effect": "Creates a Loomian when three corresponding pieces are matched together. Some Petroliths create a Loomian from only one piece."
+  },
+  {
+    "name": "Power Cuffs",
+    "effect": "Increases the damage of the holder's offensive attacks by 20% and Energy Cost by 25%."
+  },
+  {
+    "name": "Powerfruit",
+    "effect": "Levels up a Loomian when used on it. If the Loomian is at level 55 and is not in its fully evolved form, it will begin to evolve."
+  },
+  {
+    "name": "Protein Shake",
+    "effect": "Doubles the Training Point a Loomian gains through battle when held."
+  },
+  {
+    "name": "Rageful Plushie",
+    "effect": "When equipped, greatly boosts the Melee Attack and Ranged Attack of the Loomian when struck by a super-effective move. The item will be used up for the remainder of the battle."
+  },
+  {
+    "name": "Repellent",
+    "effect": "Prevents the user from encountering wild Loomians for 200 steps."
+  },
+  {
+    "name": "Restrictive Armor",
+    "effect": "Decreases the damage of Melee attacks dealt to the holder by 33%, but prevents the holder from using Support Moves in battle."
+  },
+  {
+    "name": "Restrictive Shield",
+    "effect": "Decreases the damage of Ranged attacks dealt to the holder by 33%, but prevents the holder from using Support Moves in battle."
+  },
+  {
+    "name": "Scorb Part",
+    "effect": "Evolves and teaches moves to the Scorb family when given to scientist in Room #2 of the interior of POLUT Campus. Also performs certain battle mechanics if held by a member of the Scorb family."
+  },
+  {
+    "name": "Shell",
+    "effect": "Raises the damage dealt from a specific type of move by 1.5x once per battle."
+  },
+  {
+    "name": "Specialty Boots",
+    "effect": "When equipped, the Loomian will have increased Speed, but will only be able to use the first move it uses in battle."
+  },
+  {
+    "name": "Specialty Gloves",
+    "effect": "When equipped, the Loomian will have increased Melee Attack, but will only be able to use the first move it uses in battle."
+  },
+  {
+    "name": "Specialty Goggles",
+    "effect": "When equipped, the Loomian will have increased Ranged Attack, but will only be able to use the first move it uses in battle."
+  },
+  {
+    "name": "Strong Magnet",
+    "effect": "Pulls Metal-type moves towards the holder in battle. Can be used in Galvanite Cave to encounter Copling or obtain Copper Nugget."
+  },
+  {
+    "name": "Thunder Orb",
+    "effect": "Paralyzes the holder."
+  },
+  {
+    "name": "Thunderfruit",
+    "effect": "Evolves Geklow into Eleguana or Amphiton into Meditoad when used on."
+  },
+  {
+    "name": "Top 100 Crown",
+    "effect": "Adds a Top 100 Crown above a Loomian's model when equipped."
+  },
+  {
+    "name": "Top 25 Crown",
+    "effect": "Adds a Top 25 Crown with red star particles above a Loomian's model when equipped."
+  },
+  {
+    "name": "TP Reset",
+    "effect": "Increases the Training Points in a specific stat of a Loomian by 20 points."
+  },
+  {
+    "name": "Virulent Fang",
+    "effect": "Badly poisons the holder."
+  },
+  {
+    "name": "Volcanic Ash",
+    "effect": "Burns the holder."
+  },
+  {
+    "name": "Weather Globe",
+    "effect": "Causes a specific weather condition, depending on the globe, for three turns when the holder enters battle. The globe is then consumed for the rest of battle."
+  },
+  {
+    "name": "Weather Scale",
+    "effect": "Increases the duration of weather conditions caused by weather-causing moves and weather-causing abilities by three turns."
+  },
+  {
+    "name": "Wisp Bottle",
+    "effect": "Changes a Gamma Gleaming Loomian's wisp coloration to a random wisp. Cannot be used on a Loomian with a rainbow wisp and cannot create a rainbow wisp."
+  },
+  {
+    "name": "Nightmare Orb",
+    "effect": "Evolves Halloween Kabunga into Waka-Laka when held by one and then traded."
+  },
+  {
+    "name": "Decorative Lights",
+    "effect": "Evolves Holiday Craytal into Festifir when held by one and then traded, or Mistlebud into Hollibunch when used on it."
+  },
+  {
+    "name": "Angel Food Cake",
+    "effect": "Summons Nymaurae when placed at the pedestal in Sweet Retreat."
+  },
+  {
+    "name": "Birthday Candle",
+    "effect": "Evolves Cupoink into Hoganosh when used on."
+  },
+  {
+    "name": "Sweets Jar",
+    "effect": "Evolves Valentine's or Sweets Phancub into Ursnac when used on."
+  },
+  {
+    "name": "Bouquet",
+    "effect": "When used on a Loomian, the bond with its trainer increases a little."
+  },
+  {
+    "name": "Fractured Crown",
+    "effect": "Used to evolve Doreggo into Dreggodyne."
+  },
+  {
+    "name": "Radianite Egg",
+    "effect": "Used to give Dreggodyne a radiant effect."
+  },
+  {
+    "name": "Devil's Food Cake",
+    "effect": "Summons Nymesis when placed at the pedestal in Sweet Retreat."
+  }
+]
