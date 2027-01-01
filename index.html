@@ -22,6 +22,7 @@ nav{display:flex;gap:8px;flex-wrap:wrap}.tab,button,select,input{font:inherit}bu
 .selection-card{background:#19232f}
 .teamgrid{grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
 .team-mon{min-height:0;padding:12px;background:#172a29;border:1px solid #4d8878;border-radius:12px}
+.team-mon.battle-picked{box-shadow:inset 0 0 0 2px var(--accent);background:#1b3832}
 .foe-mon{min-height:0;padding:12px;background:#202b38;border:1px solid #53667c;border-radius:12px}
 .team-actions{display:flex;gap:7px;margin:8px 0;flex-wrap:wrap}
 .team-actions button{padding:6px 9px}
@@ -56,10 +57,10 @@ nav{display:flex;gap:8px;flex-wrap:wrap}.tab,button,select,input{font:inherit}bu
 <main class="wrap">
 <div class="notice"><b>DATA STATUS — numbered roster #001–398.</b> Names and types are restored from the supplied 383-entry directory and the bundled Loomian stat dataset; #360–366 are restored from the bundled stat dataset. #146–152, #372 and #384 are still unlisted in the supplied numbered directory and remain clearly marked rather than guessed. No sprites are used. Base stats are shown where the bundled stat dataset contains them; unknown stats are not fabricated. Battle mechanics remain a prototype and do not yet reproduce every game effect.</div>
 <section id="team">
- <div class="row"><div><h2>Singles · 7 vs 7 scouting</h2><div class="muted">First inspect all seven opponent Loomians. Then search for and select five Loomians to counter their lineup.</div></div><div><b id="count">0 / 5 selected</b></div></div>
+ <div class="row"><div><h2>Singles · 7v7 team preview</h2><div class="muted">Scout the opponent's seven Loomians, build your own seven-Loomian roster, then choose five from your roster to bring into battle.</div></div><div><b id="count">Roster: 0 / 7</b></div></div>
  <div class="card opponent-preview"><div class="row"><div><h3>Opponent team · revealed before selection</h3><div class="muted">These seven opponents are locked in for this match.</div></div><button id="rerollFoe">New opponent team</button></div><div id="foePreview" class="teamgrid"></div></div>
- <div class="card team-preview-card"><div class="row"><div><h3>Your selected five</h3><div class="muted" id="leadHint">Choose five Loomians, then set your lead and loadouts.</div></div><b id="teamStatus">0 / 5</b></div><div class="teamgrid" id="teamSlots"></div><p class="muted">Your selected Loomians stay pinned here. Customize each member's four moves, ability, item, personality and appearance.</p></div>
- <div class="card selection-card"><h3>Find a Loomian to add</h3><div class="controls"><input id="search" placeholder="Type a Loomian name or number…" autocomplete="off" style="flex:1;min-width:180px"><select id="typeFilter"><option value="">All types</option></select><select id="difficulty"><option value="easy">Easy AI</option><option value="medium" selected>Medium AI</option><option value="hard">Hard AI (competitive heuristic)</option></select><button class="primary" id="start">Start 7v7 battle →</button></div><div class="muted" id="selectionHint">Search to find a Loomian. The full roster is in the separate All Loomians tab.</div><div class="grid" id="roster"></div></div>
+ <div class="card team-preview-card"><div class="row"><div><h3>Your seven-Loomian roster</h3><div class="muted" id="leadHint">Add seven Loomians, then mark five to bring into battle.</div></div><b id="teamStatus">Battle picks: 0 / 5</b></div><div class="teamgrid" id="teamSlots"></div><p class="muted">Your seven roster members stay pinned here. Mark exactly five for battle, then customize their loadouts.</p></div>
+ <div class="card selection-card"><h3>Find a Loomian to add</h3><div class="controls"><input id="search" placeholder="Type a Loomian name or number…" autocomplete="off" style="flex:1;min-width:180px"><select id="typeFilter"><option value="">All types</option></select><select id="difficulty"><option value="easy">Easy AI</option><option value="medium" selected>Medium AI</option><option value="hard">Hard AI (competitive heuristic)</option></select><button class="primary" id="start">Start 7v7 battle →</button></div><div class="muted" id="selectionHint">Search to build your seven-Loomian roster. The full roster is in the separate All Loomians tab.</div><div class="grid" id="roster"></div></div>
  <datalist id="moveOptions"></datalist><div id="moveInfoPanel" class="move-info-panel hidden" aria-live="polite"></div>
 </section>
 <section id="battle" class="hidden">
@@ -69,7 +70,7 @@ nav{display:flex;gap:8px;flex-wrap:wrap}.tab,button,select,input{font:inherit}bu
 </section>
 <section id="dex" class="hidden">
 <div class="row"><div><h2>Loomipedia · #001–398</h2><div class="muted">Select a Loomian to inspect its roster identity and data completeness.</div></div></div>
-<div class="controls"><input id="dexSearch" placeholder="Search Loomians, moves, abilities, items…" style="flex:1"></div><div class="controls dex-tabs" id="dexTabs"><button class="tab active" data-dex="loomians">Loomians</button><button class="tab" data-dex="moves">Moves</button><button class="tab" data-dex="abilities">Abilities</button><button class="tab" data-dex="items">Items</button><button class="tab" data-dex="soul">Soul Burst</button></div><div class="muted" id="dexMeta"></div><div class="grid" id="dexGrid"></div>
+<div class="controls"><input id="dexSearch" placeholder="Search Loomians, moves, abilities, items…" style="flex:1"></div><div class="controls dex-tabs" id="dexTabs"><button class="tab active" data-dex="loomians">Loomians</button><button class="tab" data-dex="moves">Moves</button><button class="tab" data-dex="abilities">Abilities</button><button class="tab" data-dex="items">Items</button><button class="tab" data-dex="soul">Soul Burst</button></div><div class="muted" id="dexMeta"></div><div class="grid" id="dexGrid"></div><div id="dexMoveInfoPanel" class="move-info-panel hidden" aria-live="polite"></div>
 </section>
 <section id="updates" class="hidden">
  <div class="card"><h2>Update Log</h2><p class="muted">Changes in this build of Roria Showdown.</p>
@@ -158,7 +159,7 @@ Ancient:{Dark:2,Electric:2,Fire:.5,Water:.5,Plant:.5},
 Spirit:{Mind:2,Spirit:2,Simple:0,Brawler:.5},
 Simple:{Spirit:0,Metal:.5}
 };
-let chosen=[],lead=0,myTeam=[],foeTeam=[],active=0,foeActive=0,turn=0,over=false,guarded=false,weather="";
+let chosen=[],battlePicks=[],lead=0,myTeam=[],foeTeam=[],active=0,foeActive=0,turn=0,over=false,guarded=false,weather="";
 const loadouts={};
 const moveByName=n=>moveCatalog.find(m=>m.name===n);
 function moveDescription(m){
@@ -167,7 +168,7 @@ function moveDescription(m){
  return `${m.type}-type · ${m.category}. ${mechanic} ${effect}`;
 }
 function showMoveInfo(name){
- const m=moveByName(name),panel=$("moveInfoPanel"); if(!panel)return;
+ const m=moveByName(name),panel=$("dex").classList.contains("hidden")? $("moveInfoPanel") : $("dexMoveInfoPanel"); if(!panel)return;
  if(!m){panel.classList.add("hidden");panel.innerHTML="";return}
  panel.classList.remove("hidden");
  panel.innerHTML=`<div class="row"><h3>${escapeHtml(m.name)}</h3><span class="pill">${escapeHtml(m.type)} · ${escapeHtml(m.category)}</span></div><p>${escapeHtml(moveDescription(m))}</p><div class="move-stats"><span>Strength <b>${m.power===null?"—":m.power}</b></span><span>Accuracy <b>${escapeHtml(m.accuracy)}</b></span><span>Energy <b>${escapeHtml(m.energy)}</b></span></div>`;
@@ -209,22 +210,27 @@ function renderRoster(){
  $("selectionHint").textContent=q?`${rows.length} matching Loomians shown. Select one to pin it in Your selected five.`:"Search is required to select a Loomian. Opponent Loomians are excluded from your selection.";
 }
 function renderTeam(){
- $("count").textContent=`${chosen.length} / 5 selected`;$("teamStatus").textContent=`${chosen.length} / 5`;
- $("leadHint").textContent=chosen.length?"Tap Set lead to choose your first Loomian.":"Choose five Loomians, then set a lead.";
- $("teamSlots").innerHTML=chosen.map(id=>{let x=roster[id-1];return `<div class="mon team-mon ${lead===id?"selected":""}"><strong>#${String(id).padStart(3,"0")} ${x.name}</strong>${typePills(x)}<small>${lead===id?"★ LEAD":"Selected"}</small><div class="team-actions"><button onclick="setLead(${id})">Set lead</button><button class="danger" onclick="toggle(${id})">Remove</button></div>${renderLoadout(id)}</div>`}).join("")||'<div class="muted">Your selected Loomians will appear here.</div>';
+ $("count").textContent=`Roster: ${chosen.length} / 7`;$("teamStatus").textContent=`Battle picks: ${battlePicks.length} / 5`;
+ $("leadHint").textContent=chosen.length?"Choose five roster members for battle and set a lead.":"Add seven Loomians, then choose five for battle.";
+ $("teamSlots").innerHTML=chosen.map(id=>{let x=roster[id-1],picked=battlePicks.includes(id);return `<div class="mon team-mon ${lead===id?"selected":""} ${picked?"battle-picked":""}"><strong>#${String(id).padStart(3,"0")} ${x.name}</strong>${typePills(x)}<small>${picked?"✓ SELECTED FOR BATTLE":lead===id?"★ LEAD":"Roster member"}</small><div class="team-actions"><button class="${picked?"primary":""}" onclick="toggleBattlePick(${id})">${picked?"Remove from five":"Select for battle"}</button><button onclick="setLead(${id})">Set lead</button><button class="danger" onclick="toggle(${id})">Remove</button></div>${renderLoadout(id)}</div>`}).join("")||'<div class="muted">Your seven roster members will appear here.</div>';
 }
 function renderFoePreview(){
  $("foePreview").innerHTML=foeTeam.map((m,i)=>`<div class="mon foe-mon"><strong>${i+1}. #${String(m.id).padStart(3,"0")} ${m.name}</strong>${typePills(m)}<small>Opponent ${i+1}</small></div>`).join("");
 }
 function toggle(id){
- if(chosen.includes(id)){chosen=chosen.filter(x=>x!==id);if(lead===id)lead=chosen[0]||0}
- else if(chosen.length<5&&!foeTeam.some(f=>f.id===id)){chosen.push(id);if(!lead)lead=id}
+ if(chosen.includes(id)){chosen=chosen.filter(x=>x!==id);battlePicks=battlePicks.filter(x=>x!==id);if(lead===id)lead=chosen[0]||0}
+ else if(chosen.length<7&&!foeTeam.some(f=>f.id===id)){chosen.push(id);if(!lead)lead=id}
  renderRoster();renderTeam();
+}
+function toggleBattlePick(id){
+ if(battlePicks.includes(id))battlePicks=battlePicks.filter(x=>x!==id);
+ else if(battlePicks.length<5&&chosen.includes(id))battlePicks.push(id);
+ renderTeam();
 }
 function setLead(id){lead=id;renderTeam()}
 typeList.forEach(t=>$("typeFilter").add(new Option(t,t)));
 $("search").addEventListener("input",renderRoster);$("typeFilter").addEventListener("change",renderRoster);
-$("rerollFoe").addEventListener("click",()=>{if(chosen.length){if(!confirm("Changing the opponent team will clear your current five. Continue?"))return;chosen=[];lead=0}foeTeam=makeAI();renderFoePreview();renderRoster();renderTeam()});
+$("rerollFoe").addEventListener("click",()=>{if(chosen.length){if(!confirm("Changing the opponent team will clear your seven-Loomian roster and five battle picks. Continue?"))return;chosen=[];battlePicks=[];lead=0}foeTeam=makeAI();renderFoePreview();renderRoster();renderTeam()});
 function makeMon(id,side,config=null){
  let src=roster[id-1],cfg=config||{moves:defaultMoves(src),ability:src.abilities[0]||src.secretAbilities[0]||"",item:"",speedNature:"Neutral"};
  const stats=calcBattleStats(src.baseStats||src.stats,cfg.speedNature||"Neutral");
@@ -251,7 +257,7 @@ function makeAI(){
  let sorted=pool.sort((a,b)=>d==="hard"?b.id-a.id:Math.random()-.5);
  return sorted.slice(0,7).map(x=>makeMon(x.id,"foe",aiLoadout(x,d)));
 }
-function start(){if(chosen.length!==5){alert("Select exactly five Loomians after reviewing the seven opposing Loomians.");return}if(foeTeam.length!==7)foeTeam=makeAI();myTeam=chosen.map(id=>makeMon(id,"you",ensureLoadout(id)));active=Math.max(0,chosen.indexOf(lead));foeActive=0;turn=0;over=false;guarded=false;$("log").innerHTML="";say("Singles battle started: five selected Loomians versus the seven-Loomian opposing roster.");show("battle");renderBattle()}
+function start(){if(chosen.length!==7){alert("Build a roster of exactly seven Loomians after reviewing the opponent team.");return}if(battlePicks.length!==5){alert("Select exactly five Loomians from your seven-member roster to bring into battle.");return}if(foeTeam.length!==7)foeTeam=makeAI();myTeam=battlePicks.map(id=>makeMon(id,"you",ensureLoadout(id)));active=Math.max(0,battlePicks.indexOf(lead));foeActive=0;turn=0;over=false;guarded=false;$("log").innerHTML="";say("Singles battle started: five selected from your seven-Loomian roster versus the opponent's seven-Loomian roster.");show("battle");renderBattle()}
 $("start").onclick=start;$("back").onclick=()=>show("team");
 function show(which){["team","battle","dex","updates","speedtiers","calculator"].forEach(x=>$(x).classList.toggle("hidden",x!==which));document.querySelectorAll("[data-tab]").forEach(b=>b.classList.toggle("active",b.dataset.tab===which))}
 document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>show(b.dataset.tab));
