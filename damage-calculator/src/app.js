@@ -1315,17 +1315,12 @@ $("#exportR").click(function () {
 	exportSets("loomian2");
 });
 
-function uploadSetToBackup(side) {
-	try {
-		const loom = createLoomian(side);
-		exportSets(side);
-		const data = document.getElementsByClassName("import-team-text")[0].value.trim();
-		if (!data) throw new Error("There is no set data to back up.");
-		const setName = loom.name + (loom.item && loom.item !== "None" ? " - " + loom.item : "");
-		if (window.parent && window.parent !== window) window.parent.postMessage({type:"roria-calculator-set-backup",name:setName,data:data},"*");
-		else throw new Error("Open this calculator inside Roria Showdown to upload a set to its backup.");
-	} catch(e) { alert("Could not upload set: " + e.message); }
+function uploadSetToBackup(side, nameInputId) {
+ try { const loom=createLoomian(side);exportSets(side);const data=document.getElementsByClassName("import-team-text")[0].value.trim();if(!data)throw new Error("There is no set data to back up.");const input=document.getElementById(nameInputId);const fallback=loom.name+(loom.item&&loom.item!=="None"?" - "+loom.item:"");const name=(input&&input.value.trim())||fallback;if(window.parent&&window.parent!==window){window.parent.postMessage({type:"roria-calculator-backup-save",name,data},"*");const status=document.getElementById("backupSetStatus");if(status)status.textContent="Backing up "+name+"...";}else throw new Error("Open this calculator inside Roria Showdown to back up a set.");}catch(e){alert("Could not back up set: "+e.message);}
 }
+function refreshBackupSets(){if(window.parent&&window.parent!==window)window.parent.postMessage({type:"roria-calculator-backup-list"},"*");}
+window.addEventListener("message",function(e){const d=e.data;if(!d||!d.type)return;if(d.type==="roria-calculator-backup-list-response"){const s=document.getElementById("backupSetSelect");if(!s)return;const sets=Array.isArray(d.sets)?d.sets:[];s.innerHTML="";if(!sets.length){s.add(new Option("No saved Loomian sets yet",""));document.getElementById("backupSetStatus").textContent="Back up a Loomian using the named backup field above.";return;}s.add(new Option("Choose a saved Loomian set",""));sets.forEach(x=>{const o=new Option(x.name,x.id);o.dataset.data=x.data||"";s.add(o);});document.getElementById("backupSetStatus").textContent=sets.length+" saved set(s) available.";}if(d.type==="roria-calculator-backup-saved"){const status=document.getElementById("backupSetStatus");if(status)status.textContent="Backed up: "+d.name;refreshBackupSets();}});
+document.addEventListener("DOMContentLoaded",function(){const r=document.getElementById("refreshBackupSets"),b=document.getElementById("recallBackupSet");if(r)r.addEventListener("click",refreshBackupSets);if(b)b.addEventListener("click",function(){const s=document.getElementById("backupSetSelect"),o=s&&s.options[s.selectedIndex];if(!o||!o.value){alert("Choose a saved Loomian set first.");return;}const box=document.querySelector("textarea.import-team-text"),name=document.querySelector("input.import-name-text");if(!box){alert("Import text area not found.");return;}box.value=o.dataset.data||"";if(name)name.value=o.textContent;box.dispatchEvent(new Event("input",{bubbles:true}));document.getElementById("backupSetStatus").textContent="Loaded "+o.textContent+". Press Import to add it to the calculator.";});refreshBackupSets();});
 
 $("#imports").click(function () {
 	let looms = document.getElementsByClassName("import-team-text")[0].value;
