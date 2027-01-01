@@ -126,6 +126,15 @@ nav::-webkit-scrollbar-thumb { background: #c8b15f; border-radius: 8px; }
   }
 }
 
+
+/* Update log subtab styling */
+.update-subtabs{border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:14px}
+.update-subtabs .update-subtab{min-width:120px}
+#updatePatchnotes ul{margin:8px 0 2px;padding-left:22px}
+#updatePatchnotes li{margin:5px 0;line-height:1.55}
+#updatePatchnotes .catalog-row{margin:10px 0;padding:16px}
+#updatePatchnotes .catalog-row h3{font-size:15px}
+
 </style>
 </head>
 <body>
@@ -148,13 +157,81 @@ nav::-webkit-scrollbar-thumb { background: #c8b15f; border-radius: 8px; }
 <div class="row"><div><h2>Loomipedia · #001–398</h2><div class="muted">Select a Loomian to inspect its roster identity and data completeness.</div></div></div>
 <div class="controls"><input id="dexSearch" placeholder="Search Loomians, moves, abilities, items…" style="flex:1"></div><div class="controls dex-tabs" id="dexTabs"><button class="tab active" data-dex="loomians">Loomians</button><button class="tab" data-dex="moves">Moves</button><button class="tab" data-dex="abilities">Abilities</button><button class="tab" data-dex="items">Items</button><button class="tab" data-dex="soul">Soul Burst</button></div><div class="muted" id="dexMeta"></div><div class="grid" id="dexGrid"></div><div id="dexMoveInfoPanel" class="move-info-panel hidden" aria-live="polite"></div>
 </section>
-<section id="saved" class="hidden"><div class="card"><h2>Saved Teams & Calculator Sets</h2><p class="muted">Build a saved team one Loomian at a time. Saved teams and calculator setups are stored in this browser only; they are not uploaded to a server.</p><div class="controls"><input id="savedTeamName" placeholder="Team name"><input id="savedDraftSearch" list="savedDraftNames" placeholder="Search Loomian to add…" autocomplete="off"><datalist id="savedDraftNames"></datalist><button id="addSavedDraftMon" class="primary">Add Loomian</button></div><div id="savedDraftSlots" class="teamgrid"></div><div class="controls"><button id="saveDraftTeam" class="primary" disabled>Save team (0/7)</button><button id="clearSavedDraft" class="danger">Clear draft</button></div><h3>Saved teams</h3><div id="savedTeamsList"></div><hr><h3>Saved damage-calculator sets</h3><div class="controls"><input id="calcSetName" placeholder="Set name"><textarea id="calcSetData" class="field" placeholder="Paste calculator set data" style="flex:1;min-height:70px"></textarea><button id="saveCalcSet">Save set</button></div><div id="calcSetsList"></div><button id="exportSaves">Download backup</button><label>Import backup <input id="importSaves" type="file" accept="application/json"></label><hr><h3>Private GitHub backup</h3><p class="muted">Sign in to upload saved teams, AI profiles, loadouts and calculator setups to your private GitHub repository, or restore its latest backup.</p><div class="controls" id="cloudBackupLogin"><input id="cloudBackupPassword" type="password" autocomplete="current-password" placeholder="Backup login password"><button id="cloudBackupSignIn" class="primary">Sign in</button></div><div class="controls"><span id="cloudBackupStatus" class="muted" aria-live="polite">Not signed in.</span><button id="cloudBackupUpload" disabled>Upload backup to GitHub</button><button id="cloudBackupRestore" disabled>Restore latest GitHub backup</button><button id="cloudBackupSignOut" disabled>Sign out</button></div></div></section><section id="updates" class="hidden">
+<section id="saved" class="hidden"><div class="card"><h2>Saved Teams & Calculator Sets</h2><p class="muted">Build a saved team one Loomian at a time. Saved teams and calculator setups are stored in this browser only; they are not uploaded to a server.</p><div class="controls"><input id="savedTeamName" placeholder="Team name"><input id="savedDraftSearch" list="savedDraftNames" placeholder="Search Loomian to add…" autocomplete="off"><datalist id="savedDraftNames"></datalist><button id="addSavedDraftMon" class="primary">Add Loomian</button></div><div id="savedDraftSlots" class="teamgrid"></div><div class="controls"><button id="saveDraftTeam" class="primary" disabled>Save team (0/7)</button><button id="clearSavedDraft" class="danger">Clear draft</button></div><h3>Saved teams</h3><div id="savedTeamsList"></div><hr><h3>Saved damage-calculator sets</h3><div class="controls"><input id="calcSetName" placeholder="Set name"><textarea id="calcSetData" class="field" placeholder="Paste calculator set data" style="flex:1;min-height:70px"></textarea><button id="saveCalcSet">Save set</button></div><div id="calcSetsList"></div><button id="exportSaves">Download backup</button><label>Import backup <input id="importSaves" type="file" accept="application/json"></label><hr><h3>Private GitHub backup</h3><p class="muted">Sign in to upload saved teams, AI profiles, loadouts and calculator setups to your private GitHub repository, or restore its latest backup.</p><div class="controls" id="cloudBackupLogin"><input id="cloudBackupPassword" type="password" autocomplete="current-password" placeholder="Backup login password"><button id="cloudBackupSignIn" class="primary">Sign in</button></div><div class="controls"><span id="cloudBackupStatus" class="muted" aria-live="polite">Not signed in.</span><button id="cloudBackupUpload" disabled>Upload backup to GitHub</button><button id="cloudBackupRestore" disabled>Restore latest GitHub backup</button><button id="cloudBackupSignOut" disabled>Sign out</button></div></div></section>
+<section id="updates" class="hidden">
+ <div class="controls update-subtabs" role="tablist" aria-label="Updates sections">
+  <button type="button" class="update-subtab primary" data-update-panel="latest" role="tab" aria-selected="true">Latest Updates</button>
+  <button type="button" class="update-subtab" data-update-panel="patchnotes" role="tab" aria-selected="false">Patch Notes</button>
+ </div>
+ <div id="updateLatest" data-update-content="latest">
+
  <div class="card"><h2>Update Log</h2><p class="muted">Changes in this build of LL Battle Sim (I).</p>
  <div class="catalog-row"><h3>Singles format updated to 7v7</h3><p>Seven opposing Loomians are revealed before team selection. Choose five Loomians after scouting the opponent lineup; the battle remains turn-based singles.</p></div>
  <div class="catalog-row"><h3>Separate roster and team views</h3><p>Team Selection now shows your five selected Loomians separately from the seven opponents. Search by name or number to add Loomians. The full #001–398 roster remains in the All Loomians tab.</p></div>
  <div class="catalog-row"><h3>Move search and details</h3><p>Move loadout fields are searchable. Selecting or focusing a move displays its available type, category, strength, accuracy and energy information. Where the supplied reference does not include an individual move effect description, that limitation is stated instead of inventing one.</p></div>
  <div class="catalog-row"><h3>Cleaner layout</h3><p>Selected team members are pinned above the search results. Move cards and detail panels have larger boxed layouts and improved spacing.</p></div>
  <div class="catalog-row"><h3>Complete Loomian roster and Speed Tiers</h3><p>All 389 named Loomians through #398 are included. Unused dex numbers are not shown as fake Loomians. Speed Tiers now shows Very Nimble, Nimble, Nothing, Sluggish and Very Sluggish values side by side, with sorting by any selected nature.</p></div>
+ </div>
+
+ </div>
+ <div id="updatePatchnotes" data-update-content="patchnotes" class="hidden">
+  <div class="card">
+   <h2>LL Battle Sim (I) · Complete Patch Notes</h2>
+   <p class="muted">A consolidated history of the major features, fixes, integrations and interface builds incorporated into this version.</p>
+   <div class="catalog-row"><h3>Core simulator and Loomipedia</h3><ul>
+    <li>Established the browser-based Loomian Legacy battle simulator and bundled its supporting data for offline use.</li>
+    <li>Added the numbered Loomian roster, names, types and imported base-stat data, with unsupported or missing data identified rather than silently invented.</li>
+    <li>Added All Loomians browsing and searchable reference sections for moves, abilities, items and Soul Burst source information.</li>
+    <li>Added type badges and type-based browsing and lookup tools.</li>
+   </ul></div>
+   <div class="catalog-row"><h3>Battle system and team selection</h3><ul>
+    <li>Built the turn-based singles battle arena with move selection, switching and a battle log.</li>
+    <li>Expanded team preparation to a seven-Loomian roster per side, with five selected for the battle.</li>
+    <li>Separated your roster controls from the opponent roster controls, including opponent randomisation and opponent team preview.</li>
+    <li>Added team member selection, lead selection, loadout configuration and battle preparation controls.</li>
+    <li>Added difficulty choices for the battle AI. Battle mechanics remain a work in progress and are not a complete reproduction of every in-game mechanic.</li>
+   </ul></div>
+   <div class="catalog-row"><h3>Moves, abilities and items</h3><ul>
+    <li>Added searchable move selection and move detail panels showing available type, category, strength, accuracy and energy data.</li>
+    <li>Added searchable reference information for abilities and items.</li>
+    <li>Added move catalog browsing and type/category filters in Team Tools.</li>
+    <li>Kept unsupported move descriptions and individual learnset claims clearly qualified instead of fabricating them.</li>
+   </ul></div>
+   <div class="catalog-row"><h3>Speed Tiers</h3><ul>
+    <li>Added a Speed Tiers section with calculated Loomian Speed values.</li>
+    <li>Added comparison across Very Nimble, Nimble, Nothing, Sluggish and Very Sluggish natures.</li>
+    <li>Added ranking modes for all natures, faster natures and slower natures, plus search and configurable level, UP and TP.</li>
+   </ul></div>
+   <div class="catalog-row"><h3>Team Tools and type coverage</h3><ul>
+    <li>Added a Type Coverage Calculator to identify Loomians weak to selected attacking types.</li>
+    <li>Added Team Tools for team coverage analysis, a type chart and Moveset Search.</li>
+    <li>Added filters for move name, type, category and minimum power.</li>
+   </ul></div>
+   <div class="catalog-row"><h3>AI Profiles and opponent practice</h3><ul>
+    <li>Added AI Profiles with profile creation, selection, team editing, randomisation, deletion and opponent assignment.</li>
+    <li>Added a profile training control as part of the opponent-profile workflow.</li>
+    <li>Persistent human-style imitation learning from recorded battles is a planned/ongoing capability; this patch-note entry does not claim that full learning pipeline is complete.</li>
+   </ul></div>
+   <div class="catalog-row"><h3>Damage Calculator integration</h3><ul>
+    <li>Integrated the SauceSoy Damage Calculator into the simulator while retaining its original calculator layout.</li>
+    <li>Added zoom controls with a 50% default size and a reset-to-50% option.</li>
+    <li>Moved the Energy Breakpoint section beneath the left Loomian panel to avoid overlapping the recall interface.</li>
+    <li>Added named Loomian Set backups, direct Recall Sets loading to either calculator side, and Manage Backups tools to rename, edit or delete saved sets.</li>
+    <li>Fixed recall parsing and selection so the Loomian, stats, moves, ability and held item are restored from a saved set.</li>
+   </ul></div>
+   <div class="catalog-row"><h3>Save data and cloud backup</h3><ul>
+    <li>Added saved teams and calculator-set persistence in browser storage.</li>
+    <li>Added local backup export and import, with saved teams, calculator sets and supported profile/loadout data included in the backup payload.</li>
+    <li>Added the separate cloud backup workflow to upload and restore the latest backup through the connected backup service, with sign-in and sign-out controls.</li>
+   </ul></div>
+   <div class="catalog-row"><h3>Interface and usability builds</h3><ul>
+    <li>Refined team previews, roster search, move cards, detail panels and responsive layouts.</li>
+    <li>Added smoother button, tab and card interactions, clearer keyboard focus, softer card depth and reduced-motion support.</li>
+    <li>Improved mobile navigation with a horizontally scrollable tab bar and touch-friendly controls.</li>
+    <li>Removed the DATA STATUS banner and unnecessary subtitle text, and renamed the application LL Battle Sim (I).</li>
+   </ul></div>
+   <div class="catalog-row"><h3>Known scope notes</h3><p>Some battle mechanics, full ability/item effects, complete move effects, verified learnsets, sprite assets and the full human-opponent imitation-learning pipeline are not represented as finished solely by the presence of their reference pages or controls. They remain candidates for future development.</p></div>
+  </div>
  </div>
 </section>
 <section id="speedtiers" class="hidden">
@@ -565,5 +642,21 @@ renderRoster();renderTeam();renderDex();refreshProfiles();renderSaved();
 renderSpeedTiers();
 
 checkCloudSession();
+
+/* Updates section subtabs */
+document.querySelectorAll("[data-update-panel]").forEach(button=>{
+ button.addEventListener("click",()=>{
+  const target=button.dataset.updatePanel;
+  document.querySelectorAll("[data-update-panel]").forEach(b=>{
+   const active=b===button;
+   b.classList.toggle("primary",active);
+   b.setAttribute("aria-selected",String(active));
+  });
+  document.querySelectorAll("[data-update-content]").forEach(panel=>{
+   panel.classList.toggle("hidden",panel.dataset.updateContent!==target);
+  });
+ });
+});
+
 </script>
 </body></html>
