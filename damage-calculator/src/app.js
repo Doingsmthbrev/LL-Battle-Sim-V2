@@ -5273,3 +5273,6 @@ function decode(txt) {
 function capitalizeFirstLetter(string) {
     return string.charAt(0).toUpperCase() + string.substring(1);
 }
+
+// Place energy breakpoints alongside the saved-backup database.
+document.addEventListener("DOMContentLoaded",function(){const backup=document.querySelector(".backup-recall-panel");const breakpoint=document.querySelector(".breakpoint");if(backup&&breakpoint&&!backup.closest(".backup-tools-layout")){const layout=document.createElement("div");layout.className="backup-tools-layout";backup.parentNode.insertBefore(layout,backup);layout.appendChild(backup);layout.appendChild(breakpoint);}});
