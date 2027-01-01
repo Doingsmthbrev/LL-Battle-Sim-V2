@@ -61,7 +61,72 @@ button.primary,.primary,.tab.active,button:hover{background:#fff2b8!important;co
 .hp{background:#e5e5e5!important}.stats span{background:#f4f4f4!important;color:#050505!important}.move.battle-move,.battle-action{background:#fff!important;color:#050505!important;border:1px solid #bbb!important}
 .energy-bar{height:9px;background:#e5e5e5;border-radius:8px;overflow:hidden;margin:8px 0}.energy-bar i{display:block;height:100%;background:#d7b94e}
 .team-mon small,.foe-mon small,.mon small{color:#202020!important}
-\n.type-pill{font-weight:700;border-color:#888!important;color:#111!important}.type-fire{background:#ffe1d6!important}.type-water{background:#dcecff!important}.type-plant{background:#e1f3d9!important}.type-electric{background:#fff3b8!important}.type-earth{background:#eadcc8!important}.type-air{background:#e7e9ff!important}.type-brawler{background:#f6dede!important}.type-mind{background:#eadfff!important}.type-dark{background:#dcdce5!important}.type-light{background:#fff8cf!important}.type-ice{background:#d9f5f5!important}.type-bug{background:#edf2c9!important}.type-toxic{background:#e8d8f2!important}.type-metal{background:#e4e7eb!important}.type-ancient{background:#f2e1c5!important}.type-spirit{background:#e8def7!important}.type-simple{background:#ededed!important}\n\n</style>
+\n.type-pill{font-weight:700;border-color:#888!important;color:#111!important}.type-fire{background:#ffe1d6!important}.type-water{background:#dcecff!important}.type-plant{background:#e1f3d9!important}.type-electric{background:#fff3b8!important}.type-earth{background:#eadcc8!important}.type-air{background:#e7e9ff!important}.type-brawler{background:#f6dede!important}.type-mind{background:#eadfff!important}.type-dark{background:#dcdce5!important}.type-light{background:#fff8cf!important}.type-ice{background:#d9f5f5!important}.type-bug{background:#edf2c9!important}.type-toxic{background:#e8d8f2!important}.type-metal{background:#e4e7eb!important}.type-ancient{background:#f2e1c5!important}.type-spirit{background:#e8def7!important}.type-simple{background:#ededed!important}\n\n
+/* UI polish: smooth, responsive interactions */
+:root {
+  color-scheme: light;
+  --ui-shadow: 0 5px 18px rgba(24,36,51,.07);
+  --ui-shadow-hover: 0 9px 24px rgba(24,36,51,.12);
+  --ui-focus: 0 0 0 3px rgba(215,185,78,.28);
+}
+html { scroll-behavior: smooth; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+button, .tab, input, select, textarea, .card, .catalog-row, .mon,
+.team-mon, .foe-mon, .move, .move-catalog-card, .move-pick,
+.loadout, .fighter, .notice {
+  transition: background-color .16s ease, color .16s ease, border-color .16s ease,
+              box-shadow .16s ease, transform .16s ease, opacity .16s ease;
+}
+button, .tab { min-height: 38px; touch-action: manipulation; }
+button:active, .tab:active { transform: translateY(1px); }
+button:focus-visible, .tab:focus-visible, input:focus-visible,
+select:focus-visible, textarea:focus-visible, summary:focus-visible {
+  outline: none;
+  box-shadow: var(--ui-focus);
+  border-color: #b79528 !important;
+}
+input::placeholder { color: #747474; opacity: 1; }
+.card, .catalog-row, .team-mon, .foe-mon, .move-pick, .fighter {
+  box-shadow: var(--ui-shadow);
+}
+.card:hover, .catalog-row:hover, .team-mon:hover, .foe-mon:hover,
+.move-pick:hover, .fighter:hover {
+  box-shadow: var(--ui-shadow-hover);
+}
+.team-mon.battle-picked { border-color: var(--accent); }
+.tab.active { font-weight: 700; }
+nav { scrollbar-width: thin; scrollbar-color: #c8b15f transparent; }
+nav::-webkit-scrollbar { height: 4px; }
+nav::-webkit-scrollbar-thumb { background: #c8b15f; border-radius: 8px; }
+.log { scroll-behavior: smooth; overscroll-behavior: contain; }
+.calc-embed-wrap { -webkit-overflow-scrolling: touch; }
+@media (max-width: 800px) {
+  header { gap: 10px; }
+  nav { flex-wrap: nowrap; max-width: 100%; overflow-x: auto; padding: 2px 0 7px; }
+  nav .tab { flex: 0 0 auto; white-space: nowrap; }
+  .wrap { padding-top: 14px; }
+  .controls > input, .controls > select { min-width: 0; }
+}
+@media (max-width: 500px) {
+  header { position: sticky; padding: 12px; }
+  h1 { font-size: 18px; }
+  .sub { font-size: 11px; }
+  .card { padding: 12px; }
+  button, .tab { padding: 9px 11px; }
+  .move.battle-move { min-height: 76px; padding: 12px; }
+  .log { height: 190px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+</style>
 </head>
 <body>
 <header><div><h1>RORIA <span>SHOWDOWN</span></h1><div class="sub">Loomian Legacy · browser battle lab · no animations</div></div>
