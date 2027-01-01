@@ -280,7 +280,7 @@ function makeAI(){
 }
 function start(){window.__battleTeamSaved=false;if(chosen.length!==7){alert("Build a roster of seven.");return}if(battlePicks.length!==5){alert("Select five of your seven Loomians.");return}if(foeTeam.length!==7){alert("Build an opponent roster of seven.");return}if(foeBattlePicks.length!==5){alert("Select five of the opponent’s seven Loomians.");return}myTeam=battlePicks.map(id=>makeMon(id,"you",ensureLoadout(id)));foeTeam=foeBattlePicks.map(id=>{let m=foeTeam.find(x=>x.id===id);return makeMon(id,"foe",foeConfigs[id]||foeConfig(m))});active=Math.max(0,battlePicks.indexOf(lead));foeActive=0;turn=0;over=false;guarded=false;$("log").innerHTML="";say("5v5 singles: both sides selected five from seven revealed Loomians.");show("battle");renderBattle()}
 $("start").onclick=start;$("back").onclick=()=>show("team");
-function show(which){["team","battle","dex","updates","speedtiers","profiles","saved","coverage","calculator"].forEach(x=>$(x).classList.toggle("hidden",x!==which));document.querySelectorAll("nav [data-tab]").forEach(b=>b.classList.toggle("active",b.dataset.tab===which))}
+function show(which){["team","battle","dex","updates","speedtiers","profiles","saved","coverage","calculator"].forEach(x=>$(x).classList.toggle("hidden",x!==which));document.querySelectorAll("nav [data-tab]").forEach(b=>b.classList.toggle("active",b.dataset.tab===which));if(which==="profiles")refreshProfiles();if(which==="saved")renderSaved()}
 document.querySelectorAll("nav [data-tab]").forEach(b=>b.onclick=()=>show(b.dataset.tab));
 function current(team,i){return team[i]}
 function cardHTML(m,label){
@@ -315,10 +315,10 @@ function dmg(user,target,m){
  if(user.status==="Frostbite"&&m.cat==="Ranged")boost*=.5;
  return Math.max(1,Math.floor((m.power*(atk/Math.max(1,def))*.55+8)*mult(m,target)*stab*boost));
 }
-function chooseAI(){let user=foeTeam[foeActive],target=myTeam[active],d=$("difficulty").value;let options=user.moves.map((m,i)=>({m,i,score:dmg(user,target,m)}));if(!options.length)return 0;if(d==="easy")return options[Math.floor(Math.random()*options.length)].i;if(d==="medium")return options.sort((a,b)=>b.score-a.score)[0].i;let best=options.sort((a,b)=>b.score-a.score)[0];let switchCandidate=foeTeam.map((m,i)=>({m,i,score:Math.max(...user.moves.map(x=>dmg(m,target,x)))})).filter(x=>x.i!==foeActive&&x.m.hp>0).sort((a,b)=>a.score-b.score)[0];if(switchCandidate&&switchCandidate.score<best.score*.45&&Math.random()<.35)return -1-switchCandidate.i;return best.i}
+function chooseAI(){let user=foeTeam[foeActive],target=myTeam[active],d=$("difficulty").value;let options=user.moves.map((m,i)=>({m,i,score:dmg(user,target,m)}));if(!options.length)return 0;if(d==="easy")return options[Math.floor(Math.random()*options.length)].i;if(d==="medium")return options.sort((a,b)=>b.score-a.score)[0].i;let best=options.sort((a,b)=>b.score-a.score)[0];const profile=profileNow(),learned=profile?.learning?.moveTypes||{},commonType=Object.entries(learned).sort((a,b)=>b[1]-a[1])[0]?.[0];if(commonType){const multFor=(mon)=>mon.types.reduce((v,t)=>v*(effectiveness[commonType]?.[t]??1),1);const currentMult=multFor(user);const counter=foeTeam.map((m,i)=>({m,i,mult:multFor(m)})).filter(x=>x.i!==foeActive&&x.m.hp>0).sort((a,b)=>a.mult-b.mult)[0];if(counter&&counter.mult<1&&counter.mult<currentMult&&Math.random()<.55)return -1-counter.i;}let switchCandidate=foeTeam.map((m,i)=>({m,i,score:Math.max(...user.moves.map(x=>dmg(m,target,x)))})).filter(x=>x.i!==foeActive&&x.m.hp>0).sort((a,b)=>a.score-b.score)[0];if(switchCandidate&&switchCandidate.score<best.score*.45&&Math.random()<.35)return -1-switchCandidate.i;return best.i}
 function playerMove(i){
  if(over)return;
- let m=myTeam[active],target=foeTeam[foeActive],foe=target;
+ let m=myTeam[active],target=foeTeam[foeActive],foe=target;recordProfileLearning(m.moves[i],target);
  const aiChoice=chooseAI(),aiMove=aiChoice>=0?foe.moves[aiChoice]:null;
  const playerFirst=(m.stats.speed*(m.ability==="Overclock"&&weather==="Severe Thunderstorm"?2:1)) >= (foe.stats.speed*(foe.ability==="Overclock"&&weather==="Severe Thunderstorm"?2:1));
  if(playerFirst){act(m,target,m.moves[i]);if(target.hp>0&&!over)aiTurn()}
@@ -383,7 +383,7 @@ function loadFrameCalc(i){const x=savedCalcSets[i];if(x?.frameState)restoreFrame
 $("saveFrameCalcSet").onclick=saveFrameCalc;$("refreshFrameCalcSets").onclick=renderFrameCalcSets;
 $("addSavedDraftMon").onclick=addSavedDraftMon;$("savedDraftSearch").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();addSavedDraftMon()}});$("saveDraftTeam").onclick=saveTeam;$("clearSavedDraft").onclick=()=>{savedDraft=[];renderSavedDraft()};$("saveCalcSet").onclick=saveCalcSet;$("exportSaves").onclick=exportSaves;$("importSaves").onchange=e=>e.target.files[0]&&importSaves(e.target.files[0]);
 let aiProfiles=(()=>{try{return JSON.parse(localStorage.getItem("roria-ai-profiles")||"[]")}catch(e){return []}})();
-let selectedProfileId="";
+let selectedProfileId=aiProfiles[0]?.id||"";
 const profileStats=["hp","energy","attack","defense","rattack","rdefense","speed"];
 function saveProfiles(){localStorage.setItem("roria-ai-profiles",JSON.stringify(aiProfiles))}
 function profileNow(){return aiProfiles.find(p=>p.id===selectedProfileId)||null}
@@ -392,7 +392,7 @@ function refreshProfiles(){
  $("profileSelect").innerHTML=aiProfiles.map(x=>"<option value='"+x.id+"' "+(p&&p.id===x.id?"selected":"")+">"+escapeHtml(x.name)+"</option>").join("");
  $("profileNames").innerHTML=roster.filter(x=>!x.isEmpty).map(x=>"<option value='"+escapeAttr(x.name)+"'></option>").join("");
  if(!p){$("profileTeam").innerHTML="<p class='muted'>Create a profile, then add up to seven Loomians.</p>";return}
- let html="<h3>"+escapeHtml(p.name)+" · "+p.team.length+"/7</h3>";
+ const learned=p.learning?.moveTypes||{},learnedTop=Object.entries(learned).sort((a,b)=>b[1]-a[1]).slice(0,3);let html="<h3>"+escapeHtml(p.name)+" · "+p.team.length+"/7</h3><p class=\"muted\">Adaptive battle memory: "+(p.learning?.turns||0)+" player moves observed"+(learnedTop.length?"; frequent types: "+learnedTop.map(x=>escapeHtml(x[0])+" ("+x[1]+")").join(", "):"")+". This profile learns locally from battles played against it.</p>";
  p.team.forEach((m,i)=>{
   const src=roster[m.id-1],ab=validAbilities(src);
   html+="<div class='catalog-row'><div class='row'><b>"+escapeHtml(src.name)+"</b><button onclick='removeProfileMon("+i+")'>Remove</button></div>";
@@ -413,6 +413,7 @@ function setProfileMove(i,j,v){const p=profileNow();if(p){p.team[i].moves[j]=v;s
 function setProfileValue(i,k,v){const p=profileNow();if(p){p.team[i][k]=v;saveProfiles()}}
 function setProfileStat(i,k,st,v){const p=profileNow();if(p){p.team[i][k]??={};p.team[i][k][st]=Math.max(0,Math.min(k==="ups"?40:200,Number(v)||0));saveProfiles()}}
 function randomiseProfile(){const p=profileNow();if(!p)return;p.team=roster.filter(x=>!x.isEmpty).sort(()=>Math.random()-.5).slice(0,7).map(src=>{const ups={},tps={};profileStats.forEach(k=>{ups[k]=Math.floor(Math.random()*41);tps[k]=Math.floor(Math.random()*201)});return {id:src.id,moves:moveCatalog.filter(m=>src.types.includes(m.type)).sort(()=>Math.random()-.5).slice(0,4).map(m=>m.name),ability:validAbilities(src)[0]||"",item:"",speedNature:personalityOptions(src)[Math.floor(Math.random()*personalityOptions(src).length)],ups,tps}});saveProfiles();refreshProfiles()}
+function recordProfileLearning(move,target){const p=profileNow();if(!p||!move||!target)return;p.learning??={moveTypes:{},moveCategories:{},moveNames:{},turns:0};const l=p.learning;l.moveTypes[move.type]=(l.moveTypes[move.type]||0)+1;l.moveCategories[move.cat]=(l.moveCategories[move.cat]||0)+1;l.moveNames[move.name]=(l.moveNames[move.name]||0)+1;l.turns++;saveProfiles();refreshProfiles()}
 function useProfile(){const p=profileNow();if(!p||p.team.length!==7){alert("Select a profile with exactly seven Loomians.");return}foeTeam=p.team.map(m=>makeMon(m.id,"foe",m));foeTeam.forEach((m,i)=>foeConfigs[m.id]=foeConfig(p.team[i]));foeBattlePicks=foeTeam.slice(0,5).map(x=>x.id);renderFoePreview();renderRoster();show("team")}
 function deleteProfile(){const p=profileNow();if(!p)return;aiProfiles=aiProfiles.filter(x=>x.id!==p.id);selectedProfileId=aiProfiles[0]?.id||"";saveProfiles();refreshProfiles()}
 $("createProfile").onclick=createProfile;$("addProfileMon").onclick=addProfileMon;$("profileSelect").onchange=e=>{selectedProfileId=e.target.value;refreshProfiles()};$("randomProfile").onclick=randomiseProfile;$("useProfile").onclick=useProfile;$("deleteProfile").onclick=deleteProfile;
