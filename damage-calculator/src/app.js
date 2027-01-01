@@ -1315,6 +1315,18 @@ $("#exportR").click(function () {
 	exportSets("loomian2");
 });
 
+function uploadSetToBackup(side) {
+	try {
+		const loom = createLoomian(side);
+		exportSets(side);
+		const data = document.getElementsByClassName("import-team-text")[0].value.trim();
+		if (!data) throw new Error("There is no set data to back up.");
+		const setName = loom.name + (loom.item && loom.item !== "None" ? " - " + loom.item : "");
+		if (window.parent && window.parent !== window) window.parent.postMessage({type:"roria-calculator-set-backup",name:setName,data:data},"*");
+		else throw new Error("Open this calculator inside Roria Showdown to upload a set to its backup.");
+	} catch(e) { alert("Could not upload set: " + e.message); }
+}
+
 $("#imports").click(function () {
 	let looms = document.getElementsByClassName("import-team-text")[0].value;
 	let name = document.getElementsByClassName("import-name-text")[0].value.trim() === "" ? "Custom Set" : document.getElementsByClassName("import-name-text")[0].value;
