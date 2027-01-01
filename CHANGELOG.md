@@ -1,3 +1,11 @@
+## 2 January 2027 — Searchable Player Profiles and simplified profile workspace
+- Renamed the main AI Profiles tab and Agent Profiles subtab to **Player Profiles**; updated the workspace heading and training selector terminology.
+- Added live search within each player's Training Sessions folder across session names, Loomians, move names, opponent actions, side and session date.
+- Removed duplicate profile-level shortcuts to use a profile as opponent and launch training; those workflows remain in their dedicated Team Selection and Training Arena interfaces.
+- Removed the redundant built-in PvP knowledge information card to reduce clutter while retaining the underlying game data access.
+- Updated visible Development Changelog. JavaScript syntax validation passed.
+- GitHub commit: pending; Render deployment: pending.
+
 ## 2 January 2027 — Per-agent training folders and paired coaching records
 - Added a dedicated `Training Sessions` folder to every AI agent profile; sessions are owned by that agent and remain separate from other agents' sessions.
 - Each completed turn is stored as a paired example: the selected agent-side action (the playstyle being taught) and the opposing-side action (the opponent behaviour demonstrated), with Loomian identities, HP context, action type and move/switch detail.
