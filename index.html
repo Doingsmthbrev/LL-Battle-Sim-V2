@@ -53,12 +53,12 @@ nav{display:flex;gap:8px;flex-wrap:wrap}.tab,button,select,input{font:inherit}bu
 </head>
 <body>
 <header><div><h1>RORIA <span>SHOWDOWN</span></h1><div class="sub">Loomian Legacy · browser battle lab · no animations</div></div>
-<nav><button class="tab active" data-tab="team">Team Selection</button><button class="tab" data-tab="dex">All Loomians</button><button class="tab" data-tab="battle">Battle</button><button class="tab" data-tab="updates">Update Log</button><button class="tab" data-tab="speedtiers">Speed Tiers</button><button class="tab" data-tab="profiles">AI Profiles</button><button class="tab" data-tab="calculator">Damage Calculator</button></nav></header>
+<nav><button class="tab active" data-tab="team">Team Selection</button><button class="tab" data-tab="dex">All Loomians</button><button class="tab" data-tab="battle">Battle</button><button class="tab" data-tab="updates">Update Log</button><button class="tab" data-tab="speedtiers">Speed Tiers</button><button class="tab" data-tab="profiles">AI Profiles</button><button class="tab" data-tab="saved">Saved Teams</button><button class="tab" data-tab="calculator">Damage Calculator</button></nav></header>
 <main class="wrap">
 <div class="notice"><b>DATA STATUS — numbered roster #001–398.</b> Names and types are restored from the supplied 383-entry directory and the bundled Loomian stat dataset; #360–366 are restored from the bundled stat dataset. #146–152, #372 and #384 are still unlisted in the supplied numbered directory and remain clearly marked rather than guessed. No sprites are used. Base stats are shown where the bundled stat dataset contains them; unknown stats are not fabricated. Battle mechanics remain a prototype and do not yet reproduce every game effect.</div>
 <section id="team">
  <div class="row"><div><h2>Singles · 7v7 team preview</h2><div class="muted">Scout the opponent's seven Loomians, build your own seven-Loomian roster, then choose five from your roster to bring into battle.</div></div><div><b id="count">Roster: 0 / 7</b></div></div>
- <div class="card opponent-preview"><div class="row"><div><h3>Opponent team · revealed before selection</h3><div class="muted">These seven opponents are locked in for this match.</div></div><button id="rerollFoe">New opponent team</button></div><div id="foePreview" class="teamgrid"></div></div>
+ <div class="card opponent-preview"><div class="row"><div><h3>Opponent team · choose seven</h3><div class="muted">Choose five of the seven to bring into battle.</div></div><button id="rerollFoe">Random opponent team</button></div><div class="controls"><input id="foeSearch" list="foeNames" placeholder="Search opponent Loomian…" style="flex:1"><datalist id="foeNames"></datalist><button id="addFoeMon">Add opponent</button><b id="foePickStatus">Battle picks: 0 / 5</b></div><div id="foePreview" class="teamgrid"></div></div>
  <div class="card team-preview-card"><div class="row"><div><h3>Your seven-Loomian roster</h3><div class="muted" id="leadHint">Add seven Loomians, then mark five to bring into battle.</div></div><b id="teamStatus">Battle picks: 0 / 5</b></div><div class="teamgrid" id="teamSlots"></div><p class="muted">Your seven roster members stay pinned here. Mark exactly five for battle, then customize their loadouts.</p></div>
  <div class="card selection-card"><h3>Find a Loomian to add</h3><div class="controls"><input id="search" placeholder="Type a Loomian name or number…" autocomplete="off" style="flex:1;min-width:180px"><select id="typeFilter"><option value="">All types</option></select><select id="difficulty"><option value="easy">Easy AI</option><option value="medium" selected>Medium AI</option><option value="hard">Hard AI (competitive heuristic)</option></select><button class="primary" id="start">Start 7v7 battle →</button></div><div class="muted" id="selectionHint">Search to build your seven-Loomian roster. The full roster is in the separate All Loomians tab.</div><div class="grid" id="roster"></div></div>
  <datalist id="moveOptions"></datalist><div id="moveInfoPanel" class="move-info-panel hidden" aria-live="polite"></div>
@@ -72,7 +72,7 @@ nav{display:flex;gap:8px;flex-wrap:wrap}.tab,button,select,input{font:inherit}bu
 <div class="row"><div><h2>Loomipedia · #001–398</h2><div class="muted">Select a Loomian to inspect its roster identity and data completeness.</div></div></div>
 <div class="controls"><input id="dexSearch" placeholder="Search Loomians, moves, abilities, items…" style="flex:1"></div><div class="controls dex-tabs" id="dexTabs"><button class="tab active" data-dex="loomians">Loomians</button><button class="tab" data-dex="moves">Moves</button><button class="tab" data-dex="abilities">Abilities</button><button class="tab" data-dex="items">Items</button><button class="tab" data-dex="soul">Soul Burst</button></div><div class="muted" id="dexMeta"></div><div class="grid" id="dexGrid"></div><div id="dexMoveInfoPanel" class="move-info-panel hidden" aria-live="polite"></div>
 </section>
-<section id="updates" class="hidden">
+<section id="saved" class="hidden"><div class="card"><h2>Saved Teams & Calculator Sets</h2><div class="controls"><input id="savedTeamName" placeholder="Team name"><button id="saveTeam" class="primary">Save current team</button></div><div id="savedTeamsList"></div><hr><h3>Saved damage-calculator sets</h3><div class="controls"><input id="calcSetName" placeholder="Set name"><textarea id="calcSetData" class="field" placeholder="Paste calculator set data" style="flex:1;min-height:70px"></textarea><button id="saveCalcSet">Save set</button></div><div id="calcSetsList"></div><button id="exportSaves">Export backup</button><label>Import backup <input id="importSaves" type="file" accept="application/json"></label></div></section><section id="updates" class="hidden">
  <div class="card"><h2>Update Log</h2><p class="muted">Changes in this build of Roria Showdown.</p>
  <div class="catalog-row"><h3>Singles format updated to 7v7</h3><p>Seven opposing Loomians are revealed before team selection. Choose five Loomians after scouting the opponent lineup; the battle remains turn-based singles.</p></div>
  <div class="catalog-row"><h3>Separate roster and team views</h3><p>Team Selection now shows your five selected Loomians separately from the seven opponents. Search by name or number to add Loomians. The full #001–398 roster remains in the All Loomians tab.</p></div>
@@ -161,7 +161,7 @@ Ancient:{Dark:2,Electric:2,Fire:.5,Water:.5,Plant:.5},
 Spirit:{Mind:2,Spirit:2,Simple:0,Brawler:.5},
 Simple:{Spirit:0,Metal:.5}
 };
-let chosen=[],battlePicks=[],lead=0,myTeam=[],foeTeam=[],active=0,foeActive=0,turn=0,over=false,guarded=false,weather="";
+let chosen=[],battlePicks=[],foeBattlePicks=[],lead=0,myTeam=[],foeTeam=[],active=0,foeActive=0,turn=0,over=false,guarded=false,weather="";
 const loadouts={};
 const moveByName=n=>moveCatalog.find(m=>m.name.toLowerCase()===String(n||"").trim().toLowerCase());
 function moveDescription(m){
@@ -219,8 +219,13 @@ function renderTeam(){
  $("teamSlots").innerHTML=chosen.map(id=>{let x=roster[id-1],picked=battlePicks.includes(id);return `<div class="mon team-mon ${lead===id?"selected":""} ${picked?"battle-picked":""}"><strong>#${String(id).padStart(3,"0")} ${x.name}</strong>${typePills(x)}<small>${picked?"✓ SELECTED FOR BATTLE":lead===id?"★ LEAD":"Roster member"}</small><div class="team-actions"><button class="${picked?"primary":""}" onclick="toggleBattlePick(${id})">${picked?"Remove from five":"Select for battle"}</button><button onclick="setLead(${id})">Set lead</button><button class="danger" onclick="toggle(${id})">Remove</button></div>${renderLoadout(id)}</div>`}).join("")||'<div class="muted">Your seven roster members will appear here.</div>';
 }
 function renderFoePreview(){
- $("foePreview").innerHTML=foeTeam.map((m,i)=>`<div class="mon foe-mon"><strong>${i+1}. #${String(m.id).padStart(3,"0")} ${m.name}</strong>${typePills(m)}<small>Opponent ${i+1}</small></div>`).join("");
+ $("foePickStatus").textContent="Battle picks: "+foeBattlePicks.length+" / 5";
+ $("foePreview").innerHTML=foeTeam.map((m,i)=>{let p=foeBattlePicks.includes(m.id);return `<div class="mon foe-mon"><strong>${i+1}. #${String(m.id).padStart(3,"0")} ${m.name}</strong>${typePills(m)}<small>${p?"SELECTED FOR BATTLE":"Opponent roster"}</small><div class="team-actions"><button onclick="toggleFoeBattlePick(${m.id})">${p?"Remove from five":"Select for battle"}</button><button class="danger" onclick="removeFoeMon(${m.id})">Remove</button></div></div>`}).join("");
+ $("foeNames").innerHTML=roster.filter(x=>!x.isEmpty&&!foeTeam.some(m=>m.id===x.id)&&!chosen.includes(x.id)).map(x=>`<option value="${escapeAttr(x.name)}"></option>`).join("");
 }
+function addFoeMon(){let n=$("foeSearch").value.trim().toLowerCase(),x=roster.find(a=>!a.isEmpty&&a.name.toLowerCase()===n);if(!x||foeTeam.length>=7||chosen.includes(x.id))return;foeTeam.push(makeMon(x.id,"foe",aiLoadout(x,$("difficulty").value)));$("foeSearch").value="";renderFoePreview();renderRoster()}
+function removeFoeMon(id){foeTeam=foeTeam.filter(x=>x.id!==id);foeBattlePicks=foeBattlePicks.filter(x=>x!==id);renderFoePreview();renderRoster()}
+function toggleFoeBattlePick(id){if(foeBattlePicks.includes(id))foeBattlePicks=foeBattlePicks.filter(x=>x!==id);else if(foeBattlePicks.length<5)foeBattlePicks.push(id);renderFoePreview()}
 function toggle(id){
  if(chosen.includes(id)){chosen=chosen.filter(x=>x!==id);battlePicks=battlePicks.filter(x=>x!==id);if(lead===id)lead=chosen[0]||0}
  else if(chosen.length<7&&!foeTeam.some(f=>f.id===id)){chosen.push(id);if(!lead)lead=id}
@@ -234,7 +239,7 @@ function toggleBattlePick(id){
 function setLead(id){lead=id;renderTeam()}
 typeList.forEach(t=>$("typeFilter").add(new Option(t,t)));
 $("search").addEventListener("input",renderRoster);$("typeFilter").addEventListener("change",renderRoster);
-$("rerollFoe").addEventListener("click",()=>{if(chosen.length){if(!confirm("Changing the opponent team will clear your seven-Loomian roster and five battle picks. Continue?"))return;chosen=[];battlePicks=[];lead=0}foeTeam=makeAI();renderFoePreview();renderRoster();renderTeam()});
+$("rerollFoe").addEventListener("click",()=>{foeTeam=makeAI();foeBattlePicks=foeTeam.slice(0,5).map(x=>x.id);renderFoePreview();renderRoster()});$("addFoeMon").onclick=addFoeMon;
 function makeMon(id,side,config=null){
  let src=roster[id-1],cfg=config||{moves:defaultMoves(src),ability:src.abilities[0]||src.secretAbilities[0]||"",item:"",speedNature:"Neutral"};
  const stats=calcBattleStats(src.baseStats||src.stats,cfg.speedNature||"Nothing",cfg.ups||40,cfg.tps||0);
@@ -262,9 +267,9 @@ function makeAI(){
  let sorted=pool.sort((a,b)=>d==="hard"?b.id-a.id:Math.random()-.5);
  return sorted.slice(0,7).map(x=>makeMon(x.id,"foe",aiLoadout(x,d)));
 }
-function start(){if(chosen.length!==7){alert("Build a roster of exactly seven Loomians after reviewing the opponent team.");return}if(battlePicks.length!==5){alert("Select exactly five Loomians from your seven-member roster to bring into battle.");return}if(foeTeam.length!==7)foeTeam=makeAI();myTeam=battlePicks.map(id=>makeMon(id,"you",ensureLoadout(id)));active=Math.max(0,battlePicks.indexOf(lead));foeActive=0;turn=0;over=false;guarded=false;$("log").innerHTML="";say("Singles battle started: five selected from your seven-Loomian roster versus the opponent's seven-Loomian roster.");show("battle");renderBattle()}
+function start(){if(chosen.length!==7){alert("Build a roster of seven.");return}if(battlePicks.length!==5){alert("Select five of your seven Loomians.");return}if(foeTeam.length!==7){alert("Build an opponent roster of seven.");return}if(foeBattlePicks.length!==5){alert("Select five of the opponent’s seven Loomians.");return}myTeam=battlePicks.map(id=>makeMon(id,"you",ensureLoadout(id)));foeTeam=foeBattlePicks.map(id=>{let m=foeTeam.find(x=>x.id===id);return makeMon(id,"foe",m)});active=Math.max(0,battlePicks.indexOf(lead));foeActive=0;turn=0;over=false;guarded=false;$("log").innerHTML="";say("5v5 singles: both sides selected five from seven revealed Loomians.");show("battle");renderBattle()}
 $("start").onclick=start;$("back").onclick=()=>show("team");
-function show(which){["team","battle","dex","updates","speedtiers","profiles","calculator"].forEach(x=>$(x).classList.toggle("hidden",x!==which));document.querySelectorAll("nav [data-tab]").forEach(b=>b.classList.toggle("active",b.dataset.tab===which))}
+function show(which){["team","battle","dex","updates","speedtiers","profiles","saved","calculator"].forEach(x=>$(x).classList.toggle("hidden",x!==which));document.querySelectorAll("nav [data-tab]").forEach(b=>b.classList.toggle("active",b.dataset.tab===which))}
 document.querySelectorAll("nav [data-tab]").forEach(b=>b.onclick=()=>show(b.dataset.tab));
 function current(team,i){return team[i]}
 function cardHTML(m,label){
@@ -340,6 +345,18 @@ function aiTurn(){let choice=chooseAI();if(choice<0){let ix=-1-choice;if(foeTeam
 function switchTo(i){if(over||myTeam[i].hp<=0)return;active=i;say(`You switched to ${myTeam[i].name}.`);aiTurn();finishCheck();renderBattle()}
 function finishCheck(){let mine=myTeam.every(x=>x.hp<=0),theirs=foeTeam.every(x=>x.hp<=0);if(mine||theirs){over=true;say(mine?"You lost the battle.":"You won the battle!");$("moves").innerHTML="";$("switches").innerHTML="";}}
 let dexMode="loomians";
+let savedTeams=JSON.parse(localStorage.getItem("roria-saved-teams")||"[]"),savedCalcSets=JSON.parse(localStorage.getItem("roria-saved-calc-sets")||"[]");
+function saveStore(){localStorage.setItem("roria-saved-teams",JSON.stringify(savedTeams));localStorage.setItem("roria-saved-calc-sets",JSON.stringify(savedCalcSets))}
+function renderSaved(){$("savedTeamsList").innerHTML=savedTeams.map((t,i)=>`<div class="catalog-row"><b>${escapeHtml(t.name)}</b> · ${t.team.length}/7 <button onclick="loadSavedTeam(${i})">Load</button><button onclick="deleteSavedTeam(${i})">Delete</button></div>`).join("")||"No saved teams."; $("calcSetsList").innerHTML=savedCalcSets.map((t,i)=>`<div class="catalog-row"><b>${escapeHtml(t.name)}</b><button onclick="loadCalcSet(${i})">Load</button><button onclick="deleteCalcSet(${i})">Delete</button><pre>${escapeHtml(t.data)}</pre></div>`).join("")||"No saved sets."}
+function saveTeam(){if(chosen.length!==7){alert("Build seven Loomians first.");return}savedTeams.push({name:$("savedTeamName").value.trim()||"Team "+(savedTeams.length+1),team:chosen.slice(),lead,loadouts:JSON.parse(JSON.stringify(loadouts))});saveStore();renderSaved()}
+function loadSavedTeam(i){let t=savedTeams[i];chosen=t.team.slice();lead=t.lead;Object.assign(loadouts,JSON.parse(JSON.stringify(t.loadouts||{})));battlePicks=[];renderTeam();renderRoster();show("team")}
+function deleteSavedTeam(i){savedTeams.splice(i,1);saveStore();renderSaved()}
+function saveCalcSet(){let d=$("calcSetData").value.trim();if(!d){alert("Paste calculator set data first.");return}savedCalcSets.push({name:$("calcSetName").value.trim()||"Set "+(savedCalcSets.length+1),data:d});saveStore();renderSaved()}
+function loadCalcSet(i){$("calcSetData").value=savedCalcSets[i].data;show("calculator")}
+function deleteCalcSet(i){savedCalcSets.splice(i,1);saveStore();renderSaved()}
+function exportSaves(){let a=document.createElement("a"),u=URL.createObjectURL(new Blob([JSON.stringify({savedTeams,savedCalcSets},null,2)],{type:"application/json"}));a.href=u;a.download="roria-showdown-saves.json";a.click();URL.revokeObjectURL(u)}
+function importSaves(f){let r=new FileReader();r.onload=()=>{try{let d=JSON.parse(r.result);savedTeams=d.savedTeams||[];savedCalcSets=d.savedCalcSets||[];saveStore();renderSaved()}catch(e){alert("Invalid backup file")}};r.readAsText(f)}
+$("saveTeam").onclick=saveTeam;$("saveCalcSet").onclick=saveCalcSet;$("exportSaves").onclick=exportSaves;$("importSaves").onchange=e=>e.target.files[0]&&importSaves(e.target.files[0]);
 let aiProfiles=(()=>{try{return JSON.parse(localStorage.getItem("roria-ai-profiles")||"[]")}catch(e){return []}})();
 let selectedProfileId="";
 const profileStats=["hp","energy","attack","defense","rattack","rdefense","speed"];
@@ -418,8 +435,8 @@ function renderDex(){
  $("dexGrid").innerHTML=out||'<div class="muted">No matching entries.</div>';
 }
 $("moveOptions").innerHTML=moveCatalog.map(m=>`<option value="${escapeAttr(m.name)}"></option>`).join("");
-foeTeam=makeAI();renderFoePreview();
-renderRoster();renderTeam();renderDex();refreshProfiles();
+foeTeam=makeAI();foeBattlePicks=foeTeam.slice(0,5).map(x=>x.id);renderFoePreview();
+renderRoster();renderTeam();renderDex();refreshProfiles();renderSaved();
 ["speedSearch","speedNature","speedLevel","speedUP","speedTP"].forEach(id=>$(id).addEventListener(id==="speedSearch"?"input":"change",renderSpeedTiers));
 renderSpeedTiers();
 
