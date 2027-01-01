@@ -373,7 +373,7 @@ function importSaves(f){let r=new FileReader();r.onload=()=>{try{let d=JSON.pars
 function frameCalculator(){const f=document.querySelector(".calc-embed");return f&&f.contentDocument}
 function captureFrameCalc(){const d=frameCalculator();if(!d)throw Error("Calculator is still loading. Wait a moment and retry.");return [...d.querySelectorAll("input,select,textarea")].map((e,i)=>({i,tag:e.tagName,type:e.type||"",value:e.value,checked:!!e.checked,selectedIndex:e.selectedIndex}))}
 function restoreFrameCalc(state){const d=frameCalculator();if(!d)return;const els=[...d.querySelectorAll("input,select,textarea")];state.forEach(x=>{const e=els[x.i];if(!e)return;e.value=x.value;if(e.type==="checkbox"||e.type==="radio")e.checked=x.checked;if(e.tagName==="SELECT")e.selectedIndex=x.selectedIndex;e.dispatchEvent(new Event("change",{bubbles:true}));e.dispatchEvent(new Event("input",{bubbles:true}))})}
-function saveFrameCalc(){try{const frameState=captureFrameCalc();savedCalcSets.push({name:$("calcFrameSetName").value.trim()||"Damage set "+(savedCalcSets.length+1),frameState,data:"Saved full embedded calculator form"});saveStore();renderSaved();renderFrameCalcSets();renderFrameCalcSets()}catch(e){alert(e.message)}}
+function saveFrameCalc(){try{const frameState=captureFrameCalc();savedCalcSets.push({name:$("calcFrameSetName").value.trim()||"Damage set "+(savedCalcSets.length+1),frameState,data:"Saved full embedded calculator form"});saveStore();renderSaved();renderFrameCalcSets()}catch(e){alert(e.message)}}
 function renderFrameCalcSets(){$("frameCalcSetsList").innerHTML=savedCalcSets.map((x,i)=>"<div class=\"catalog-row\"><b>"+escapeHtml(x.name)+"</b> <button onclick=\"loadFrameCalc("+i+")\">Load setup</button> <button onclick=\"deleteCalcSet("+i+")\">Delete</button></div>").join("")||"<p class=\"muted\">No saved calculator sets.</p>"}
 function loadFrameCalc(i){const x=savedCalcSets[i];if(x?.frameState)restoreFrameCalc(x.frameState);else if(x?.data)$("calcSetData").value=x.data}
 $("saveFrameCalcSet").onclick=saveFrameCalc;$("refreshFrameCalcSets").onclick=renderFrameCalcSets;
@@ -465,7 +465,7 @@ function renderDex(){
 }
 $("moveOptions").innerHTML=moveCatalog.map(m=>`<option value="${escapeAttr(m.name)}"></option>`).join("");
 foeTeam=makeAI();foeBattlePicks=foeTeam.slice(0,5).map(x=>x.id);renderFoePreview();
-renderRoster();renderTeam();renderDex();refreshProfiles();renderSaved();
+renderRoster();renderTeam();renderDex();refreshProfiles();renderSaved();renderFrameCalcSets();
 ["speedSearch","speedNature","speedLevel","speedUP","speedTP"].forEach(id=>$(id).addEventListener(id==="speedSearch"?"input":"change",renderSpeedTiers));
 renderSpeedTiers();
 
