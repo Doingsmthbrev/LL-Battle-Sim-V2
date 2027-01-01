@@ -1315,7 +1315,30 @@ function refreshBackupSets(){if(window.parent&&window.parent!==window)window.par
 function renderBackupSetOptions(selectedId=""){const s=document.getElementById("backupSetSelect"),m=document.getElementById("manageBackupSelect");[s,m].forEach(el=>{if(!el)return;el.innerHTML="";if(!calculatorBackupSets.length){el.add(new Option("No saved Loomian sets yet",""));return;}el.add(new Option("Choose a saved Loomian set",""));calculatorBackupSets.forEach(x=>el.add(new Option(x.name,x.id)));if(selectedId)el.value=selectedId;});}
 function showBackupTab(tab){document.getElementById("backupRecallTab").hidden=tab!=="recall";document.getElementById("backupManageTab").hidden=tab!=="manage";document.querySelectorAll("[data-backup-tab]").forEach(b=>b.classList.toggle("active",b.dataset.backupTab===tab));if(tab==="manage")renderBackupSetOptions(document.getElementById("manageBackupSelect").value);}
 function selectedBackup(id){return calculatorBackupSets.find(x=>x.id===id);}
-function loadBackupIntoSide(id,side){const record=selectedBackup(id);if(!record){alert("Choose a saved Loomian set first.");return;}const rows=String(record.data||"").split("\n");const species=findSpecies(rows[0]||"");if(species.offset===undefined||!loomians[species.name.toLowerCase()]){alert("This backup does not contain a Loomian set the calculator can read.");return;}let set=makeBlankSet(species.name);set.setName=record.name;const firstRow=rows[0].split(/[()@]/);set.item=getItem(firstRow,species.offset+1);set=getStats(set,rows,1);set=getMoves(set,rows,1);addSet(set);const dropdown=side==="left"?pokeDropdown1:pokeDropdown2;const option=Array.from(dropdown.options).find(o=>o.set===set);if(!option){alert("Could not add the saved set to that side.");return;}dropdown.value=option.value;dropdown.selectedIndex=Array.from(dropdown.options).indexOf(option);loadSets(side==="left",side==="right");const status=document.getElementById("backupSetStatus");if(status)status.textContent=record.name+" loaded into the "+(side==="left"?"Left":"Right")+" side.";}
+function setBackupSelectValue(select,value){if(!select)return false;const wanted=String(value==null?"":value).trim().toLowerCase();let option=[...select.options].find(o=>String(o.value).trim().toLowerCase()===wanted);if(!option)option=[...select.options].find(o=>String(o.text).trim().toLowerCase()===wanted);if(!option)return false;select.value=option.value;if(window.jQuery&&jQuery(select).data("select2"))jQuery(select).trigger("change.select2");return true;}
+function loadBackupIntoSide(id,side){
+ const record=selectedBackup(id);if(!record){alert("Choose a saved Loomian set first.");return;}
+ const rows=String(record.data||"").replace(/\\r/g,"").split("\\n");
+ const species=findSpecies(rows[0]||"");if(species.offset===undefined||!loomians[species.name.toLowerCase()]){alert("This backup does not contain a Loomian set the calculator can read.");return;}
+ const set=makeBlankSet(species.name);set.setName=record.name;
+ const firstRow=rows[0].split(/[()@]/);set.item=getItem(firstRow,species.offset+1);
+ getStats(set,rows,1);getMoves(set,rows,1);
+ addSet(set);
+ const dropdown=side==="left"?pokeDropdown1:pokeDropdown2;
+ const option=[...dropdown.options].find(o=>o.set===set);
+ if(!option){alert("Could not add the saved set to that side.");return;}
+ dropdown.selectedIndex=[...dropdown.options].indexOf(option);
+ if(window.jQuery&&jQuery(dropdown).data("select2"))jQuery(dropdown).trigger("change.select2");
+ loadSets(side==="left",side==="right");
+ const abilitySelect=side==="left"?abilityDropdown1:abilityDropdown2;
+ const itemSelect=side==="left"?item1:item2;
+ setBackupSelectValue(abilitySelect,set.ability||"None");
+ setBackupSelectValue(itemSelect,set.item||"None");
+ if(side==="left"){updateAbility(abilitySelect.value);updateItem("item1");}
+ else{updateAbility(abilitySelect.value);updateItem("item2");}
+ update();
+ const status=document.getElementById("backupSetStatus");if(status)status.textContent=record.name+" loaded into the "+(side==="left"?"Left":"Right")+" side.";
+}
 function loadBackupForEdit(){const id=document.getElementById("manageBackupSelect").value,record=selectedBackup(id);if(!record){document.getElementById("manageBackupStatus").textContent="Choose a saved set to edit.";return;}document.getElementById("manageBackupName").value=record.name;document.getElementById("manageBackupData").value=record.data;document.getElementById("manageBackupStatus").textContent="Editing "+record.name;}
 function saveEditedBackup(){const id=document.getElementById("manageBackupSelect").value,name=document.getElementById("manageBackupName").value.trim(),data=document.getElementById("manageBackupData").value.trim();if(!selectedBackup(id)){alert("Choose a saved set first.");return;}if(!name||!data){alert("A backup name and set data are both required.");return;}if(!findSpecies(data.split("\n")[0]||"").offset&&findSpecies(data.split("\n")[0]||"").offset!==0){alert("The first line must identify a valid Loomian.");return;}window.parent.postMessage({type:"roria-calculator-backup-update",id,name,data},"*");document.getElementById("manageBackupStatus").textContent="Saving changes...";}
 function deleteSelectedBackup(){const id=document.getElementById("manageBackupSelect").value,record=selectedBackup(id);if(!record)return;if(!confirm("Delete backup '"+record.name+"'? This cannot be undone."))return;window.parent.postMessage({type:"roria-calculator-backup-delete",id},"*");document.getElementById("manageBackupStatus").textContent="Deleting backup...";}
