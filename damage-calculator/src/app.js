@@ -1318,10 +1318,17 @@ function selectedBackup(id){return calculatorBackupSets.find(x=>x.id===id);}
 function setBackupSelectValue(select,value){if(!select)return false;const wanted=String(value==null?"":value).trim().toLowerCase();let option=[...select.options].find(o=>String(o.value).trim().toLowerCase()===wanted);if(!option)option=[...select.options].find(o=>String(o.text).trim().toLowerCase()===wanted);if(!option)return false;select.value=option.value;if(window.jQuery&&jQuery(select).data("select2"))jQuery(select).trigger("change.select2");return true;}
 function loadBackupIntoSide(id,side){
  const record=selectedBackup(id);if(!record){alert("Choose a saved Loomian set first.");return;}
- const rows=String(record.data||"").replace(/\r/g,"").split(/\n/);
- const species=findSpecies(rows[0]||"");if(species.offset===undefined||!loomians[species.name.toLowerCase()]){alert("This backup does not contain a Loomian set the calculator can read.");return;}
+ const raw=String(record.data||"").replace(/\r/g,"");
+ const rows=raw.split(/\n/);
+ const firstLine=rows[0]||"";
+ const species=findSpecies(firstLine);if(species.offset===undefined||!loomians[species.name.toLowerCase()]){alert("This backup does not contain a Loomian set the calculator can read.");return;}
  const set=makeBlankSet(species.name);set.setName=record.name;
- const firstRow=rows[0].split(/[()@]/);set.item=getItem(firstRow,species.offset+1);
+ // Parse held item directly from the Showdown header (the text after @).
+ const itemMatch=firstLine.match(/@\\s*(.+)$/);
+ if(itemMatch){const parsedItem=getItem([itemMatch[1]],0);set.item=parsedItem||itemMatch[1].trim();}
+ // Parse ability explicitly so recall does not depend on parser row iteration.
+ const abilityLine=rows.find(line=>/^\\s*Ability\\s*:/i.test(line));
+ if(abilityLine){const parsedAbility=abilityLine.replace(/^\\s*Ability\\s*:\\s*/i,"").trim();const matchedAbility=abilities.find(a=>String(a).trim().toLowerCase()===parsedAbility.toLowerCase());set.ability=matchedAbility||parsedAbility;}
  getStats(set,rows,1);getMoves(set,rows,1);
  addSet(set);
  const dropdown=side==="left"?pokeDropdown1:pokeDropdown2;
@@ -1329,13 +1336,22 @@ function loadBackupIntoSide(id,side){
  if(!option){alert("Could not add the saved set to that side.");return;}
  dropdown.selectedIndex=[...dropdown.options].indexOf(option);
  if(window.jQuery&&jQuery(dropdown).data("select2"))jQuery(dropdown).trigger("change.select2");
+ // Load stats, moves, types and Loomian-dependent controls first.
  loadSets(side==="left",side==="right");
  const abilitySelect=side==="left"?abilityDropdown1:abilityDropdown2;
  const itemSelect=side==="left"?item1:item2;
- setBackupSelectValue(abilitySelect,set.ability||"None");
- setBackupSelectValue(itemSelect,set.item||"None");
- if(side==="left"){updateAbility(abilitySelect.value);updateItem("item1");}
- else{updateAbility(abilitySelect.value);updateItem("item2");}
+ // Ensure the saved values exist as selectable options even if a data list omitted them.
+ function selectSavedValue(select,value){
+   const wanted=String(value==null?"None":value).trim();
+   let opt=[...select.options].find(o=>String(o.value).trim().toLowerCase()===wanted.toLowerCase()||String(o.text).trim().toLowerCase()===wanted.toLowerCase());
+   if(!opt){opt=new Option(wanted,wanted);select.add(opt);}
+   select.value=opt.value;
+   if(window.jQuery&&jQuery(select).data("select2"))jQuery(select).trigger("change");
+ }
+ selectSavedValue(abilitySelect,set.ability);
+ selectSavedValue(itemSelect,set.item);
+ updateAbility(abilitySelect.value);
+ updateItem(side==="left"?"item1":"item2");
  update();
  const status=document.getElementById("backupSetStatus");if(status)status.textContent=record.name+" loaded into the "+(side==="left"?"Left":"Right")+" side.";
 }
