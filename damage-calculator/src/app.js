@@ -1324,7 +1324,7 @@ function loadBackupIntoSide(id,side){
  const species=findSpecies(firstLine);if(species.offset===undefined||!loomians[species.name.toLowerCase()]){alert("This backup does not contain a Loomian set the calculator can read.");return;}
  const set=makeBlankSet(species.name);set.setName=record.name;
  // Parse held item directly from the Showdown header (the text after @).
- const itemMatch=firstLine.match(/@\\s*(.+)$/);
+ const itemMatch=firstLine.match(/@\s*(.+)$/);
  if(itemMatch){const parsedItem=getItem([itemMatch[1]],0);set.item=parsedItem||itemMatch[1].trim();}
  // Parse ability explicitly so recall does not depend on parser row iteration.
  const abilityLine=rows.find(line=>/^\\s*Ability\\s*:/i.test(line));
