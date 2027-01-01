@@ -203,8 +203,9 @@ nav::-webkit-scrollbar-thumb { background: #c8b15f; border-radius: 8px; }
  <div class="card selection-card"><h3>Find a Loomian to add</h3><div class="controls"><input id="search" placeholder="Search YOUR team Loomians…" autocomplete="off" style="flex:1;min-width:180px"><select id="typeFilter"><option value="">All types</option></select><select id="difficulty"><option value="easy">Easy AI</option><option value="medium" selected>Medium AI</option><option value="hard">Hard AI (competitive heuristic)</option></select><button class="primary" id="start">Start 7v7 battle →</button></div><div class="muted" id="selectionHint">Search to build your seven-Loomian roster. The full roster is in the separate All Loomians tab.</div><div class="grid" id="roster"></div></div>
  <datalist id="moveOptions"></datalist><div id="moveInfoPanel" class="move-info-panel hidden" aria-live="polite"></div>
 </section>
+<div id="battleMount"></div>
 <section id="battle" class="hidden">
-<div class="row"><div><h2>Battle Arena</h2><div class="muted" id="battleInfo">Turn-based singles · sample moves only; individual learnsets are unverified</div></div><button id="back">← Team preview</button></div>
+<div class="row"><div><h2>Battle Arena</h2><div class="muted" id="battleInfo">Turn-based singles · sample moves only; individual learnsets are unverified</div></div><button id="back">← Team preview</button><button type="button" id="trainingUndo" class="hidden">↶ Undo last turn</button></div>
 <div class="battlefield"><div class="fighter" id="foeCard"></div><div class="fighter" id="myCard"></div></div>
 <div class="split"><div class="card"><h3>Your action</h3><div class="movegrid" id="moves"></div><h3 style="margin-top:14px">Switch Loomian</h3><div id="switches" class="controls"></div></div><div class="card"><div id="trainingManualControls" class="hidden"><h3>Other side · manual controls</h3><div id="trainingOtherMoves" class="movegrid"></div><div id="trainingOtherSwitches" class="controls"></div></div><h3>Battle log</h3><div class="log" id="log"></div></div></div>
 </section>
@@ -234,6 +235,7 @@ nav::-webkit-scrollbar-thumb { background: #c8b15f; border-radius: 8px; }
   <div class="card">
    <h2>Development Changelog</h2>
    <p class="muted">A dated, commit-linked record of changes made to the live simulator. New entries are added with each repository update.</p>
+   <div class="catalog-row"><h3>2 January 2027 · Dedicated Training Arena redesign</h3><p>Moved AI training into its own subtab with agent selection, a separate two-sided team preview, dedicated training battle workspace, and turn undo that restores battle state and removes the undone training record. <b>GitHub:</b> pending commit · <b>Render:</b> pending deployment.</p></div>
    <div class="catalog-row"><h3>2 January 2027 · Two-sided AI training sessions</h3><p>Added Load AI Agent in Training Mode. You manually control both sides, choose whether the agent learns from LEFT or RIGHT, name each training session, and store decisions against that session. Added a built-in PvP knowledge summary so training can focus on playstyle. <b>GitHub:</b> <code>740f1e5</code> · <b>Render:</b> LIVE.</p></div>
    <div class="catalog-row"><h3>2 January 2027 · Team Preview tab visibility fix</h3><p>Fixed Team Preview remaining visible over other tabs by ensuring its grid layout respects the hidden state. <b>GitHub:</b> <code>3c27327</code> · <b>Render:</b> LIVE (superseded by later deployment).</p></div>
    <div class="catalog-row"><h3>2 January 2027 · Mecha19 architecture</h3><p>Kept Mecha19 as a separate AI Trainer subtab and collective final-boss intelligence, distinct from individual AI Agent profiles. <b>GitHub:</b> <code>a7625ea</code> · <b>Render:</b> deployed; superseded by later deployment.</p></div>
@@ -314,14 +316,35 @@ nav::-webkit-scrollbar-thumb { background: #c8b15f; border-radius: 8px; }
 </section>
 <section id="profiles" class="hidden"><h2>AI Trainer</h2>
 <div class="controls" style="margin-top:14px" role="tablist" aria-label="AI Trainer sections">
- <button type="button" class="tab active" data-ai-panel="agents" aria-selected="true">AI Agents</button>
  <button type="button" class="tab" data-ai-panel="mecha19" aria-selected="false">Mecha19 · Final Boss</button>
 </div>
+<div class="controls" style="margin-top:10px" role="tablist" aria-label="AI Agent workspace"><button type="button" class="tab active" data-ai-panel="agents" aria-selected="true">Agent Profiles</button><button type="button" class="tab" data-ai-panel="training" aria-selected="false">Training Arena</button></div>
 <div id="aiAgentsPanel" data-ai-content="agents">
  <div class="card" style="margin-top:10px"><h2>AI Agents · Practice opponents</h2>
   <div class="controls"><input id="profileName" placeholder="Profile name"><button id="createProfile" class="primary">Create profile</button><select id="profileSelect"></select><button id="useProfile">Use as opponent</button><button id="trainProfile" class="primary">Load AI Agent in Training Mode</button><button id="randomProfile">Randomise</button><button id="deleteProfile" class="danger">Delete</button></div>
   <div class="controls"><input id="profileSearch" list="profileNames" placeholder="Search Loomian"><datalist id="profileNames"></datalist><button id="addProfileMon">Add Loomian</button></div>
   <div class="card" style="margin:10px 0"><b>Built-in PvP knowledge</b><p class="muted">This agent already has access to the bundled Loomian roster, base stats, abilities and descriptions, move catalog and descriptions, item effects, type chart, speed data and implemented battle mechanics. Training is for learning your personal playstyle.</p></div><div id="profileTeam"></div>
+ </div>
+</div>
+<div id="aiTrainingPanel" data-ai-content="training" class="hidden">
+ <div class="card" style="margin-top:10px">
+  <div class="row"><div><h2>Training Arena</h2><p class="muted">Choose an agent, prepare both sides, then play both sides in a dedicated practice battle. Only the selected agent's side is learned.</p></div><span class="tag">MANUAL · TWO-SIDED</span></div>
+  <div class="controls">
+   <label>AI agent <select id="trainingProfileSelect" class="field"><option value="">Choose agent…</option></select></label>
+   <label>Session name <input id="trainingSessionNameInput" class="field" placeholder="e.g. Aggressive pivot practice"></label>
+   <label>Agent learns from <select id="trainingLearnSide" class="field"><option value="you">LEFT side</option><option value="foe">RIGHT side</option></select></label>
+  </div>
+  <div class="muted" id="trainingAgentStatus">Select an agent with a saved team of seven Loomians to begin.</div>
+ </div>
+ <div id="trainingPreviewPanel" class="card">
+  <div class="row"><div><h2>Training Team Preview</h2><p class="muted">Choose five from each seven-Loomian roster. The selected agent's saved team is placed on the side chosen above.</p></div><button type="button" id="refreshTrainingPreview">Refresh preview</button></div>
+  <div class="controls"><input id="trainingOpponentSearch" class="field" list="trainingOpponentNames" placeholder="Search Loomian to add to practice team"><datalist id="trainingOpponentNames"></datalist><button type="button" id="addTrainingOpponent" class="primary">Add Loomian</button><button type="button" id="randomTrainingOpponent">Randomise practice team</button></div>
+  <div class="split"><div class="catalog-row"><h3 id="trainingLeftTitle">LEFT · Agent team</h3><div id="trainingLeftPreview"></div></div><div class="catalog-row"><h3 id="trainingRightTitle">RIGHT · Practice team</h3><div id="trainingRightPreview"></div></div></div>
+  <div class="row" style="margin-top:12px"><span class="muted" id="trainingPreviewStatus">Select five Loomians on each side.</span><button type="button" id="beginTrainingBattle" class="primary" disabled>Enter Training Battle →</button></div>
+ </div>
+ <div id="trainingBattlePanel" class="hidden">
+  <div class="row"><div><h2>Training Battle</h2><p class="muted">Both sides are manual. Use Undo Last Turn to rewind a complete turn, including its battle state and training record.</p></div><button type="button" id="trainingReturnPreview">← Team Preview</button></div>
+  <div id="trainingBattleMount"></div>
  </div>
 </div>
 <div id="mecha19Card" data-ai-content="mecha19" class="card hidden" style="margin-top:10px;border:2px solid #b89b32;background:linear-gradient(145deg,#fffdf2,#fff 70%)">
@@ -528,7 +551,7 @@ function makeAI(){
 }
 function start(){trainingMode=false;window.__battleTeamSaved=false;if(chosen.length!==7){alert("Build a roster of seven.");return}if(battlePicks.length!==5){alert("Select five of your seven Loomians.");return}if(foeTeam.length!==7){alert("Build an opponent roster of seven.");return}if(foeBattlePicks.length!==5){alert("Select five of the opponent’s seven Loomians.");return}myTeam=battlePicks.map(id=>makeMon(id,"you",ensureLoadout(id)));foeTeam=foeBattlePicks.map(id=>{let m=foeTeam.find(x=>x.id===id);return makeMon(id,"foe",foeConfigs[id]||foeConfig(m))});active=Math.max(0,battlePicks.indexOf(lead));foeActive=0;turn=0;over=false;guarded=false;$("log").innerHTML="";say("5v5 singles: both sides selected five from seven revealed Loomians.");show("battle");renderBattle()}
 $("start").onclick=start;$("back").onclick=()=>show("team");
-function show(which){["team","battle","dex","updates","speedtiers","profiles","saved","coverage","teamtools","calculator"].forEach(x=>$(x).classList.toggle("hidden",x!==which));document.querySelectorAll("nav [data-tab]").forEach(b=>b.classList.toggle("active",b.dataset.tab===which));if(which==="profiles")refreshProfiles();if(which==="saved")renderSaved()}
+function show(which){if(which==="battle"&&!trainingMode){const battle=$("battle");$("battleMount").appendChild(battle)}["team","battle","dex","updates","speedtiers","profiles","saved","coverage","teamtools","calculator"].forEach(x=>$(x).classList.toggle("hidden",x!==which));document.querySelectorAll("nav [data-tab]").forEach(b=>b.classList.toggle("active",b.dataset.tab===which));if(which==="profiles")refreshProfiles();if(which==="saved")renderSaved()}
 document.querySelectorAll("nav [data-tab]").forEach(b=>b.onclick=()=>show(b.dataset.tab));
 function current(team,i){return team[i]}
 function cardHTML(m,label){
@@ -536,7 +559,7 @@ function cardHTML(m,label){
  return `<div class="fighter-top"><div style="min-width:0;flex:1"><span class="tag">${label}</span><h3>${m.name}</h3>${typePills(m)}<div class="muted">#${String(m.id).padStart(3,"0")}</div></div></div><b>${Math.ceil(m.hp)} / ${m.maxHp} HP</b></div><div class="hp ${cls}"><i style="width:${pct}%"></i></div><div class="energy-bar"><i style="width:${energyPct}%"></i></div><div class="muted">Energy ${Math.ceil(m.energy)} / ${m.maxEnergy}<br>Ability: ${m.ability||"None"} · Item: ${m.item||"None"}</div>`;
 }
 function renderBattle(){let a=current(myTeam,active),b=current(foeTeam,foeActive);$("myCard").innerHTML=cardHTML(a,"YOUR ACTIVE");$("foeCard").innerHTML=cardHTML(b,"OPPONENT");$("moves").innerHTML=a.moves.map((m,i)=>{const data=moveByName(m.name);return `<button class="move battle-move" title="${escapeAttr(data?moveDescription(data):m.name)}" ${over?"disabled":""} onclick="playerMove(${i})"><span><b>${m.name}</b><br><small>${m.type} · ${m.cat} · ${m.energyCost||0} EN</small></span><span>${m.power||"—"} PWR</span></button>`}).join("")+`<button class="battle-action" ${over?"disabled":""} onclick="playerRecover(false)">Wait · recover 33% Energy</button><button class="battle-action" ${over?"disabled":""} onclick="playerRecover(true)">Rest · recover 66% Energy (defences drop)</button>`;$("switches").innerHTML=myTeam.map((m,i)=>`<button ${i===active||m.hp<=0||over?"disabled":""} onclick="switchTo(${i})">${m.name} (${Math.ceil(m.hp)} HP)</button>`).join("");$("battleInfo").textContent=`Turn ${turn+1} · ${$("difficulty").value.toUpperCase()} AI · ${myTeam.filter(x=>x.hp>0).length} vs ${foeTeam.filter(x=>x.hp>0).length} remaining`}
-const renderBattleBase=renderBattle;renderBattle=function(){renderBattleBase();$("trainingManualControls").classList.toggle("hidden",!trainingMode);if(trainingMode){$("moves").querySelectorAll("button").forEach(b=>b.disabled=!!pendingTrainingActions.you||over);$("switches").querySelectorAll("button").forEach(b=>b.disabled=!!pendingTrainingActions.you||over);renderTrainingOtherControls()}};
+const renderBattleBase=renderBattle;renderBattle=function(){renderBattleBase();$("trainingManualControls").classList.toggle("hidden",!trainingMode);if(trainingMode){$("moves").querySelectorAll("button").forEach(b=>b.disabled=!!pendingTrainingActions.you||over);$("switches").querySelectorAll("button").forEach(b=>b.disabled=!!pendingTrainingActions.you||over);renderTrainingOtherControls();$("trainingUndo").disabled=!trainingHistory.length}else $("trainingUndo").classList.add("hidden")};
 function say(s){let p=document.createElement("p");p.textContent=s;$("log").append(p);$("log").scrollTop=$("log").scrollHeight}
 function mult(move,target){return target.types.reduce((v,t)=>v*(effectiveness[move.type]?.[t]??1),1)}
 function dmg(user,target,m){
@@ -651,7 +674,7 @@ function exportSaves(){const backup={app:"Roria Showdown",version:2,exportedAt:n
 function importSaves(f){const r=new FileReader();r.onload=()=>{try{restoreBackupData(JSON.parse(r.result))}catch(e){alert("Could not restore backup: "+e.message)}};r.readAsText(f)}
 window.addEventListener("message",e=>{const d=e.data;if(!d||!d.type)return;const reply=(type,extra={})=>e.source?.postMessage({type,...extra},e.origin==="null"?"*":e.origin);if(d.type==="roria-calculator-backup-save"&&typeof d.data==="string"){const name=String(d.name||"Loomian set").trim().slice(0,100)||"Loomian set";savedCalcSets.push({id:"calc-text-"+Date.now()+"-"+Math.random().toString(36).slice(2,7),kind:"text",name,data:d.data,savedAt:new Date().toISOString()});saveStore();renderSaved();reply("roria-calculator-backup-saved",{name});}if(d.type==="roria-calculator-backup-list"){const sets=savedCalcSets.filter(x=>x.kind==="text"&&typeof x.data==="string").map(x=>({id:x.id,name:x.name,data:x.data,savedAt:x.savedAt}));reply("roria-calculator-backup-list-response",{sets});}if(d.type==="roria-calculator-backup-update"){const record=savedCalcSets.find(x=>x.id===d.id&&x.kind==="text");if(record&&typeof d.name==="string"&&typeof d.data==="string"){record.name=d.name.trim().slice(0,100)||record.name;record.data=d.data;record.savedAt=new Date().toISOString();saveStore();renderSaved();reply("roria-calculator-backup-updated",{id:record.id});}}if(d.type==="roria-calculator-backup-delete"){const i=savedCalcSets.findIndex(x=>x.id===d.id&&x.kind==="text");if(i!==-1){savedCalcSets.splice(i,1);saveStore();renderSaved();reply("roria-calculator-backup-deleted",{id:d.id});}}});
 $("addSavedDraftMon").onclick=addSavedDraftMon;$("savedDraftSearch").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();addSavedDraftMon()}});$("saveDraftTeam").onclick=saveTeam;$("clearSavedDraft").onclick=()=>{savedDraft=[];renderSavedDraft()};$("saveCalcSet").onclick=saveCalcSet;$("exportSaves").onclick=exportSaves;$("importSaves").onchange=e=>e.target.files[0]&&importSaves(e.target.files[0]);
-let trainingMode=false,trainingSide="you",trainingSessionName="",trainingSessionId="",pendingTrainingActions={you:null,foe:null};
+let trainingMode=false,trainingSide="you",trainingSessionName="",trainingSessionId="",pendingTrainingActions={you:null,foe:null},trainingHistory=[],trainingOpponentIds=[];
 let aiProfiles=(()=>{try{return JSON.parse(localStorage.getItem("roria-ai-profiles")||"[]")}catch(e){return []}})();
 let selectedProfileId=aiProfiles[0]?.id||"";
 const profileStats=["hp","energy","attack","defense","rattack","rdefense","speed"];
@@ -718,6 +741,7 @@ function setAITrainerPanel(panel){
  document.querySelectorAll("[data-ai-panel]").forEach(b=>{const active=b.dataset.aiPanel===panel;b.classList.toggle("active",active);b.setAttribute("aria-selected",String(active))});
  document.querySelectorAll("[data-ai-content]").forEach(x=>x.classList.toggle("hidden",x.dataset.aiContent!==panel));
  if(panel==="mecha19")$("mecha19Output").innerHTML=mecha19Report();
+ if(panel==="training"){const picker=$("trainingProfileSelect");if(picker){picker.innerHTML="<option value=\"\">Choose agent…</option>"+aiProfiles.filter(p=>!p.isMecha19).map(p=>"<option value=\""+p.id+"\">"+escapeHtml(p.name)+" ("+p.team.length+"/7)</option>").join("");if(selectedProfileId)picker.value=selectedProfileId;if(!trainingOpponentIds.length)trainingOpponentIds=foeTeam.slice(0,7).map(m=>m.id);if(!trainingLeftPicks.length&&!trainingRightPicks.length)trainingAgentChanged();else renderTrainingPreview()}}
 }
 
 
@@ -752,27 +776,92 @@ function setProfileStat(i,k,st,v){const p=profileNow();if(p){p.team[i][k]??={};p
 function randomiseProfile(){const p=profileNow();if(!p)return;p.team=roster.filter(x=>!x.isEmpty).sort(()=>Math.random()-.5).slice(0,7).map(src=>{const ups={},tps={};profileStats.forEach(k=>{ups[k]=Math.floor(Math.random()*41);tps[k]=Math.floor(Math.random()*201)});return {id:src.id,moves:moveCatalog.filter(m=>src.types.includes(m.type)).sort(()=>Math.random()-.5).slice(0,4).map(m=>m.name),ability:validAbilities(src)[0]||"",item:"",speedNature:personalityOptions(src)[Math.floor(Math.random()*personalityOptions(src).length)],ups,tps}});saveProfiles();refreshProfiles()}
 function recordProfileLearning(move,target){const p=profileNow();if(!p||!move||!target)return;p.learning??={moveTypes:{},moveCategories:{},moveNames:{},turns:0};const l=p.learning;l.moveTypes[move.type]=(l.moveTypes[move.type]||0)+1;l.moveCategories[move.cat]=(l.moveCategories[move.cat]||0)+1;l.moveNames[move.name]=(l.moveNames[move.name]||0)+1;l.turns++;}
 function recordTrainingDecision(action){if(!trainingMode)return;const p=profileNow();if(!p)return;p.trainingLog??=[];const me=myTeam[active],foe=foeTeam[foeActive];const entry={turn:turn+1,actorId:me?.id,actor:me?.name,actorHp:me?Math.round(me.hp/Math.max(1,me.maxHp)*10):0,opponentId:foe?.id,opponent:foe?.name,opponentHp:foe?Math.round(foe.hp/Math.max(1,foe.maxHp)*10):0,opponentTypes:foe?.types||[],action:{...action},timestamp:Date.now()};p.trainingLog.push(entry);if(p.trainingLog.length>5000)p.trainingLog.splice(0,p.trainingLog.length-5000);if(action.kind==="move"){const m=me?.moves[action.index];if(m)recordProfileLearning(m,foe);}saveProfiles();}
-function startProfileTraining(){
- const p=profileNow();if(!p||p.team.length!==7){alert("This trainer needs exactly seven Loomians before training.");return}
- if(foeTeam.length!==7||foeBattlePicks.length!==5){alert("Build an opposing team of seven and select five in Team Preview first.");return}
- const suggested=p.name+" · Session "+((p.trainingSessions||[]).length+1),name=prompt("Name this training session:",suggested);if(name===null)return;
- const side=prompt("Which side should this agent learn from? Enter LEFT or RIGHT.","LEFT");if(side===null)return;
- trainingSessionName=name.trim()||suggested;trainingSessionId="session"+Date.now();trainingSide=/^right$/i.test(side.trim())?"foe":"you";
- const agent=p.team.slice(0,5),opponent=foeBattlePicks.map(id=>{const m=foeTeam.find(x=>x.id===id);return {id,config:m?foeConfig(m):{}}});
- myTeam=(trainingSide==="you"?agent:opponent.map(x=>({id:x.id,...x.config}))).map(m=>makeMon(m.id,"you",m));
- foeTeam=(trainingSide==="foe"?agent:opponent.map(x=>({id:x.id,...x.config}))).map(m=>makeMon(m.id,"foe",m));
- trainingMode=true;pendingTrainingActions={you:null,foe:null};window.__battleTeamSaved=true;active=0;foeActive=0;turn=0;over=false;guarded=false;$("log").innerHTML="";
- p.trainingSessions??=[];p.trainingSessions.push({id:trainingSessionId,name:trainingSessionName,side:trainingSide,startedAt:Date.now(),turns:0,decisions:[]});saveProfiles();
- say("TRAINING SESSION: "+trainingSessionName+". You control BOTH sides. Only the "+(trainingSide==="you"?"LEFT":"RIGHT")+" side is being learned by "+p.name+".");show("battle");renderBattle();
+function renderTrainingPreview(){
+ const p=aiProfiles.find(x=>x.id===$("trainingProfileSelect").value)||null;
+ if(p)selectedProfileId=p.id;
+ const side=$("trainingLearnSide").value==="foe"?"foe":"you";
+ const left=side==="you"?(p?.team||[]):trainingOpponentIds.map(id=>({id}));
+ const right=side==="foe"?(p?.team||[]):trainingOpponentIds.map(id=>({id}));
+ const render=(rows,container,selectedSide)=>{
+  container.innerHTML=rows.map((entry,i)=>{const id=entry.id,src=roster[id-1],picked=(selectedSide==="you"?trainingLeftPicks:trainingRightPicks).includes(id);return "<div class='row' style='padding:7px 0;border-bottom:1px solid var(--line)'><label style='display:flex;gap:8px;align-items:center;min-width:0'><input type='checkbox' "+(picked?"checked":"")+" data-training-pick='"+selectedSide+"' value='"+id+"'><span><b>#"+String(id).padStart(3,"0")+" "+escapeHtml(src?.name||"Unknown")+"</b><small class='muted' style='display:block'>"+(picked?"Selected for battle":"Roster member")+"</small></span></label></div>"}).join("")||"<p class='muted'>No Loomians in this roster.</p>";
+  container.querySelectorAll("[data-training-pick]").forEach(input=>input.addEventListener("change",()=>{const arr=selectedSide==="you"?trainingLeftPicks:trainingRightPicks;if(input.checked){if(arr.length>=5){input.checked=false;return}arr.push(Number(input.value))}else{const i=arr.indexOf(Number(input.value));if(i>=0)arr.splice(i,1)}renderTrainingPreview()}));
+ };
+ if(!p){$("trainingAgentStatus").textContent="Choose an AI agent."; $("trainingLeftPreview").innerHTML="";$("trainingRightPreview").innerHTML="";$("beginTrainingBattle").disabled=true;return}
+ const rosterValid=p.team.length===7;
+ $("trainingAgentStatus").textContent=p.name+" · "+p.team.length+"/7 Loomians · "+(rosterValid?"Ready to prepare both sides.":"This agent needs seven Loomians before training.");
+ $("trainingLeftTitle").textContent="LEFT · "+(side==="you"?p.name+" (agent)":"Practice team");
+ $("trainingRightTitle").textContent="RIGHT · "+(side==="foe"?p.name+" (agent)":"Practice team");
+ render(left,$("trainingLeftPreview"),"you");render(right,$("trainingRightPreview"),"foe");
+ $("trainingPreviewStatus").textContent="LEFT "+trainingLeftPicks.length+"/5 · RIGHT "+trainingRightPicks.length+"/5";
+ $("beginTrainingBattle").disabled=!rosterValid||trainingLeftPicks.length!==5||trainingRightPicks.length!==5;
+ $("trainingOpponentNames").innerHTML=roster.filter(x=>!x.isEmpty&&!trainingOpponentIds.includes(x.id)&&!p.team.some(m=>m.id===x.id)).map(x=>"<option value='"+escapeAttr(x.name)+"'></option>").join("");
 }
+let trainingLeftPicks=[],trainingRightPicks=[];
+function trainingAgentChanged(){
+ const p=aiProfiles.find(x=>x.id===$("trainingProfileSelect").value);
+ selectedProfileId=p?.id||selectedProfileId;
+ trainingLeftPicks=[];trainingRightPicks=[];
+ const side=$("trainingLearnSide").value;
+ if(p?.team?.length===7){const agentIds=p.team.map(x=>x.id);if(side==="you")trainingLeftPicks=agentIds.slice(0,5);else trainingRightPicks=agentIds.slice(0,5)}
+ const practice=trainingOpponentIds.slice(0,7);if(side==="you")trainingRightPicks=practice.slice(0,5);else trainingLeftPicks=practice.slice(0,5);
+ renderTrainingPreview();
+}
+function addTrainingOpponent(){
+ const n=$("trainingOpponentSearch").value.trim().toLowerCase(),p=aiProfiles.find(x=>x.id===$("trainingProfileSelect").value);
+ const src=roster.find(x=>!x.isEmpty&&(x.name.toLowerCase()===n||String(x.id)===n));
+ if(!src||trainingOpponentIds.length>=7||p?.team.some(m=>m.id===src.id)||trainingOpponentIds.includes(src.id))return;
+ trainingOpponentIds.push(src.id);$("trainingOpponentSearch").value="";
+ const side=$("trainingLearnSide").value;if(side==="you"&&trainingRightPicks.length<5)trainingRightPicks.push(src.id);if(side==="foe"&&trainingLeftPicks.length<5)trainingLeftPicks.push(src.id);
+ renderTrainingPreview();
+}
+function startProfileTraining(){
+ const p=aiProfiles.find(x=>x.id===$("trainingProfileSelect").value);if(!p){alert("Choose an AI agent in the Training Arena.");return}
+ if(p.team.length!==7||trainingOpponentIds.length!==7||trainingLeftPicks.length!==5||trainingRightPicks.length!==5){alert("Prepare seven Loomians on each side and select five per side.");return}
+ selectedProfileId=p.id;trainingMode=true;trainingSide=$("trainingLearnSide").value==="foe"?"foe":"you";
+ trainingSessionName=$("trainingSessionNameInput").value.trim()||p.name+" · Session "+((p.trainingSessions||[]).length+1);
+ trainingSessionId="session"+Date.now();trainingHistory=[];pendingTrainingActions={you:null,foe:null};
+ const makeSide=(ids,profileSide)=>ids.map(id=>{const m=p.team.find(x=>x.id===id);if(profileSide&&m)return makeMon(id,profileSide==="you"?"you":"foe",m);const src=roster[id-1];return makeMon(id,profileSide==="you"?"you":"foe",aiLoadout(src,$("difficulty").value))});
+ const leftIsAgent=trainingSide==="you",leftIds=trainingLeftPicks.slice(),rightIds=trainingRightPicks.slice();
+ myTeam=makeSide(leftIds,leftIsAgent?"you":null);foeTeam=makeSide(rightIds,!leftIsAgent?"foe":null);
+ active=0;foeActive=0;turn=0;over=false;guarded=false;$("log").innerHTML="";
+ p.trainingSessions??=[];p.trainingSessions.push({id:trainingSessionId,name:trainingSessionName,side:trainingSide,startedAt:Date.now(),turns:0,decisions:[]});saveProfiles();
+ const battle=$("battle");$("trainingBattleMount").appendChild(battle);battle.classList.remove("hidden");
+ $("trainingPreviewPanel").classList.add("hidden");$("trainingBattlePanel").classList.remove("hidden");
+ $("back").textContent="← Training preview";$("back").onclick=returnToTrainingPreview;
+ $("trainingUndo").classList.remove("hidden");$("trainingUndo").disabled=true;$("trainingUndo").onclick=undoTrainingTurn;
+ setAITrainerPanel("training");show("profiles");
+ say("TRAINING SESSION: "+trainingSessionName+". "+p.name+" learns from the "+(trainingSide==="you"?"LEFT":"RIGHT")+" side. Both sides are manual.");
+ renderBattle();
+}
+function returnToTrainingPreview(){
+ if(!trainingMode)return;
+ const battle=$("battle");battle.classList.add("hidden");$("trainingBattleMount").appendChild(battle);
+ $("trainingBattlePanel").classList.add("hidden");$("trainingPreviewPanel").classList.remove("hidden");
+ $("back").textContent="← Team preview";$("back").onclick=()=>show("team");
+}
+function undoTrainingTurn(){
+ if(!trainingMode)return;
+ if(pendingTrainingActions.you||pendingTrainingActions.foe){pendingTrainingActions={you:null,foe:null};say("Pending choices cleared.");renderBattle();return}
+ const snap=trainingHistory.pop();if(!snap)return;
+ myTeam=JSON.parse(snap.myTeam);foeTeam=JSON.parse(snap.foeTeam);active=snap.active;foeActive=snap.foeActive;turn=snap.turn;over=snap.over;guarded=snap.guarded;
+ $("log").innerHTML=snap.logHTML;pendingTrainingActions={you:null,foe:null};
+ const p=profileNow();if(p){p.trainingLog=(p.trainingLog||[]).slice(0,snap.profileLogLength);const session=p.trainingSessions?.find(x=>x.id===trainingSessionId);if(session){session.turns=snap.sessionTurns;session.decisions=(session.decisions||[]).slice(0,snap.sessionDecisionLength)}p.learning=snap.learning?JSON.parse(snap.learning):undefined;saveProfiles()}
+ $("trainingUndo").disabled=!trainingHistory.length;renderBattle();say("↶ Last turn undone. The previous board state and training record have been restored.");
+}
+
 function queueTrainingAction(side,action){if(!trainingMode||over||pendingTrainingActions[side])return;pendingTrainingActions[side]=action;say((side==="you"?"LEFT":"RIGHT")+" action selected: "+(action.kind==="move"?(side==="you"?myTeam[active]:foeTeam[foeActive]).moves[action.index].name:action.kind.toUpperCase()));if(pendingTrainingActions.you&&pendingTrainingActions.foe)resolveTrainingTurn();else renderTrainingOtherControls()}
 function renderTrainingOtherControls(){if(!trainingMode)return;const side="foe",box=$("trainingOtherMoves"),sw=$("trainingOtherSwitches"),m=foeTeam[foeActive];box.innerHTML="";sw.innerHTML="";m.moves.forEach((move,i)=>{const b=document.createElement("button");b.className="move battle-move";b.disabled=!!pendingTrainingActions.foe||over;b.textContent=move.name+" · "+move.type+" · "+(move.power||"—")+" PWR";b.title=moveDescription(moveByName(move.name)||move);b.onclick=()=>queueTrainingAction(side,{kind:"move",index:i});box.appendChild(b)});["wait","rest"].forEach(kind=>{const b=document.createElement("button");b.textContent=kind==="wait"?"Wait · +33% EN":"Rest · +66% EN";b.disabled=!!pendingTrainingActions.foe||over;b.onclick=()=>queueTrainingAction(side,{kind});box.appendChild(b)});foeTeam.forEach((mon,i)=>{if(i===foeActive||mon.hp<=0)return;const b=document.createElement("button");b.textContent="Switch to "+mon.name;b.disabled=!!pendingTrainingActions.foe||over;b.onclick=()=>queueTrainingAction(side,{kind:"switch",index:i});sw.appendChild(b)})}
-function resolveTrainingTurn(){const actions={you:pendingTrainingActions.you,foe:pendingTrainingActions.foe};pendingTrainingActions={you:null,foe:null};recordTrainingDecision(actions[trainingSide]);const speedYou=myTeam[active]?.stats.speed||0,speedFoe=foeTeam[foeActive]?.stats.speed||0,order=speedYou>=speedFoe?["you","foe"]:["foe","you"];for(const side of order){if(over)break;const action=actions[side],team=side==="you"?myTeam:foeTeam,other=side==="you"?foeTeam:myTeam;if(action.kind==="switch"){const current=side==="you"?active:foeActive;if(team[action.index]?.hp>0){if(side==="you")active=action.index;else foeActive=action.index;team[action.index].justEntered=true;say((side==="you"?"LEFT":"RIGHT")+" switched to "+team[action.index].name+".")}continue}const actor=team[side==="you"?active:foeActive],target=other[side==="you"?foeActive:active];if(!actor||actor.hp<=0||!target||target.hp<=0)continue;if(action.kind==="move"){const move=actor.moves[action.index];if(move)act(actor,target,move)}else{const gain=Math.max(1,Math.floor(actor.maxEnergy*(action.kind==="rest"?.66:.33)));actor.energy=Math.min(actor.maxEnergy,actor.energy+gain);say(actor.name+" recovered "+gain+" Energy.")}}turn++;finishCheck();renderBattle()}
+function resolveTrainingTurn(){const actions={you:pendingTrainingActions.you,foe:pendingTrainingActions.foe};const p=profileNow(),session=p?.trainingSessions?.find(x=>x.id===trainingSessionId);trainingHistory.push({myTeam:JSON.stringify(myTeam),foeTeam:JSON.stringify(foeTeam),active,foeActive,turn,over,guarded,logHTML:$("log").innerHTML,profileLogLength:p?.trainingLog?.length||0,sessionTurns:session?.turns||0,sessionDecisionLength:session?.decisions?.length||0,learning:p?.learning?JSON.stringify(p.learning):null});pendingTrainingActions={you:null,foe:null};recordTrainingDecision(actions[trainingSide]);const speedYou=myTeam[active]?.stats.speed||0,speedFoe=foeTeam[foeActive]?.stats.speed||0,order=speedYou>=speedFoe?["you","foe"]:["foe","you"];for(const side of order){if(over)break;const action=actions[side],team=side==="you"?myTeam:foeTeam,other=side==="you"?foeTeam:myTeam;if(action.kind==="switch"){const current=side==="you"?active:foeActive;if(team[action.index]?.hp>0){if(side==="you")active=action.index;else foeActive=action.index;team[action.index].justEntered=true;say((side==="you"?"LEFT":"RIGHT")+" switched to "+team[action.index].name+".")}continue}const actor=team[side==="you"?active:foeActive],target=other[side==="you"?foeActive:active];if(!actor||actor.hp<=0||!target||target.hp<=0)continue;if(action.kind==="move"){const move=actor.moves[action.index];if(move)act(actor,target,move)}else{const gain=Math.max(1,Math.floor(actor.maxEnergy*(action.kind==="rest"?.66:.33)));actor.energy=Math.min(actor.maxEnergy,actor.energy+gain);say(actor.name+" recovered "+gain+" Energy.")}}turn++;finishCheck();renderBattle();if(trainingMode)$("trainingUndo").disabled=!trainingHistory.length}
 function recordTrainingDecision(action){if(!trainingMode)return;const p=profileNow();if(!p)return;const actor=trainingSide==="you"?myTeam[active]:foeTeam[foeActive],target=trainingSide==="you"?foeTeam[foeActive]:myTeam[active],entry={sessionId:trainingSessionId,sessionName:trainingSessionName,side:trainingSide,turn:turn+1,actorId:actor?.id,actor:actor?.name,targetId:target?.id,target:target?.name,targetTypes:target?.types||[],action:{...action},timestamp:Date.now()};p.trainingLog??=[];p.trainingLog.push(entry);if(p.trainingLog.length>5000)p.trainingLog.shift();const session=p.trainingSessions?.find(x=>x.id===trainingSessionId);if(session){session.turns++;session.decisions.push(entry)}if(action.kind==="move"){const m=actor?.moves[action.index];if(m)recordProfileLearning(m,target)}saveProfiles()}
 function loadProfileIntoPreview(){const picker=$("teamAIProfileSelect");if(picker?.value)selectedProfileId=picker.value;const p=profileNow();if(!p){alert("Choose an AI profile first.");return false}if(p.team.length!==7){alert("This AI profile has "+p.team.length+"/7 Loomians. Add exactly seven before loading it.");return false}foeTeam=p.team.map(m=>makeMon(m.id,"foe",m));foeTeam.forEach((m,i)=>foeConfigs[m.id]=foeConfig(p.team[i]));foeBattlePicks=foeTeam.slice(0,5).map(x=>x.id);renderFoePreview();renderRoster();return true}
 function useProfile(){if(loadProfileIntoPreview())show("team")}
 function deleteProfile(){const p=profileNow();if(!p)return;aiProfiles=aiProfiles.filter(x=>x.id!==p.id);selectedProfileId=aiProfiles[0]?.id||"";saveProfiles();refreshProfiles()}
-$("createProfile").onclick=createProfile;$("trainProfile").onclick=startProfileTraining;$("addProfileMon").onclick=addProfileMon;$("profileSelect").onchange=e=>{selectedProfileId=e.target.value;refreshProfiles()};$("randomProfile").onclick=randomiseProfile;$("useProfile").onclick=useProfile;$("loadAIProfile").onclick=loadProfileIntoPreview;$("teamAIProfileSelect").onchange=e=>{if(e.target.value){selectedProfileId=e.target.value;$("profileSelect").value=selectedProfileId}};$("deleteProfile").onclick=deleteProfile;
+$("createProfile").onclick=createProfile;$("trainProfile").onclick=()=>{setAITrainerPanel("training");show("profiles")};
+$("trainingProfileSelect").onchange=trainingAgentChanged;$("trainingLearnSide").onchange=trainingAgentChanged;
+$("refreshTrainingPreview").onclick=renderTrainingPreview;$("addTrainingOpponent").onclick=addTrainingOpponent;
+$("randomTrainingOpponent").onclick=()=>{const p=aiProfiles.find(x=>x.id===$("trainingProfileSelect").value);trainingOpponentIds=roster.filter(x=>!x.isEmpty&&!p?.team.some(m=>m.id===x.id)).sort(()=>Math.random()-.5).slice(0,7).map(x=>x.id);trainingAgentChanged()};
+$("beginTrainingBattle").onclick=startProfileTraining;$("trainingReturnPreview").onclick=returnToTrainingPreview;
+$("createProfile").onclick=createProfile;$("addProfileMon").onclick=addProfileMon;$("profileSelect").onchange=e=>{selectedProfileId=e.target.value;refreshProfiles()};$("randomProfile").onclick=randomiseProfile;$("useProfile").onclick=useProfile;$("loadAIProfile").onclick=loadProfileIntoPreview;$("teamAIProfileSelect").onchange=e=>{if(e.target.value){selectedProfileId=e.target.value;$("profileSelect").value=selectedProfileId}};$("deleteProfile").onclick=deleteProfile;
 document.querySelectorAll("[data-dex]").forEach(b=>b.addEventListener("click",()=>{dexMode=b.dataset.dex;document.querySelectorAll("[data-dex]").forEach(x=>x.classList.toggle("active",x===b));renderDex()}));
 $("dexSearch").addEventListener("input",renderDex);
 let speedDisplayMode="table";
