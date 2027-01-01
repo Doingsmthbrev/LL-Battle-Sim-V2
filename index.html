@@ -190,6 +190,27 @@ nav::-webkit-scrollbar-thumb { background: #c8b15f; border-radius: 8px; }
 
 #teamAIProfileSelect{min-width:170px;max-width:220px;border-radius:10px;padding:9px 11px}
 @media(max-width:700px){#teamAIProfileSelect{width:100%;max-width:none}}
+
+/* Dedicated AI training workspace */
+#aiTrainingPanel .card{border-radius:16px}
+#aiTrainingPanel .controls{align-items:end;gap:12px}
+#aiTrainingPanel .controls label{display:grid;gap:6px;min-width:170px;flex:1}
+#aiTrainingPanel .field{min-height:42px;border:1px solid var(--line);border-radius:10px;padding:9px 11px;max-width:100%}
+#aiTrainingPanel .split{gap:14px;align-items:start}
+#aiTrainingPanel [data-training-pick]{width:18px;height:18px;accent-color:var(--accent)}
+#aiTrainingPanel .catalog-row{border-radius:13px;padding:12px}
+#trainingBattlePanel{margin-top:12px}
+#trainingBattlePanel>.row{margin-bottom:12px}
+#trainingBattlePanel #battle{display:block!important}
+#trainingBattlePanel #battle>.row{align-items:center}
+#trainingUndo{border:1px solid var(--line);background:var(--panel);font-weight:750}
+#trainingUndo:disabled{opacity:.45}
+@media(max-width:680px){
+ #aiTrainingPanel .controls{display:grid;grid-template-columns:1fr}
+ #aiTrainingPanel .controls label{min-width:0}
+ #aiTrainingPanel .split{grid-template-columns:1fr}
+ #trainingBattlePanel .row{align-items:flex-start;flex-wrap:wrap}
+}
 </style>
 </head>
 <body>
@@ -803,6 +824,7 @@ function trainingAgentChanged(){
  trainingLeftPicks=[];trainingRightPicks=[];
  const side=$("trainingLearnSide").value;
  if(p?.team?.length===7){const agentIds=p.team.map(x=>x.id);if(side==="you")trainingLeftPicks=agentIds.slice(0,5);else trainingRightPicks=agentIds.slice(0,5)}
+ trainingOpponentIds=trainingOpponentIds.filter(id=>!p?.team.some(m=>m.id===id)).slice(0,7);const used=new Set(trainingOpponentIds);for(const x of roster){if(trainingOpponentIds.length>=7)break;if(!x.isEmpty&&!p?.team.some(m=>m.id===x.id)&&!used.has(x.id)){trainingOpponentIds.push(x.id);used.add(x.id)}}
  const practice=trainingOpponentIds.slice(0,7);if(side==="you")trainingRightPicks=practice.slice(0,5);else trainingLeftPicks=practice.slice(0,5);
  renderTrainingPreview();
 }
