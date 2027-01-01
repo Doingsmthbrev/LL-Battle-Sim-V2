@@ -1004,7 +1004,10 @@
                 </div>
 
                 <hr>
-                <legend align="center">Import / Export</legend><div class="backup-recall-panel"><label for="backupSetSelect"><strong>Recall backup Loomian set</strong></label><div class="backup-recall-controls"><select id="backupSetSelect"><option value="">Loading saved backups...</option></select><button type="button" id="recallBackupSet" class="backup-set-btn">Recall Set</button><button type="button" id="refreshBackupSets" class="backup-set-btn">Refresh</button></div><small id="backupSetStatus" aria-live="polite">Your named backups appear here.</small></div>
+                <legend align="center">Import / Export</legend><div class="backup-recall-panel">
+<div class="backup-tabs"><button type="button" class="backup-tab active" data-backup-tab="recall">Recall Sets</button><button type="button" class="backup-tab" data-backup-tab="manage">Manage Backups</button></div>
+<section id="backupRecallTab"><label for="backupSetSelect"><strong>Recall backup Loomian set</strong></label><div class="backup-recall-controls"><select id="backupSetSelect"><option value="">Loading saved backups...</option></select><select id="recallBackupSide" aria-label="Choose destination"><option value="left">Load into Left side</option><option value="right">Load into Right side</option></select><button type="button" id="recallBackupSet" class="backup-set-btn">Recall Set</button><button type="button" id="refreshBackupSets" class="backup-set-btn">Refresh</button></div><small id="backupSetStatus" aria-live="polite">Choose a set and destination side.</small></section>
+<section id="backupManageTab" hidden><label for="manageBackupSelect"><strong>Saved Loomian sets</strong></label><select id="manageBackupSelect" class="backup-editor-field"><option value="">Loading saved backups...</option></select><label for="manageBackupName">Backup name</label><input id="manageBackupName" class="backup-editor-field" maxlength="100" placeholder="Backup name"><label for="manageBackupData">Set data (Showdown format)</label><textarea id="manageBackupData" class="backup-editor-data" rows="10" placeholder="Select a backup to edit its set data"></textarea><div class="backup-recall-controls"><button type="button" id="saveManagedBackup" class="backup-set-btn">Save Changes</button><button type="button" id="deleteManagedBackup" class="backup-set-btn danger">Delete Backup</button><button type="button" class="backup-set-btn" onclick="refreshBackupSets()">Refresh</button></div><small id="manageBackupStatus" aria-live="polite">Select a backup to edit or delete it.</small></section></div>
                 <div class="bott">
                     <a href="https://dorogo.app/">You can make sets here</a>
                 </div>
@@ -1687,6 +1690,10 @@
         <br>
         Made By: Sioist <br>Contributors: <br>- i_eaturface <br>- Free Sets Server <br>- Teambuilder: Fuzzy <br><br><a href="https://github.com/SauceSoy/Damage-Calculator">GitHub Repo</a>
     </div>
+
+<style>
+.backup-tabs{display:flex;gap:8px;margin:10px 0}.backup-tab{padding:8px 12px;border:1px solid #888;border-radius:6px;background:#eee;cursor:pointer}.backup-tab.active{background:#34495e;color:white}.backup-editor-field,.backup-editor-data{display:block;box-sizing:border-box;width:100%;margin:6px 0 12px;padding:9px}.backup-editor-data{min-height:170px;font-family:monospace;white-space:pre;overflow:auto}.backup-recall-controls select{max-width:100%;min-width:170px}.backup-set-btn.danger{background:#8b2525;color:white;border-color:#8b2525}[hidden]{display:none!important}
+</style>
 </body>
 <script>
     function restrict(value, min, max) {
