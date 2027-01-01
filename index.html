@@ -362,7 +362,7 @@ function renderDex(){
  }else if(dexMode==="moves"){
   let rows=moveCatalog.filter(x=>(x.name+" "+x.type+" "+x.category).toLowerCase().includes(q));
   $("dexMeta").textContent=`${rows.length} searchable moves. Hover over a move or click it to inspect its stats and the available description.`;
-  out=rows.map(x=>`<button type="button" class="catalog-row move-catalog-card" title="${escapeAttr(moveDescription(x))}" onclick="showMoveInfo('${escapeAttr(x.name)}')"><h3>${x.name}</h3><small>${x.type} · ${x.category}</small><p>Strength: ${x.power===null?"—":x.power} · Accuracy: ${x.accuracy} · Energy: ${x.energy}</p><span class="muted">Click for details</span></button>`).join("");
+  out=rows.map(x=>`<button type="button" class="catalog-row move-catalog-card" title="${escapeAttr(moveDescription(x))}" onclick="showMoveInfo(this.dataset.move)" data-move="${escapeAttr(x.name)}"><h3>${x.name}</h3><small>${x.type} · ${x.category}</small><p>Strength: ${x.power===null?"—":x.power} · Accuracy: ${x.accuracy} · Energy: ${x.energy}</p><span class="muted">Click for details</span></button>`).join("");
  }else if(dexMode==="abilities"){
   let rows=abilityData.filter(x=>(x.name+" "+x.description).toLowerCase().includes(q));
   $("dexMeta").textContent=`${rows.length} ability entries · descriptions and possessor lists are from your uploaded reference`;
