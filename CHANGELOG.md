@@ -1,0 +1,39 @@
+# LL Battle Sim — Development Changelog
+
+All dates are 2 January 2027 (project-local development date).
+
+## 2 January 2027 — Two-sided AI training sessions
+- Added **Load AI Agent in Training Mode**.
+- Added manual action controls for both sides; training no longer delegates the unselected side to the battle AI.
+- Added LEFT/RIGHT training-side selection so only the chosen side's decisions are recorded for the selected agent.
+- Added a name prompt and per-session decision history.
+- Added an in-simulator summary of bundled PvP reference knowledge.
+- GitHub commit: `740f1e5582785301c68917e704758c9da51f042c`.
+- Render deployment: `dep-dcs1fso473hc73febi50` — LIVE.
+
+## 2 January 2027 — Visible development changelog
+- Added a **Development Changelog** subtab under **Update Log** in the simulator.
+- Added dated entries with commit references and deployment notes.
+- GitHub commit: `e1a6ba54a09351e34e228503423b31a7184b2b48`.
+- Render deployment: pending verification.
+
+## 2 January 2027 — Team Preview tab visibility fix
+- Fixed the Team Preview grid overriding the generic hidden state, which caused Team Preview to remain visible over other tabs.
+- GitHub commit: `3c273273889eacd065446669b303b06a842443a2`.
+- Render deployment: LIVE at the time; superseded by later deployments.
+
+## 2 January 2027 — Mecha19 separation
+- Kept Mecha19 as a separate AI Trainer subtab and collective final-boss intelligence, distinct from individual AI Agent profiles.
+- GitHub commit: `a7625ea1b988d50cc86bcb39605af8d57d71c528`.
+- Render deployment: completed; superseded by later deployments.
+
+## 2 January 2027 — AI Trainer layout and navigation repairs
+- Repaired AI Trainer tab layout and restored main-tab navigation during startup errors.
+- GitHub commits: `8a45c066a219fde2250243e88512acafde4edf05`, `228a29eac2447d04f264c4c1c7b6cd2b4600b1d3`.
+- Render deployments: completed; superseded by later deployments.
+
+## Earlier project work
+- Calculator backups and recall, including Loomian identity, moves, ability, item and TP data.
+- Calculator default zoom set to 50%; Energy Breakpoint layout adjusted.
+- Team Builder layout refinements and saved team workflow.
+- Consult **Update Log → Patch Notes** in the simulator for the consolidated feature history.
