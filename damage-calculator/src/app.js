@@ -1318,7 +1318,7 @@ function selectedBackup(id){return calculatorBackupSets.find(x=>x.id===id);}
 function setBackupSelectValue(select,value){if(!select)return false;const wanted=String(value==null?"":value).trim().toLowerCase();let option=[...select.options].find(o=>String(o.value).trim().toLowerCase()===wanted);if(!option)option=[...select.options].find(o=>String(o.text).trim().toLowerCase()===wanted);if(!option)return false;select.value=option.value;if(window.jQuery&&jQuery(select).data("select2"))jQuery(select).trigger("change.select2");return true;}
 function loadBackupIntoSide(id,side){
  const record=selectedBackup(id);if(!record){alert("Choose a saved Loomian set first.");return;}
- const rows=String(record.data||"").replace(/\\r/g,"").split("\\n");
+ const rows=String(record.data||"").replace(/\r/g,"").split(/\n/);
  const species=findSpecies(rows[0]||"");if(species.offset===undefined||!loomians[species.name.toLowerCase()]){alert("This backup does not contain a Loomian set the calculator can read.");return;}
  const set=makeBlankSet(species.name);set.setName=record.name;
  const firstRow=rows[0].split(/[()@]/);set.item=getItem(firstRow,species.offset+1);
