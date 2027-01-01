@@ -469,15 +469,15 @@
   ],
   [
     "Hydrini",
-    "Water,Bug"
+    "Bug,Water"
   ],
   [
     "Bezeldew",
-    "Water,Bug"
+    "Bug,Water"
   ],
   [
     "Deludrix",
-    "Water,Bug"
+    "Bug,Water"
   ],
   [
     "Ceratot",
@@ -580,31 +580,31 @@
     "Water"
   ],
   [
-    "UNVERIFIED #146",
+    "UNLISTED #146",
     "Unknown"
   ],
   [
-    "UNVERIFIED #147",
+    "UNLISTED #147",
     "Unknown"
   ],
   [
-    "UNVERIFIED #148",
+    "UNLISTED #148",
     "Unknown"
   ],
   [
-    "UNVERIFIED #149",
+    "UNLISTED #149",
     "Unknown"
   ],
   [
-    "UNVERIFIED #150",
+    "UNLISTED #150",
     "Unknown"
   ],
   [
-    "UNVERIFIED #151",
+    "UNLISTED #151",
     "Unknown"
   ],
   [
-    "UNVERIFIED #152",
+    "UNLISTED #152",
     "Unknown"
   ],
   [
@@ -856,28 +856,28 @@
     "Ice,Metal"
   ],
   [
-    "UNVERIFIED #215",
+    "Llamba",
     "Unknown"
   ],
   [
-    "UNVERIFIED #216",
+    "Choochew",
     "Unknown"
   ],
   [
-    "UNVERIFIED #217",
+    "Loomala",
     "Unknown"
   ],
   [
-    "UNVERIFIED #218",
-    "Unknown"
+    "Fentern",
+    "Simple"
   ],
   [
-    "UNVERIFIED #219",
-    "Unknown"
+    "Weaselin",
+    "Simple"
   ],
   [
-    "UNVERIFIED #220",
-    "Unknown"
+    "Singeel",
+    "Electric"
   ],
   [
     "Moreel",
@@ -893,11 +893,11 @@
   ],
   [
     "Teripod",
-    "Light,Ancient"
+    "Ancient,Light"
   ],
   [
     "Teridescent",
-    "Light,Ancient"
+    "Ancient,Light"
   ],
   [
     "Skampi",
@@ -1004,591 +1004,591 @@
     "Ancient,Air"
   ],
   [
-    "UNVERIFIED #252",
-    "Unknown"
+    "Yuteen",
+    "Ancient,Air"
   ],
   [
-    "UNVERIFIED #253",
-    "Unknown"
+    "Yutyphoon",
+    "Ancient,Air"
   ],
   [
-    "UNVERIFIED #254",
-    "Unknown"
+    "Venile",
+    "Ancient,Toxic"
   ],
   [
-    "UNVERIFIED #255",
-    "Unknown"
+    "Verinox",
+    "Ancient,Toxic"
   ],
   [
-    "UNVERIFIED #256",
-    "Unknown"
+    "Verinosaur",
+    "Ancient,Toxic"
   ],
   [
-    "UNVERIFIED #257",
-    "Unknown"
+    "Nymvolt",
+    "Electric,Bug"
   ],
   [
-    "UNVERIFIED #258",
-    "Unknown"
+    "Ohmbolt",
+    "Electric,Bug"
   ],
   [
-    "UNVERIFIED #259",
-    "Unknown"
+    "Plasmoth",
+    "Electric,Bug"
   ],
   [
-    "UNVERIFIED #260",
-    "Unknown"
+    "Cicalute",
+    "Bug,Mind"
   ],
   [
-    "UNVERIFIED #261",
-    "Unknown"
+    "Violana",
+    "Bug,Mind"
   ],
   [
-    "UNVERIFIED #262",
-    "Unknown"
+    "Goswing",
+    "Air,Simple"
   ],
   [
-    "UNVERIFIED #263",
-    "Unknown"
+    "Ganderveil",
+    "Air,Simple"
   ],
   [
-    "UNVERIFIED #264",
-    "Unknown"
+    "Banooh",
+    "Simple"
   ],
   [
-    "UNVERIFIED #265",
-    "Unknown"
+    "Banokey",
+    "Simple,Brawler"
   ],
   [
-    "UNVERIFIED #266",
-    "Unknown"
+    "Spirwix",
+    "Fire,Spirit"
   ],
   [
-    "UNVERIFIED #267",
-    "Unknown"
+    "Malevowax",
+    "Fire,Spirit"
   ],
   [
-    "UNVERIFIED #268",
-    "Unknown"
+    "Grievestone",
+    "Earth,Spirit"
   ],
   [
-    "UNVERIFIED #269",
-    "Unknown"
+    "Obelost",
+    "Earth,Spirit"
   ],
   [
-    "UNVERIFIED #270",
-    "Unknown"
+    "Jimby",
+    "Simple"
   ],
   [
-    "UNVERIFIED #271",
-    "Unknown"
+    "Piccolio",
+    "Simple"
   ],
   [
-    "UNVERIFIED #272",
-    "Unknown"
+    "Wassel",
+    "Ice"
   ],
   [
-    "UNVERIFIED #273",
-    "Unknown"
+    "Borealisk",
+    "Ice"
   ],
   [
-    "UNVERIFIED #274",
-    "Unknown"
+    "Snicle",
+    "Ice,Dark"
   ],
   [
-    "UNVERIFIED #275",
-    "Unknown"
+    "Slivyce",
+    "Ice,Dark"
   ],
   [
-    "UNVERIFIED #276",
-    "Unknown"
+    "Nukichi",
+    "Simple"
   ],
   [
-    "UNVERIFIED #277",
-    "Unknown"
+    "Dainuki",
+    "Simple"
   ],
   [
-    "UNVERIFIED #278",
-    "Unknown"
+    "Terracolt",
+    "Fire,Earth"
   ],
   [
-    "UNVERIFIED #279",
-    "Unknown"
+    "Broncotta",
+    "Fire,Earth"
   ],
   [
-    "UNVERIFIED #280",
-    "Unknown"
+    "Minink",
+    "Simple"
   ],
   [
-    "UNVERIFIED #281",
-    "Unknown"
+    "Erspring",
+    "Simple"
   ],
   [
-    "UNVERIFIED #282",
+    "Wolkin",
     "Unknown"
   ],
   [
-    "UNVERIFIED #283",
+    "Fenreign",
     "Unknown"
   ],
   [
-    "UNVERIFIED #284",
-    "Unknown"
+    "Vermador",
+    "Brawler,Earth"
   ],
   [
-    "UNVERIFIED #285",
-    "Unknown"
+    "Puppear",
+    "Plant,Earth"
   ],
   [
-    "UNVERIFIED #286",
-    "Unknown"
+    "Pubble",
+    "Plant,Earth"
   ],
   [
-    "UNVERIFIED #287",
-    "Unknown"
+    "Pompamol",
+    "Plant,Earth"
   ],
   [
-    "UNVERIFIED #288",
-    "Unknown"
+    "Cubscoot",
+    "Simple"
   ],
   [
-    "UNVERIFIED #289",
-    "Unknown"
+    "Grizzol",
+    "Simple"
   ],
   [
-    "UNVERIFIED #290",
-    "Unknown"
+    "Grizurus",
+    "Simple,Brawler"
   ],
   [
-    "UNVERIFIED #291",
-    "Unknown"
+    "Larvoll",
+    "Bug"
   ],
   [
-    "UNVERIFIED #292",
-    "Unknown"
+    "Helmant",
+    "Bug,Metal"
   ],
   [
-    "UNVERIFIED #293",
-    "Unknown"
+    "Regaliant",
+    "Bug,Metal"
   ],
   [
-    "UNVERIFIED #294",
-    "Unknown"
+    "Spinette",
+    "Bug"
   ],
   [
-    "UNVERIFIED #295",
-    "Unknown"
+    "Spinder",
+    "Bug"
   ],
   [
-    "UNVERIFIED #296",
-    "Unknown"
+    "Silegant",
+    "Bug,Dark"
   ],
   [
-    "UNVERIFIED #297",
-    "Unknown"
+    "Trilobit",
+    "Bug"
   ],
   [
-    "UNVERIFIED #298",
-    "Unknown"
+    "Skirmapod",
+    "Bug,Brawler"
   ],
   [
-    "UNVERIFIED #299",
-    "Unknown"
+    "Curccul",
+    "Bug"
   ],
   [
-    "UNVERIFIED #300",
-    "Unknown"
+    "Culstrum",
+    "Bug"
   ],
   [
-    "UNVERIFIED #301",
-    "Unknown"
+    "Culiosaur",
+    "Bug,Ancient"
   ],
   [
-    "UNVERIFIED #302",
-    "Unknown"
+    "Esperae",
+    "Mind"
   ],
   [
-    "UNVERIFIED #303",
-    "Unknown"
+    "Infaella",
+    "Mind,Light"
   ],
   [
-    "UNVERIFIED #304",
-    "Unknown"
+    "Ponite",
+    "Light"
   ],
   [
-    "UNVERIFIED #305",
-    "Unknown"
+    "Krystallion",
+    "Light,Metal"
   ],
   [
-    "UNVERIFIED #306",
-    "Unknown"
+    "Sylphairi",
+    "Air"
   ],
   [
-    "UNVERIFIED #307",
-    "Unknown"
+    "Sylphae",
+    "Air"
   ],
   [
-    "UNVERIFIED #308",
-    "Unknown"
+    "Sylphyr",
+    "Air,Brawler"
   ],
   [
-    "UNVERIFIED #309",
-    "Unknown"
+    "Humby",
+    "Air"
   ],
   [
-    "UNVERIFIED #310",
-    "Unknown"
+    "Kolipeep",
+    "Air"
   ],
   [
-    "UNVERIFIED #311",
-    "Unknown"
+    "Cubali",
+    "Mind,Earth"
   ],
   [
-    "UNVERIFIED #312",
-    "Unknown"
+    "Psygris",
+    "Mind,Earth"
   ],
   [
-    "UNVERIFIED #313",
-    "Unknown"
+    "Arketta",
+    "Water,Brawler"
   ],
   [
-    "UNVERIFIED #314",
-    "Unknown"
+    "Brawfin",
+    "Water,Brawler"
   ],
   [
-    "UNVERIFIED #315",
-    "Unknown"
+    "Gajahra",
+    "Light,Brawler"
   ],
   [
-    "UNVERIFIED #316",
+    "Glintera",
     "Unknown"
   ],
   [
-    "UNVERIFIED #317",
-    "Unknown"
+    "Noctulite",
+    "Metal,Ancient"
   ],
   [
-    "UNVERIFIED #318",
-    "Unknown"
+    "Bismyotis",
+    "Metal,Ancient"
   ],
   [
-    "UNVERIFIED #319",
-    "Unknown"
+    "Pikbug",
+    "Bug,Metal"
   ],
   [
-    "UNVERIFIED #320",
-    "Unknown"
+    "Crawlley",
+    "Bug,Metal"
   ],
   [
-    "UNVERIFIED #321",
-    "Unknown"
+    "Carapede",
+    "Bug,Metal"
   ],
   [
-    "UNVERIFIED #322",
-    "Unknown"
+    "Kumiro",
+    "Ice,Spirit"
   ],
   [
-    "UNVERIFIED #323",
-    "Unknown"
+    "Vixumi",
+    "Ice,Spirit"
   ],
   [
-    "UNVERIFIED #324",
-    "Unknown"
+    "Vollops",
+    "Spirit,Electric"
   ],
   [
-    "UNVERIFIED #325",
-    "Unknown"
+    "Snifflin",
+    "Ice,Simple"
   ],
   [
-    "UNVERIFIED #326",
-    "Unknown"
+    "Nostroll",
+    "Ice,Simple"
   ],
   [
-    "UNVERIFIED #327",
-    "Unknown"
+    "Svelpup",
+    "Water,Ice"
   ],
   [
-    "UNVERIFIED #328",
-    "Unknown"
+    "Sigleo",
+    "Water,Ice"
   ],
   [
-    "UNVERIFIED #329",
-    "Unknown"
+    "Berserus",
+    "Water,Ice"
   ],
   [
-    "UNVERIFIED #330",
-    "Unknown"
+    "Tadplode",
+    "Ice"
   ],
   [
-    "UNVERIFIED #331",
-    "Unknown"
+    "Nitroad",
+    "Ice,Fire"
   ],
   [
-    "UNVERIFIED #332",
-    "Unknown"
+    "Snugguin",
+    "Ice"
   ],
   [
-    "UNVERIFIED #333",
-    "Unknown"
+    "Penguard",
+    "Ice"
   ],
   [
-    "UNVERIFIED #334",
-    "Unknown"
+    "Frigicrest",
+    "Ice"
   ],
   [
-    "UNVERIFIED #335",
-    "Unknown"
+    "Plasmite",
+    "Bug,Fire"
   ],
   [
-    "UNVERIFIED #336",
-    "Unknown"
+    "Coagulex",
+    "Bug,Fire"
   ],
   [
-    "UNVERIFIED #337",
-    "Unknown"
+    "Embryx",
+    "Dark"
   ],
   [
-    "UNVERIFIED #338",
-    "Unknown"
+    "Cocoonyx",
+    "Dark"
   ],
   [
-    "UNVERIFIED #339",
-    "Unknown"
+    "Archanox",
+    "Dark,Ancient"
   ],
   [
-    "UNVERIFIED #340",
-    "Unknown"
+    "Koz-Moh",
+    "Metal,Simple"
   ],
   [
-    "UNVERIFIED #341",
-    "Unknown"
+    "Ohni-On",
+    "Metal,Simple"
   ],
   [
-    "UNVERIFIED #342",
-    "Unknown"
+    "Koz-Mech",
+    "Metal,Simple"
   ],
   [
-    "UNVERIFIED #343",
-    "Unknown"
+    "Navilite",
+    "Metal"
   ],
   [
-    "UNVERIFIED #344",
-    "Unknown"
+    "Xenark",
+    "Metal,Dark"
   ],
   [
-    "UNVERIFIED #345",
-    "Unknown"
+    "Radiarc",
+    "Metal,Electric"
   ],
   [
-    "UNVERIFIED #346",
-    "Unknown"
+    "Eagrim",
+    "Electric,Air"
   ],
   [
-    "UNVERIFIED #347",
-    "Unknown"
+    "Fowlgur",
+    "Electric,Air"
   ],
   [
-    "UNVERIFIED #348",
-    "Unknown"
+    "Fulgurath",
+    "Electric,Air"
   ],
   [
-    "UNVERIFIED #349",
-    "Unknown"
+    "Sprigna",
+    "Ice,Plant"
   ],
   [
-    "UNVERIFIED #350",
-    "Unknown"
+    "Kelpos",
+    "Ice,Plant"
   ],
   [
-    "UNVERIFIED #351",
-    "Unknown"
+    "Slugoona",
+    "Ice,Plant"
   ],
   [
-    "UNVERIFIED #352",
-    "Unknown"
+    "Ignigrub",
+    "Bug,Fire"
   ],
   [
-    "UNVERIFIED #353",
-    "Unknown"
+    "Caranade",
+    "Bug,Fire"
   ],
   [
-    "UNVERIFIED #354",
-    "Unknown"
+    "Stagnite",
+    "Bug,Fire"
   ],
   [
-    "UNVERIFIED #355",
-    "Unknown"
+    "Mudmelo",
+    "Earth"
   ],
   [
-    "UNVERIFIED #356",
-    "Unknown"
+    "Chocolotl",
+    "Earth"
   ],
   [
-    "UNVERIFIED #357",
-    "Unknown"
+    "Smorasaur",
+    "Earth,Dark"
   ],
   [
-    "UNVERIFIED #358",
-    "Unknown"
+    "Steekey",
+    "Toxic"
   ],
   [
-    "UNVERIFIED #359",
-    "Unknown"
+    "Clerimel",
+    "Toxic"
   ],
   [
-    "UNVERIFIED #360",
-    "Unknown"
+    "Coagulex",
+    "Bug,Fire"
   ],
   [
-    "UNVERIFIED #361",
-    "Unknown"
+    "Embryx",
+    "Dark"
   ],
   [
-    "UNVERIFIED #362",
-    "Unknown"
+    "Cocoonyx",
+    "Dark"
   ],
   [
-    "UNVERIFIED #363",
-    "Unknown"
+    "Archanox",
+    "Dark,Ancient"
   ],
   [
-    "UNVERIFIED #364",
-    "Unknown"
+    "Koz-Moh",
+    "Metal,Simple"
   ],
   [
-    "UNVERIFIED #365",
-    "Unknown"
+    "Ohni-On",
+    "Metal,Simple"
   ],
   [
-    "UNVERIFIED #366",
-    "Unknown"
+    "Koz-Mech",
+    "Metal,Simple"
   ],
   [
-    "UNVERIFIED #367",
-    "Unknown"
+    "Duskit",
+    "Mind,Spirit"
   ],
   [
-    "UNVERIFIED #368",
-    "Unknown"
+    "Ikazune",
+    "Fire,Electric"
   ],
   [
-    "UNVERIFIED #369",
-    "Unknown"
+    "Protogon",
+    "Metal"
   ],
   [
     "Dakuda",
     "Water"
   ],
   [
-    "UNVERIFIED #371",
+    "Yamashkigal",
+    "Metal,Toxic"
+  ],
+  [
+    "UNLISTED #372",
     "Unknown"
   ],
   [
-    "UNVERIFIED #372",
+    "Cosmeleon",
+    "Simple"
+  ],
+  [
+    "Mutagon",
+    "Mind,Brawler"
+  ],
+  [
+    "Cephalops",
+    "Water,Dark"
+  ],
+  [
+    "Elephage",
+    "Electric"
+  ],
+  [
+    "Phagenaut",
+    "Electric"
+  ],
+  [
+    "Glacadia",
+    "Ice,Ancient"
+  ],
+  [
+    "Arceros",
+    "Fire,Ancient"
+  ],
+  [
+    "Novadeaus",
+    "Fire,Ice"
+  ],
+  [
+    "Morphezu",
+    "Air"
+  ],
+  [
+    "Behemoroth",
+    "Earth"
+  ],
+  [
+    "Leviatross",
+    "Water"
+  ],
+  [
+    "UNLISTED #384",
     "Unknown"
   ],
   [
-    "UNVERIFIED #373",
+    "Cosmiore",
     "Unknown"
   ],
   [
-    "UNVERIFIED #374",
-    "Unknown"
+    "Solnecta",
+    "Bug,Light"
   ],
   [
-    "UNVERIFIED #375",
-    "Unknown"
+    "Nymaurae",
+    "Light,Air"
   ],
   [
-    "UNVERIFIED #376",
-    "Unknown"
-  ],
-  [
-    "UNVERIFIED #377",
-    "Unknown"
-  ],
-  [
-    "UNVERIFIED #378",
-    "Unknown"
-  ],
-  [
-    "UNVERIFIED #379",
-    "Unknown"
-  ],
-  [
-    "UNVERIFIED #380",
-    "Unknown"
-  ],
-  [
-    "UNVERIFIED #381",
-    "Unknown"
-  ],
-  [
-    "UNVERIFIED #382",
-    "Unknown"
-  ],
-  [
-    "UNVERIFIED #383",
-    "Unknown"
-  ],
-  [
-    "UNVERIFIED #384",
-    "Unknown"
-  ],
-  [
-    "UNVERIFIED #385",
-    "Unknown"
-  ],
-  [
-    "UNVERIFIED #386",
-    "Unknown"
-  ],
-  [
-    "UNVERIFIED #387",
-    "Unknown"
-  ],
-  [
-    "UNVERIFIED #388",
-    "Unknown"
+    "Nymesis",
+    "Dark,Air"
   ],
   [
     "Metronette",
     "Dark,Mind"
   ],
   [
-    "UNVERIFIED #390",
+    "Nevermare",
+    "Plant,Spirit"
+  ],
+  [
+    "Gargolem",
     "Unknown"
   ],
   [
-    "UNVERIFIED #391",
-    "Unknown"
+    "Odoyaga",
+    "Mind,Air"
   ],
   [
-    "UNVERIFIED #392",
-    "Unknown"
+    "Gorgamat",
+    "Toxic,Dark"
   ],
   [
-    "UNVERIFIED #393",
-    "Unknown"
+    "Wabalisc",
+    "Ice"
   ],
   [
-    "UNVERIFIED #394",
-    "Unknown"
-  ],
-  [
-    "UNVERIFIED #395",
-    "Unknown"
+    "Akhalos",
+    "Ice,Water"
   ],
   [
     "Celesting",
     "Metal,Light"
   ],
   [
-    "UNVERIFIED #397",
-    "Unknown"
+    "Mimask",
+    "Dark"
   ],
   [
-    "UNVERIFIED #398",
-    "Unknown"
+    "Grimyuline",
+    "Dark,Brawler"
   ]
 ]
