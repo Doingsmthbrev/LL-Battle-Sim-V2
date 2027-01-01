@@ -1,3 +1,11 @@
+## 2 January 2027 — Per-agent training folders and paired coaching records
+- Added a dedicated `Training Sessions` folder to every AI agent profile; sessions are owned by that agent and remain separate from other agents' sessions.
+- Each completed turn is stored as a paired example: the selected agent-side action (the playstyle being taught) and the opposing-side action (the opponent behaviour demonstrated), with Loomian identities, HP context, action type and move/switch detail.
+- Added an expandable folder view under each agent showing recent examples in two columns: how the agent plays and the opponent behaviour it has been shown.
+- Updated turn undo to remove both sides of the paired coaching record together.
+- Runtime session data remains in the agent profile's browser storage and is included in profile backups. The repository folder documents the per-agent data structure; live sessions are not silently committed to the source repository.
+- GitHub commit: pending; Render deployment: pending.
+
 # LL Battle Sim — Development Changelog
 
 All dates are 2 January 2027 (project-local development date).
