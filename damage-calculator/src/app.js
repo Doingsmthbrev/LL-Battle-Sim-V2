@@ -1008,11 +1008,9 @@ function loadSets(onlyFirst = false, onlySecond = false, formChange = false) {
 	        veryNat1.value = (set1.veryNature == undefined ? "none" : set1.veryNature);
 	    }
 	    abilityDropdown1.value = (set1.ability == undefined ? "none" : set1.ability);
-	    if (firstLoom.ability) {
-	        abilityDropdown1.value = firstLoom.ability;
-	    }
+	    if (![...abilityDropdown1.options].some(o => o.value === abilityDropdown1.value)) { const match=[...abilityDropdown1.options].find(o=>o.text.trim().toLowerCase()===String(set1.ability||"").trim().toLowerCase()); if(match) abilityDropdown1.value=match.value; }
 	    item1.value = (set1.item == undefined ? "none" : set1.item);
-	    if (firstLoom.item) item1.value = firstLoom.item;
+	    if (![...item1.options].some(o => o.value === item1.value)) { const match=[...item1.options].find(o=>o.text.trim().toLowerCase()===String(set1.item||"").trim().toLowerCase()); if(match) item1.value=match.value; }
 	    updateAbility(abilityDropdown1.value);
 	    updateItem('item1');
 
@@ -1068,8 +1066,6 @@ function loadSets(onlyFirst = false, onlySecond = false, formChange = false) {
 	        baseSpd1.value = loomians[forms1.value.toLowerCase()].baseStats.speed;
 	        primaryTypeDropdown1.value = loomians[forms1.value.toLowerCase()].types[0];
 	        secondaryTypeDropdown1.value = (loomians[forms1.value.toLowerCase()].types[1] != undefined ? loomians[forms1.value.toLowerCase()].types[1] : "None");
-	        abilityDropdown1.value = (loomians[forms1.value.toLowerCase()].ability != undefined ? loomians[forms1.value.toLowerCase()].ability : abilityDropdown1.value);
-	        item1.value = (loomians[forms1.value.toLowerCase()].item != undefined ? loomians[forms1.value.toLowerCase()].item : item1.value);
         } else {
 	        baseHP1.value = firstLoom.baseStats.hp;
 	        baseEnergy1.value = firstLoom.baseStats.energy;
@@ -1123,11 +1119,9 @@ function loadSets(onlyFirst = false, onlySecond = false, formChange = false) {
 	        veryNat2.value = (set2.veryNature == undefined ? "none" : set2.veryNature);
 	    }    
 	    abilityDropdown2.value = (set2.ability == undefined ? "none" : set2.ability);
-	    if (secondLoom.ability) {
-	        abilityDropdown2.value = secondLoom.ability;
-	    }    
+	    if (![...abilityDropdown2.options].some(o => o.value === abilityDropdown2.value)) { const match=[...abilityDropdown2.options].find(o=>o.text.trim().toLowerCase()===String(set2.ability||"").trim().toLowerCase()); if(match) abilityDropdown2.value=match.value; }    
 	    item2.value = (set2.item == undefined ? "none" : set2.item);
-	    if (secondLoom.item) item2.value = secondLoom.item;
+	    if (![...item2.options].some(o => o.value === item2.value)) { const match=[...item2.options].find(o=>o.text.trim().toLowerCase()===String(set2.item||"").trim().toLowerCase()); if(match) item2.value=match.value; }
 	    updateAbility(abilityDropdown2.value);
 	    updateItem('item2');
 
@@ -1182,8 +1176,6 @@ function loadSets(onlyFirst = false, onlySecond = false, formChange = false) {
 	        baseSpd2.value = loomians[forms2.value.toLowerCase()].baseStats.speed;
 	        primaryTypeDropdown2.value = loomians[forms2.value.toLowerCase()].types[0];
 	        secondaryTypeDropdown2.value = (loomians[forms2.value.toLowerCase()].types[1] != undefined ? loomians[forms2.value.toLowerCase()].types[1] : "None");
-	        abilityDropdown2.value = (loomians[forms2.value.toLowerCase()].ability != undefined ? loomians[forms2.value.toLowerCase()].ability : abilityDropdown2.value);
-	        item2.value = (loomians[forms2.value.toLowerCase()].item != undefined ? loomians[forms2.value.toLowerCase()].item : item2.value);
         } else {
 	        baseHP2.value = secondLoom.baseStats.hp;
 	        baseEnergy2.value = secondLoom.baseStats.energy;
@@ -1408,7 +1400,8 @@ function getStats(set, rows, x) {
 			break;
 		case 'Ability':
 			ability = currentRow[1] ? currentRow[1].trim() : "";
-			if (abilities.indexOf(ability) !== -1) set.ability = ability;
+			const matchedAbility = abilities.find(a => String(a).trim().toLowerCase() === ability.toLowerCase());
+			if (matchedAbility) set.ability = matchedAbility;
 			break;
 		case 'Personality':
 			personality = currentRow[1] ? currentRow[1].trim().split(", ") : "";
@@ -1470,7 +1463,8 @@ function getItem(currentRow, j) {
 	let item;
 	for (; j < currentRow.length; j++) {
 		item = currentRow[j].trim();
-		if (items.indexOf(item) !== -1) return item;
+		const matchedItem = items.find(i => String(i).trim().toLowerCase() === item.toLowerCase());
+		if (matchedItem) return matchedItem;
 	}
 	return "None";
 }
