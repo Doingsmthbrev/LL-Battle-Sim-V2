@@ -1,0 +1,49 @@
+name: Import screenshot Loomian sprites
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/import-screenshot-sprites.yml"
+      - "scripts/import_screenshot_sprites.py"
+      - "loomian_sprites_090-265.zip"
+      - "loomian_sprites_266-398_enhanced.zip"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: loomian-screenshot-sprite-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Import sprite archives
+        run: |
+          python scripts/import_screenshot_sprites.py
+      - name: Remove uploaded archives from source root
+        run: |
+          rm -f loomian_sprites_090-265.zip loomian_sprites_266-398_enhanced.zip
+      - name: Record import in changelog
+        run: |
+          cat >> CHANGELOG.md <<'EOF'
+
+          ## 2 January 2027 — Screenshot sprite archives imported
+          - Imported the supplied Base, Alpha and Gamma sprite PNGs for the roster ranges #090–265 and #266–398 into the bundled `sprites/` directory, preserving existing wiki-sourced assets and their provenance in `sprites/manifest.json`.
+          - The importer skips any ID/variant already represented in the manifest and does not guess missing or ambiguous forms. Uploaded ZIP archives are removed after successful extraction to avoid keeping duplicate binary payloads in the repository.
+          - GitHub Actions performs the import; Render deployment status is recorded after the frontend deploy is verified.
+          EOF
+      - name: Commit imported sprites and manifest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+users.noreply.github.com"
+          git add sprites/ CHANGELOG.md loomian_sprites_090-265.zip loomian_sprites_266-398_enhanced.zip
+          git commit -m "Import screenshot-derived Loomian sprites"
+          git push
