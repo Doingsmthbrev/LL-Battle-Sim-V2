@@ -8,8 +8,8 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 |---|---|---|
 | Loomian | Florant | Flychomp |
 | Type | Plant/Bug | Plant/Bug |
-| Ability | Plant/Bug · Health: · 105 · Mystery Toxins / Woodsman | Power Jaw |
-| Secret ability | Secret: Drainage | — |
+| Ability | Mystery Toxins / Woodsman | Power Jaw |
+| Secret ability | Drainage | — |
 | Soul Move | — | Carnivorous Snap |
 
 | Stat | Regular | Soul Burst |
@@ -29,8 +29,8 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 |---|---|---|
 | Loomian | Gastroak | Terraform |
 | Type | Plant | Plant/Earth |
-| Ability | Plant · Health: · 120 · Mystery Toxins / Ungracious Host | Insulated |
-| Secret ability | Secret: Slimy | — |
+| Ability | Mystery Toxins / Ungracious Host | Insulated |
+| Secret ability | Slimy | — |
 | Soul Move | — | Flora Blast |
 
 | Stat | Regular | Soul Burst |
@@ -50,8 +50,8 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 |---|---|---|
 | Loomian | Eruptidon | Magmadire |
 | Type | Fire | Fire/Earth |
-| Ability | Fire · Health: · 81 · Combustible / Scorching Skin | Pyro Pro |
-| Secret ability | Secret: Pyro | — |
+| Ability | Combustible / Scorching Skin | Pyro Pro |
+| Secret ability | Pyro | — |
 | Soul Move | — | Hellstorm |
 
 | Stat | Regular | Soul Burst |
@@ -71,8 +71,8 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 |---|---|---|
 | Loomian | Krakaloa | Lavafiend |
 | Type | Fire | Fire/Spirit |
-| Ability | Fire · Health: · 95 · Volcanic / Scorching Skin | Heat Summon |
-| Secret ability | Secret: Combustible | — |
+| Ability | Volcanic / Scorching Skin | Heat Summon |
+| Secret ability | Combustible | — |
 | Soul Move | — | Eruption |
 
 | Stat | Regular | Soul Burst |
@@ -92,8 +92,8 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 |---|---|---|
 | Loomian | Icigool | Incarnate |
 | Type | Spirit/Ice | Spirit/Ice |
-| Ability | Spirit/Ice · Health: · 95 · Parting Gift / Expertise | Party Trick |
-| Secret ability | Secret: Power Jaw | — |
+| Ability | Parting Gift / Expertise | Party Trick |
+| Secret ability | Power Jaw | — |
 | Soul Move | — | Frightful Surprise |
 
 | Stat | Regular | Soul Burst |
@@ -113,8 +113,8 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 |---|---|---|
 | Loomian | Stratusoar | Jetwing |
 | Type | Metal/Air | Metal/Air |
-| Ability | Metal/Air · Health: · 100 · Clutch / Frail Armor | Turbulent |
-| Secret ability | Secret: Toxic Filter | — |
+| Ability | Clutch / Frail Armor | Turbulent |
+| Secret ability | Toxic Filter | — |
 | Soul Move | — | Airstrike |
 
 | Stat | Regular | Soul Burst |
@@ -134,8 +134,8 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 |---|---|---|
 | Loomian | Skelic | Seascourge |
 | Type | Ancient/Water | Ancient/Water |
-| Ability | Ancient/Water · Health: · 89 · Combative / Bitter Touch | Rain Rush |
-| Secret ability | Secret: Brute Force | — |
+| Ability | Combative / Bitter Touch | Rain Rush |
+| Secret ability | Brute Force | — |
 | Soul Move | — | Heedless Rush |
 
 | Stat | Regular | Soul Burst |
@@ -155,8 +155,8 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 |---|---|---|
 | Loomian | Joltooth | Thunderking |
 | Type | Ancient/Electric | Ancient/Electric |
-| Ability | Ancient/Electric · Health: · 94 · Ambush / Driven | Royal Decree |
-| Secret ability | Secret: Overcharged | — |
+| Ability | Ambush / Driven | Royal Decree |
+| Secret ability | Overcharged | — |
 | Soul Move | — | Fulgur Fangs |
 
 | Stat | Regular | Soul Burst |
@@ -176,8 +176,8 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 |---|---|---|
 | Loomian | Hoganosh | Atomic |
 | Type | Fire | Fire |
-| Ability | Fire · Health: · 84 · Caddie / Madcap | Gorge |
-| Secret ability | Secret: Sweet Touch | — |
+| Ability | Caddie / Madcap | Gorge |
+| Secret ability | Sweet Touch | — |
 | Soul Move | — | Meltdown |
 
 | Stat | Regular | Soul Burst |
@@ -197,8 +197,8 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 |---|---|---|
 | Loomian | Bunnecki | Archdruid |
 | Type | Plant/Earth | Plant/Earth |
-| Ability | Plant/Earth · Health: · 77 · Adorable / Noxious Weeds | Sharpshooter |
-| Secret ability | Secret: Glutton | — |
+| Ability | Adorable / Noxious Weeds | Sharpshooter |
+| Secret ability | Glutton | — |
 | Soul Move | — | Druidic Cleanse |
 
 | Stat | Regular | Soul Burst |
@@ -218,8 +218,8 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 |---|---|---|
 | Loomian | Imperior | Archfiend |
 | Type | Dark | Dark |
-| Ability | Dark · Health: · 97 · Resentful / Devious | Ace |
-| Secret ability | Secret: Handy | — |
+| Ability | Resentful / Devious | Ace |
+| Secret ability | Handy | — |
 | Soul Move | — | Last Laugh |
 
 | Stat | Regular | Soul Burst |
@@ -239,8 +239,8 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 |---|---|---|
 | Loomian | Dreggodyne | Tempereign |
 | Type | Dark/Air | Dark/Air |
-| Ability | Dark/Air · Health: · 96 · Vivid Sight / Staunch | Remorseless |
-| Secret ability | Secret: Vicious | — |
+| Ability | Vivid Sight / Staunch | Remorseless |
+| Secret ability | Vicious | — |
 | Soul Move | — | Egg Onslaught |
 
 | Stat | Regular | Soul Burst |
@@ -260,8 +260,8 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 |---|---|---|
 | Loomian | Kramboss | Frostshackled |
 | Type | Ice/Dark | Ice/Dark |
-| Ability | Ice/Dark · Health: · 79 · Ravenous / Battle Armor | Metallic |
-| Secret ability | Secret: Designated Chompers | — |
+| Ability | Ravenous / Battle Armor | Metallic |
+| Secret ability | Designated Chompers | — |
 | Soul Move | — | Ruthless Feast |
 
 | Stat | Regular | Soul Burst |
@@ -281,8 +281,8 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 |---|---|---|
 | Loomian | Erspring | Springpop |
 | Type | Simple | Simple |
-| Ability | Simple · Health: · 85 · Aggressive / Ambush | Packed Punch |
-| Secret ability | Secret: Rush Hour | — |
+| Ability | Aggressive / Ambush | Packed Punch |
+| Secret ability | Rush Hour | — |
 | Soul Move | — | Spring-Loaded Smash |
 
 | Stat | Regular | Soul Burst |
@@ -302,8 +302,8 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 |---|---|---|
 | Loomian | Fenreign (Metal) | Solmane |
 | Type | Metal/Simple | Metal/Light |
-| Ability | Metal/Simple · Health: · 67 · Dust Devil / Finesse | Fenreign |
-| Secret ability | Secret: Combative | — |
+| Ability | Dust Devil / Finesse | Fenreign |
+| Secret ability | Combative | — |
 | Soul Move | — | Illuminate |
 
 | Stat | Regular | Soul Burst |
@@ -323,8 +323,8 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 |---|---|---|
 | Loomian | Fenreign (Ice) | Lunamane |
 | Type | Ice/Simple | Ice/Dark |
-| Ability | Ice/Simple · Health: · 67 · Arctic / Finesse | Fenreign |
-| Secret ability | Secret: Combative | — |
+| Ability | Arctic / Finesse | Fenreign |
+| Secret ability | Combative | — |
 | Soul Move | — | Overshadow |
 
 | Stat | Regular | Soul Burst |
@@ -344,8 +344,8 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 |---|---|---|
 | Loomian | Glintera (Fire) | Geoknight |
 | Type | Earth/Fire | Earth/Fire |
-| Ability | Earth/Fire · Health: · 50 · Clutch / Tank | Glintera |
-| Secret ability | Secret: Combative | — |
+| Ability | Clutch / Tank | Glintera |
+| Secret ability | Combative | — |
 | Soul Move | — | Merge |
 
 | Stat | Regular | Soul Burst |
@@ -365,8 +365,8 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 |---|---|---|
 | Loomian | Glintera (Water) | Geoknight |
 | Type | Earth/Water | Earth/Water |
-| Ability | Earth/Water · Health: · 111 · Clutch / Cavernous | Glintera |
-| Secret ability | Secret: Sponge | — |
+| Ability | Clutch / Cavernous | Glintera |
+| Secret ability | Sponge | — |
 | Soul Move | — | Merge |
 
 | Stat | Regular | Soul Burst |
@@ -386,8 +386,8 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 |---|---|---|
 | Loomian | Glintera (Electric) | Geoknight |
 | Type | Earth/Electric | Earth/Electric |
-| Ability | Earth/Electric · Health: · 60 · Clutch / Electrify | Glintera |
-| Secret ability | Secret: Analyze | — |
+| Ability | Clutch / Electrify | Glintera |
+| Secret ability | Analyze | — |
 | Soul Move | — | Merge |
 
 | Stat | Regular | Soul Burst |
@@ -407,8 +407,8 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 |---|---|---|
 | Loomian | Glintera (Light) | Geoknight |
 | Type | Earth/Light | Earth/Light |
-| Ability | Earth/Light · Health: · 93 · Clutch / Mysterious Cloak | Glintera |
-| Secret ability | Secret: Seize | — |
+| Ability | Clutch / Mysterious Cloak | Glintera |
+| Secret ability | Seize | — |
 | Soul Move | — | Merge |
 
 | Stat | Regular | Soul Burst |
@@ -428,8 +428,8 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 |---|---|---|
 | Loomian | Glintera (Dark) | Geoknight |
 | Type | Earth/Dark | Earth/Dark |
-| Ability | Earth/Dark · Health: · 96 · Clutch / Bitter Touch | Glintera |
-| Secret ability | Secret: Ignorant | — |
+| Ability | Clutch / Bitter Touch | Glintera |
+| Secret ability | Ignorant | — |
 | Soul Move | — | Merge |
 
 | Stat | Regular | Soul Burst |
@@ -450,7 +450,7 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 | Loomian | Dakuda | Overcharged |
 | Type | Water | Water/Electric |
 | Ability | — | Railgun |
-| Secret ability | Secret: Hydrate | — |
+| Secret ability | Hydrate | — |
 | Soul Move | — | Electro Blast |
 
 | Stat | Regular | Soul Burst |
@@ -470,8 +470,8 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 |---|---|---|
 | Loomian | Metronette | Willbound |
 | Type | Dark/Mind | Dark/Mind |
-| Ability | Dark/Mind · Health: · 83 · Mysterious Cloak | Demanding |
-| Secret ability | Secret: Applied Frustration | — |
+| Ability | Mysterious Cloak | Demanding |
+| Secret ability | Applied Frustration | — |
 | Soul Move | — | Sinister Shackles |
 
 | Stat | Regular | Soul Burst |
@@ -491,8 +491,8 @@ A structured transcription of the supplied Soul Burst data. Each entry compares 
 |---|---|---|
 | Loomian | Celesting | Stellarchime |
 | Type | Metal/Light | Metal/Light |
-| Ability | Metal/Light · Health: · 125 · Reverberate | Effulgent |
-| Secret ability | Secret: Mystic Tone | — |
+| Ability | Reverberate | Effulgent |
+| Secret ability | Mystic Tone | — |
 | Soul Move | — | Miracle Beam |
 
 | Stat | Regular | Soul Burst |
