@@ -1,3 +1,9 @@
+## 2 January 2027 — Sprite asset retrieval and push recovery
+- The corrected collector successfully retrieved 441 original wiki assets across the permitted forms: 145 Base, 142 Alpha, 142 Gamma and 12 Halloween variants. The wiki currently exposes matching assets for only part of the 398-entry roster; no missing forms are fabricated.
+- The first asset commit was rejected because concurrent changelog commits advanced `main` while the collection job was running. Updated the workflow to rebase on the latest `main` before pushing, then triggered a fresh collection run.
+- The generated files were not yet confirmed in the repository at this log entry; successful push and manifest verification are still pending.
+- Collector fix: `375d789917adbfd5569a3488f10a94205d875dad`; push-race recovery: `8eda6059ecaa597127a6df0229d2c5c73b7604ed`.
+
 ## 2 January 2027 — Sprite collection format and variant correction
 - Replaced the PNG-only collector with support for original PNG, WebP and GIF image payloads; the previous run returned 0 assets because the wiki served WebP despite the `.png` file-title suffix.
 - Restricted collection targets to Base, Alpha, Gamma and Halloween variants only. The manifest records each available form, individual Loomian wiki page, source file title and original image URL; unavailable forms are reported rather than fabricated.
