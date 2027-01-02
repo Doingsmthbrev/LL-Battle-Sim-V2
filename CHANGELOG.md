@@ -1,3 +1,10 @@
+## 2 January 2027 — Loomipedia Loomian description popups
+- Changed every Loomian card's description/details action to open a centred popup instead of expanding a panel beneath the catalogue.
+- Added delayed hover and keyboard-focus previews alongside click-to-open; the popup can be dismissed with its close button or by moving the pointer away from a hover preview.
+- Set the popup surface to white with black text, including stat rows and ability descriptions, for clear contrast on desktop and mobile.
+- Preserved the existing roster data and ability descriptions; no unsupported Loomian flavour text was invented.
+- Frontend implementation commit: `97b3fe37c7ba7ca4847e07c04f64d242a923e69f`. Render deployment: pending verification.
+
 ## 2 January 2027 — Team Builder button reliability
 - Audited and hardened create, select, rename, duplicate, delete and save workflows.
 - Added feedback for actions requiring a selected team and maintained selected-team state after updates.
