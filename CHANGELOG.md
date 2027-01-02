@@ -1,3 +1,10 @@
+## 2 January 2027 — Loomian Legacy Wiki sprite collection pipeline
+- Confirmed the current repository had no dedicated Loomian sprite directory or prior standalone sprite files; there was therefore no previous sprite collection to delete.
+- Added a GitHub Actions workflow that queries the Loomian Legacy Fandom MediaWiki API for each roster entry's `File:<Loomian>-menu.png` asset, downloads available PNGs, and writes a manifest with each wiki page and source image URL.
+- Added local sprite rendering to search results, team and opponent previews, the All Loomians dex, and battle cards. The UI hides missing images rather than substituting unrelated artwork.
+- Roster source: `data/loomians.json`; collection covers all current entries (398 at time of implementation).
+- GitHub: pending commit. GitHub Actions collection: pending. Render: pending.
+
 ## 2 January 2027 — Frontend startup repair
 - Fixed a stale event-handler binding to the removed `useProfile` control in `index.html`.
 - The missing element caused a runtime exception during script initialization, preventing later UI/data initialization. The binding is now conditional, so the removed control no longer blocks startup.
