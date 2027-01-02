@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+# Retry marker: import workflow is safe to rerun; existing sprite entries are preserved.\n#!/usr/bin/env python3
 """Import screenshot-derived Loomian sprites without replacing original wiki assets."""
 from pathlib import Path
 import json, re, shutil, zipfile
