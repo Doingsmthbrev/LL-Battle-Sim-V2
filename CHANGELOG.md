@@ -3,7 +3,7 @@
 - Added an explicit **End Training** control with confirmation; completed training data remains saved in the selected Player Profile.
 - Added named saved teams inside each Player Profile. Save, load and delete team presets; each preset retains its Loomians, moves, abilities, items, UPs and TPs. Partial teams (1–7 Loomians) are supported.
 - Updated the in-game Development Changelog and root `CHANGELOG.md`.
-- JavaScript syntax validation: pending. GitHub commit: pending; Render deployment: pending.
+- JavaScript syntax validation: passed for both script blocks (syntax check only; no interactive browser test). Implementation commit: `9733058bdc95927b3f3befc6ad44dd4822647eb3` · Render deployment: `dep-dcs6f0c0916s73ccplvg` — LIVE.
 ## 2 January 2027 — Searchable Player Profiles and simplified profile workspace
 - Renamed the main AI Profiles tab and Agent Profiles subtab to **Player Profiles**; updated the workspace heading and training selector terminology.
 - Added live search within each player's Training Sessions folder across session names, Loomians, move names, opponent actions, side and session date.
