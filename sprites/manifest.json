@@ -1,6 +1,6 @@
 {
   "sourceWiki": "https://loomian-legacy.fandom.com/",
-  "retrievalMethod": "Public MediaWiki Action API; individual Loomian page image listing plus known filename conventions; original PNG/WebP/GIF payloads retained",
+  "retrievalMethod": "Public MediaWiki Action API; standard file names, individual Loomian pages and sprite index pages; PNG/WebP/GIF payloads retained",
   "allowedVariants": [
     "base",
     "alpha",
@@ -4578,1158 +4578,1620 @@
   "missingEntries": [
     {
       "id": 146,
+      "name": "UNLISTED #146",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23146"
     },
     {
       "id": 147,
+      "name": "UNLISTED #147",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23147"
     },
     {
       "id": 148,
+      "name": "UNLISTED #148",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23148"
     },
     {
       "id": 149,
+      "name": "UNLISTED #149",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23149"
     },
     {
       "id": 150,
+      "name": "UNLISTED #150",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23150"
     },
     {
       "id": 151,
+      "name": "UNLISTED #151",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23151"
     },
     {
       "id": 152,
+      "name": "UNLISTED #152",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23152"
     },
     {
       "id": 175,
+      "name": "Lumello",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lumello"
     },
     {
       "id": 176,
+      "name": "Polypi",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Polypi"
     },
     {
       "id": 177,
+      "name": "Laphyra",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Laphyra"
     },
     {
       "id": 178,
+      "name": "Jellusa",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Jellusa"
     },
     {
       "id": 179,
+      "name": "Taoshi",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Taoshi"
     },
     {
       "id": 180,
+      "name": "Taoshinu",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Taoshinu"
     },
     {
       "id": 181,
+      "name": "Kittone",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kittone"
     },
     {
       "id": 182,
+      "name": "Lyricat",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lyricat"
     },
     {
       "id": 183,
+      "name": "Boonary",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Boonary"
     },
     {
       "id": 184,
+      "name": "Somata",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Somata"
     },
     {
       "id": 185,
+      "name": "Clionae",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Clionae"
     },
     {
       "id": 186,
+      "name": "Cinnaboo",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cinnaboo"
     },
     {
       "id": 187,
+      "name": "Cinnogre",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cinnogre"
     },
     {
       "id": 188,
+      "name": "Swirelle",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Swirelle"
     },
     {
       "id": 189,
+      "name": "Swishy",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Swishy"
     },
     {
       "id": 190,
+      "name": "Fiscarna",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Fiscarna"
     },
     {
       "id": 191,
+      "name": "Bunpuff",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Bunpuff"
     },
     {
       "id": 192,
+      "name": "Bunnecki",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Bunnecki"
     },
     {
       "id": 193,
+      "name": "Dractus",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dractus"
     },
     {
       "id": 194,
+      "name": "Frutress",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Frutress"
     },
     {
       "id": 195,
+      "name": "Seedrake",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Seedrake"
     },
     {
       "id": 196,
+      "name": "Volpup",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Volpup"
     },
     {
       "id": 197,
+      "name": "Halvantic",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Halvantic"
     },
     {
       "id": 198,
+      "name": "Impkin",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Impkin"
     },
     {
       "id": 199,
+      "name": "Grimmick",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Grimmick"
     },
     {
       "id": 200,
+      "name": "Imperior",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Imperior"
     },
     {
       "id": 201,
+      "name": "Mistlebud",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Mistlebud"
     },
     {
       "id": 202,
+      "name": "Hollibunch",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Hollibunch"
     },
     {
       "id": 203,
+      "name": "Cryocub",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cryocub"
     },
     {
       "id": 204,
+      "name": "Barbadger",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Barbadger"
     },
     {
       "id": 205,
+      "name": "Kyeggo",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kyeggo"
     },
     {
       "id": 206,
+      "name": "Doreggo",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Doreggo"
     },
     {
       "id": 207,
+      "name": "Dreggodyne",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dreggodyne"
     },
     {
       "id": 208,
+      "name": "Wispur",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wispur"
     },
     {
       "id": 209,
+      "name": "Lampurge",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lampurge"
     },
     {
       "id": 210,
+      "name": "Charonyx",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Charonyx"
     },
     {
       "id": 211,
+      "name": "Smoal",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Smoal"
     },
     {
       "id": 212,
+      "name": "Charkiln",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Charkiln"
     },
     {
       "id": 213,
+      "name": "Billoforge",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Billoforge"
     },
     {
       "id": 214,
+      "name": "Sherbot",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sherbot"
     },
     {
       "id": 215,
+      "name": "Llamba",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Llamba"
     },
     {
       "id": 216,
+      "name": "Choochew",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Choochew"
     },
     {
       "id": 217,
+      "name": "Loomala",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Loomala"
     },
     {
       "id": 218,
+      "name": "Fentern",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Fentern"
     },
     {
       "id": 219,
+      "name": "Weaselin",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Weaselin"
     },
     {
       "id": 220,
+      "name": "Singeel",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Singeel"
     },
     {
       "id": 221,
+      "name": "Moreel",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Moreel"
     },
     {
       "id": 222,
+      "name": "Crabushi",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Crabushi"
     },
     {
       "id": 223,
+      "name": "Crabtana",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Crabtana"
     },
     {
       "id": 224,
+      "name": "Teripod",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Teripod"
     },
     {
       "id": 225,
+      "name": "Teridescent",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Teridescent"
     },
     {
       "id": 226,
+      "name": "Skampi",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Skampi"
     },
     {
       "id": 227,
+      "name": "Prawnsu",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Prawnsu"
     },
     {
       "id": 228,
+      "name": "Shrimposte",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Shrimposte"
     },
     {
       "id": 229,
+      "name": "Dokan",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dokan"
     },
     {
       "id": 230,
+      "name": "Dokumori",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dokumori"
     },
     {
       "id": 231,
+      "name": "Mirrami",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Mirrami"
     },
     {
       "id": 232,
+      "name": "Mirraith",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Mirraith"
     },
     {
       "id": 233,
+      "name": "Thawmin",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Thawmin"
     },
     {
       "id": 234,
+      "name": "Leshent",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Leshent"
     },
     {
       "id": 235,
+      "name": "Kayute",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kayute"
     },
     {
       "id": 236,
+      "name": "Kayappa",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kayappa"
     },
     {
       "id": 237,
+      "name": "Kramboss",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kramboss"
     },
     {
       "id": 238,
+      "name": "Leopaw",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Leopaw"
     },
     {
       "id": 239,
+      "name": "Chienta",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Chienta"
     },
     {
       "id": 240,
+      "name": "Eyebrella",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Eyebrella"
     },
     {
       "id": 241,
+      "name": "Parasoul",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Parasoul"
     },
     {
       "id": 242,
+      "name": "Lissen",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lissen"
     },
     {
       "id": 243,
+      "name": "Biwarned",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Biwarned"
     },
     {
       "id": 244,
+      "name": "Lantot",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lantot"
     },
     {
       "id": 245,
+      "name": "Lantorch",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lantorch"
     },
     {
       "id": 246,
+      "name": "Milgoo",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Milgoo"
     },
     {
       "id": 247,
+      "name": "Rancidor",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Rancidor"
     },
     {
       "id": 248,
+      "name": "Nautling",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nautling"
     },
     {
       "id": 249,
+      "name": "Nautillect",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nautillect"
     },
     {
       "id": 250,
+      "name": "Naukout",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Naukout"
     },
     {
       "id": 251,
+      "name": "Yutiny",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Yutiny"
     },
     {
       "id": 252,
+      "name": "Yuteen",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Yuteen"
     },
     {
       "id": 253,
+      "name": "Yutyphoon",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Yutyphoon"
     },
     {
       "id": 254,
+      "name": "Venile",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Venile"
     },
     {
       "id": 255,
+      "name": "Verinox",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Verinox"
     },
     {
       "id": 256,
+      "name": "Verinosaur",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Verinosaur"
     },
     {
       "id": 257,
+      "name": "Nymvolt",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nymvolt"
     },
     {
       "id": 258,
+      "name": "Ohmbolt",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ohmbolt"
     },
     {
       "id": 259,
+      "name": "Plasmoth",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Plasmoth"
     },
     {
       "id": 260,
+      "name": "Cicalute",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cicalute"
     },
     {
       "id": 261,
+      "name": "Violana",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Violana"
     },
     {
       "id": 262,
+      "name": "Goswing",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Goswing"
     },
     {
       "id": 263,
+      "name": "Ganderveil",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ganderveil"
     },
     {
       "id": 264,
+      "name": "Banooh",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Banooh"
     },
     {
       "id": 265,
+      "name": "Banokey",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Banokey"
     },
     {
       "id": 266,
+      "name": "Spirwix",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Spirwix"
     },
     {
       "id": 267,
+      "name": "Malevowax",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Malevowax"
     },
     {
       "id": 268,
+      "name": "Grievestone",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Grievestone"
     },
     {
       "id": 269,
+      "name": "Obelost",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Obelost"
     },
     {
       "id": 270,
+      "name": "Jimby",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Jimby"
     },
     {
       "id": 271,
+      "name": "Piccolio",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Piccolio"
     },
     {
       "id": 272,
+      "name": "Wassel",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wassel"
     },
     {
       "id": 273,
+      "name": "Borealisk",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Borealisk"
     },
     {
       "id": 274,
+      "name": "Snicle",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snicle"
     },
     {
       "id": 275,
+      "name": "Slivyce",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Slivyce"
     },
     {
       "id": 276,
+      "name": "Nukichi",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nukichi"
     },
     {
       "id": 277,
+      "name": "Dainuki",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dainuki"
     },
     {
       "id": 278,
+      "name": "Terracolt",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Terracolt"
     },
     {
       "id": 279,
+      "name": "Broncotta",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Broncotta"
     },
     {
       "id": 280,
+      "name": "Minink",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Minink"
     },
     {
       "id": 281,
+      "name": "Erspring",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Erspring"
     },
     {
       "id": 282,
+      "name": "Wolkin",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wolkin"
     },
     {
       "id": 283,
+      "name": "Fenreign",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Fenreign"
     },
     {
       "id": 284,
+      "name": "Vermador",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Vermador"
     },
     {
       "id": 285,
+      "name": "Puppear",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Puppear"
     },
     {
       "id": 286,
+      "name": "Pubble",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pubble"
     },
     {
       "id": 287,
+      "name": "Pompamol",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pompamol"
     },
     {
       "id": 288,
+      "name": "Cubscoot",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cubscoot"
     },
     {
       "id": 289,
+      "name": "Grizzol",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Grizzol"
     },
     {
       "id": 290,
+      "name": "Grizurus",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Grizurus"
     },
     {
       "id": 291,
+      "name": "Larvoll",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Larvoll"
     },
     {
       "id": 292,
+      "name": "Helmant",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Helmant"
     },
     {
       "id": 293,
+      "name": "Regaliant",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Regaliant"
     },
     {
       "id": 294,
+      "name": "Spinette",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Spinette"
     },
     {
       "id": 295,
+      "name": "Spinder",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Spinder"
     },
     {
       "id": 296,
+      "name": "Silegant",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Silegant"
     },
     {
       "id": 297,
+      "name": "Trilobit",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Trilobit"
     },
     {
       "id": 298,
+      "name": "Skirmapod",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Skirmapod"
     },
     {
       "id": 299,
+      "name": "Curccul",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Curccul"
     },
     {
       "id": 300,
+      "name": "Culstrum",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Culstrum"
     },
     {
       "id": 301,
+      "name": "Culiosaur",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Culiosaur"
     },
     {
       "id": 302,
+      "name": "Esperae",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Esperae"
     },
     {
       "id": 303,
+      "name": "Infaella",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Infaella"
     },
     {
       "id": 304,
+      "name": "Ponite",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ponite"
     },
     {
       "id": 305,
+      "name": "Krystallion",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Krystallion"
     },
     {
       "id": 306,
+      "name": "Sylphairi",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sylphairi"
     },
     {
       "id": 307,
+      "name": "Sylphae",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sylphae"
     },
     {
       "id": 308,
+      "name": "Sylphyr",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sylphyr"
     },
     {
       "id": 309,
+      "name": "Humby",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Humby"
     },
     {
       "id": 310,
+      "name": "Kolipeep",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kolipeep"
     },
     {
       "id": 311,
+      "name": "Cubali",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cubali"
     },
     {
       "id": 312,
+      "name": "Psygris",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Psygris"
     },
     {
       "id": 313,
+      "name": "Arketta",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Arketta"
     },
     {
       "id": 314,
+      "name": "Brawfin",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Brawfin"
     },
     {
       "id": 315,
+      "name": "Gajahra",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Gajahra"
     },
     {
       "id": 316,
+      "name": "Glintera",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Glintera"
     },
     {
       "id": 317,
+      "name": "Noctulite",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Noctulite"
     },
     {
       "id": 318,
+      "name": "Bismyotis",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Bismyotis"
     },
     {
       "id": 319,
+      "name": "Pikbug",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pikbug"
     },
     {
       "id": 320,
+      "name": "Crawlley",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Crawlley"
     },
     {
       "id": 321,
+      "name": "Carapede",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Carapede"
     },
     {
       "id": 322,
+      "name": "Kumiro",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kumiro"
     },
     {
       "id": 323,
+      "name": "Vixumi",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Vixumi"
     },
     {
       "id": 324,
+      "name": "Vollops",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Vollops"
     },
     {
       "id": 325,
+      "name": "Snifflin",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snifflin"
     },
     {
       "id": 326,
+      "name": "Nostroll",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nostroll"
     },
     {
       "id": 327,
+      "name": "Svelpup",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Svelpup"
     },
     {
       "id": 328,
+      "name": "Sigleo",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sigleo"
     },
     {
       "id": 329,
+      "name": "Berserus",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Berserus"
     },
     {
       "id": 330,
+      "name": "Tadplode",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Tadplode"
     },
     {
       "id": 331,
+      "name": "Nitroad",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nitroad"
     },
     {
       "id": 332,
+      "name": "Snugguin",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snugguin"
     },
     {
       "id": 333,
+      "name": "Penguard",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Penguard"
     },
     {
       "id": 334,
+      "name": "Frigicrest",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Frigicrest"
     },
     {
       "id": 335,
+      "name": "Plasmite",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Plasmite"
     },
     {
       "id": 336,
+      "name": "Coagulex",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Coagulex"
     },
     {
       "id": 337,
+      "name": "Embryx",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Embryx"
     },
     {
       "id": 338,
+      "name": "Cocoonyx",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cocoonyx"
     },
     {
       "id": 339,
+      "name": "Archanox",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Archanox"
     },
     {
       "id": 340,
+      "name": "Koz-Moh",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Koz-Moh"
     },
     {
       "id": 341,
+      "name": "Ohni-On",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ohni-On"
     },
     {
       "id": 342,
+      "name": "Koz-Mech",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Koz-Mech"
     },
     {
       "id": 343,
+      "name": "Navilite",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Navilite"
     },
     {
       "id": 344,
+      "name": "Xenark",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Xenark"
     },
     {
       "id": 345,
+      "name": "Radiarc",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Radiarc"
     },
     {
       "id": 346,
+      "name": "Eagrim",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Eagrim"
     },
     {
       "id": 347,
+      "name": "Fowlgur",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Fowlgur"
     },
     {
       "id": 348,
+      "name": "Fulgurath",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Fulgurath"
     },
     {
       "id": 349,
+      "name": "Sprigna",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sprigna"
     },
     {
       "id": 350,
+      "name": "Kelpos",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kelpos"
     },
     {
       "id": 351,
+      "name": "Slugoona",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Slugoona"
     },
     {
       "id": 352,
+      "name": "Ignigrub",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ignigrub"
     },
     {
       "id": 353,
+      "name": "Caranade",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Caranade"
     },
     {
       "id": 354,
+      "name": "Stagnite",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Stagnite"
     },
     {
       "id": 355,
+      "name": "Mudmelo",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Mudmelo"
     },
     {
       "id": 356,
+      "name": "Chocolotl",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Chocolotl"
     },
     {
       "id": 357,
+      "name": "Smorasaur",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Smorasaur"
     },
     {
       "id": 358,
+      "name": "Steekey",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Steekey"
     },
     {
       "id": 359,
+      "name": "Clerimel",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Clerimel"
     },
     {
       "id": 360,
+      "name": "Coagulex",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Coagulex"
     },
     {
       "id": 361,
+      "name": "Embryx",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Embryx"
     },
     {
       "id": 362,
+      "name": "Cocoonyx",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cocoonyx"
     },
     {
       "id": 363,
+      "name": "Archanox",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Archanox"
     },
     {
       "id": 364,
+      "name": "Koz-Moh",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Koz-Moh"
     },
     {
       "id": 365,
+      "name": "Ohni-On",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ohni-On"
     },
     {
       "id": 366,
+      "name": "Koz-Mech",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Koz-Mech"
     },
     {
       "id": 367,
+      "name": "Duskit",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Duskit"
     },
     {
       "id": 368,
+      "name": "Ikazune",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ikazune"
     },
     {
       "id": 369,
+      "name": "Protogon",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Protogon"
     },
     {
       "id": 370,
+      "name": "Dakuda",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dakuda"
     },
     {
       "id": 371,
+      "name": "Yamashkigal",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Yamashkigal"
     },
     {
       "id": 372,
+      "name": "UNLISTED #372",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23372"
     },
     {
       "id": 373,
+      "name": "Cosmeleon",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cosmeleon"
     },
     {
       "id": 374,
+      "name": "Mutagon",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Mutagon"
     },
     {
       "id": 375,
+      "name": "Cephalops",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cephalops"
     },
     {
       "id": 376,
+      "name": "Elephage",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Elephage"
     },
     {
       "id": 377,
+      "name": "Phagenaut",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Phagenaut"
     },
     {
       "id": 378,
+      "name": "Glacadia",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Glacadia"
     },
     {
       "id": 379,
+      "name": "Arceros",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Arceros"
     },
     {
       "id": 380,
+      "name": "Novadeaus",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Novadeaus"
     },
     {
       "id": 381,
+      "name": "Morphezu",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Morphezu"
     },
     {
       "id": 382,
+      "name": "Behemoroth",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Behemoroth"
     },
     {
       "id": 383,
+      "name": "Leviatross",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Leviatross"
     },
     {
       "id": 384,
+      "name": "UNLISTED #384",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23384"
     },
     {
       "id": 385,
+      "name": "Cosmiore",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cosmiore"
     },
     {
       "id": 386,
+      "name": "Solnecta",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Solnecta"
     },
     {
       "id": 387,
+      "name": "Nymaurae",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nymaurae"
     },
     {
       "id": 388,
+      "name": "Nymesis",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nymesis"
     },
     {
       "id": 389,
+      "name": "Metronette",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Metronette"
     },
     {
       "id": 390,
+      "name": "Nevermare",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nevermare"
     },
     {
       "id": 391,
+      "name": "Gargolem",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Gargolem"
     },
     {
       "id": 392,
+      "name": "Odoyaga",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Odoyaga"
     },
     {
       "id": 393,
+      "name": "Gorgamat",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Gorgamat"
     },
     {
       "id": 394,
+      "name": "Wabalisc",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wabalisc"
     },
     {
       "id": 395,
+      "name": "Akhalos",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Akhalos"
     },
     {
       "id": 396,
+      "name": "Celesting",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Celesting"
     },
     {
       "id": 397,
+      "name": "Mimask",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Mimask"
     },
     {
       "id": 398,
+      "name": "Grimyuline",
       "variant": "base",
-      "reason": "No matching base image title found on individual page or standard file names"
+      "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Grimyuline"
     }
   ]
 }
