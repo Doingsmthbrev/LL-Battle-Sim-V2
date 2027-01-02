@@ -248,3 +248,14 @@ All dates are 2 January 2027 (project-local development date).
 - Dragging a slider or typing a number synchronises the adjacent control immediately. TP remains bounded to 0–200; UP remains bounded to 0–40.
 - Preserved the existing loadout data structure and saved-team/profile compatibility.
 - Frontend implementation commit: `b2fdeafca4630a00ea5b19dc9f931a18a93687cc`; Render deployment `dep-dcsebdp3iqcc7387niqg` — LIVE. Changelog documentation commit: pending deployment verification.
+
+## 2 January 2027 — Team Preview builder, stat readouts and Soul Burst reference
+- Restyled TP/UP range controls with grey tracks and light-blue thumbs.
+- Added level-50 calculated stat summaries to My Team and Opponent Team loadouts, using the existing battle-stat formula and showing each stat's difference from a 0-UP / 0-TP baseline.
+- Made TP/UP adjustment groups expandable and minimisable inside each loadout.
+- Reorganised My Team and Opponent Team into a more compact, side-by-side team-builder layout inspired by Pokémon Showdown while retaining the simulator's existing styling and data model.
+- Added a per-Loomian detail action in Loomipedia with type, base stats and ability descriptions. The bundled roster does not currently contain individual flavour descriptions; this is stated in the details panel rather than inventing text.
+- Reformatted `data/soul-burst-source.txt` into paired regular/Soul Burst comparison tables with abilities, Soul Moves and stat rows.
+- JavaScript syntax validation passed for the updated inline scripts.
+- GitHub implementation commits: `3899702`, `72590f2`, `4f4f331`, `06d6e06`, `2a704df`; Soul Burst table commits: `9be898f`, `bc245bf`.
+- Render deployment: pending verification.
