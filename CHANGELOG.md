@@ -151,3 +151,8 @@ All dates are 2 January 2027 (project-local development date).
 - Polished the responsive training controls and corrected team-side loadout assignment.
 - GitHub commits: `2853188b04cbffff964be887c79526767e4a78fe`, `95e174987b93e2154bc4c8680e966583bafef22a`, `e07a4fed7eb363c22a548b7dedf18218202c7485`.
 - Render deployment: LIVE after deployment `dep-dcs1iu67bikc73f8gg4g`; subsequent changelog commits deploy automatically.
+
+## 2 January 2027 — Screenshot sprite archives imported
+- Imported the supplied Base, Alpha and Gamma sprite PNGs for the roster ranges #090–265 and #266–398 into the bundled `sprites/` directory, preserving existing wiki-sourced assets and their provenance in `sprites/manifest.json`.
+- The importer skips any ID/variant already represented in the manifest and does not guess missing or ambiguous forms. Uploaded ZIP archives are removed after successful extraction to avoid keeping duplicate binary payloads in the repository.
+- GitHub Actions performs the import; Render deployment status is recorded after the frontend deploy is verified.

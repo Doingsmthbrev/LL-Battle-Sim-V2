@@ -8,7 +8,7 @@
     "halloween"
   ],
   "totalRosterEntries": 398,
-  "downloaded": 507,
+  "downloaded": 876,
   "missingBase": 231,
   "sprites": [
     {
@@ -4573,6 +4573,2958 @@
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lumica",
       "sourceFileTitle": "File:Lumica-Gamma-menu.png",
       "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/6/65/Lumica-Gamma-menu.png/revision/latest?cb=20220412232204"
+    },
+    {
+      "id": 266,
+      "name": "Spirwix",
+      "variant": "alpha",
+      "file": "sprites/266-spirwix-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 266,
+      "name": "Spirwix",
+      "variant": "base",
+      "file": "sprites/266-spirwix-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 266,
+      "name": "Spirwix",
+      "variant": "gamma",
+      "file": "sprites/266-spirwix-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 267,
+      "name": "Malevowax",
+      "variant": "alpha",
+      "file": "sprites/267-malevowax-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 267,
+      "name": "Malevowax",
+      "variant": "base",
+      "file": "sprites/267-malevowax-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 267,
+      "name": "Malevowax",
+      "variant": "gamma",
+      "file": "sprites/267-malevowax-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 268,
+      "name": "Grievestone",
+      "variant": "alpha",
+      "file": "sprites/268-grievestone-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 268,
+      "name": "Grievestone",
+      "variant": "base",
+      "file": "sprites/268-grievestone-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 268,
+      "name": "Grievestone",
+      "variant": "gamma",
+      "file": "sprites/268-grievestone-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 269,
+      "name": "Obelost",
+      "variant": "alpha",
+      "file": "sprites/269-obelost-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 269,
+      "name": "Obelost",
+      "variant": "base",
+      "file": "sprites/269-obelost-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 269,
+      "name": "Obelost",
+      "variant": "gamma",
+      "file": "sprites/269-obelost-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 270,
+      "name": "Jimby",
+      "variant": "alpha",
+      "file": "sprites/270-jimby-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 270,
+      "name": "Jimby",
+      "variant": "base",
+      "file": "sprites/270-jimby-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 270,
+      "name": "Jimby",
+      "variant": "gamma",
+      "file": "sprites/270-jimby-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 271,
+      "name": "Piccolio",
+      "variant": "alpha",
+      "file": "sprites/271-piccolio-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 271,
+      "name": "Piccolio",
+      "variant": "base",
+      "file": "sprites/271-piccolio-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 271,
+      "name": "Piccolio",
+      "variant": "gamma",
+      "file": "sprites/271-piccolio-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 272,
+      "name": "Wassel",
+      "variant": "alpha",
+      "file": "sprites/272-wassel-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 272,
+      "name": "Wassel",
+      "variant": "base",
+      "file": "sprites/272-wassel-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 272,
+      "name": "Wassel",
+      "variant": "gamma",
+      "file": "sprites/272-wassel-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 273,
+      "name": "Borealisk",
+      "variant": "alpha",
+      "file": "sprites/273-borealisk-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 273,
+      "name": "Borealisk",
+      "variant": "base",
+      "file": "sprites/273-borealisk-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 273,
+      "name": "Borealisk",
+      "variant": "gamma",
+      "file": "sprites/273-borealisk-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 274,
+      "name": "Snicle",
+      "variant": "alpha",
+      "file": "sprites/274-snicle-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 274,
+      "name": "Snicle",
+      "variant": "base",
+      "file": "sprites/274-snicle-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 274,
+      "name": "Snicle",
+      "variant": "gamma",
+      "file": "sprites/274-snicle-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 275,
+      "name": "Slivyce",
+      "variant": "alpha",
+      "file": "sprites/275-slivyce-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 275,
+      "name": "Slivyce",
+      "variant": "base",
+      "file": "sprites/275-slivyce-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 275,
+      "name": "Slivyce",
+      "variant": "gamma",
+      "file": "sprites/275-slivyce-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 276,
+      "name": "Nukichi",
+      "variant": "alpha",
+      "file": "sprites/276-nukichi-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 276,
+      "name": "Nukichi",
+      "variant": "base",
+      "file": "sprites/276-nukichi-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 276,
+      "name": "Nukichi",
+      "variant": "gamma",
+      "file": "sprites/276-nukichi-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 277,
+      "name": "Dainuki",
+      "variant": "alpha",
+      "file": "sprites/277-dainuki-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 277,
+      "name": "Dainuki",
+      "variant": "base",
+      "file": "sprites/277-dainuki-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 277,
+      "name": "Dainuki",
+      "variant": "gamma",
+      "file": "sprites/277-dainuki-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 278,
+      "name": "Terracolt",
+      "variant": "alpha",
+      "file": "sprites/278-terracolt-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 278,
+      "name": "Terracolt",
+      "variant": "base",
+      "file": "sprites/278-terracolt-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 278,
+      "name": "Terracolt",
+      "variant": "gamma",
+      "file": "sprites/278-terracolt-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 279,
+      "name": "Broncotta",
+      "variant": "alpha",
+      "file": "sprites/279-broncotta-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 279,
+      "name": "Broncotta",
+      "variant": "base",
+      "file": "sprites/279-broncotta-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 279,
+      "name": "Broncotta",
+      "variant": "gamma",
+      "file": "sprites/279-broncotta-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 280,
+      "name": "Minink",
+      "variant": "alpha",
+      "file": "sprites/280-minink-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 280,
+      "name": "Minink",
+      "variant": "base",
+      "file": "sprites/280-minink-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 280,
+      "name": "Minink",
+      "variant": "gamma",
+      "file": "sprites/280-minink-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 281,
+      "name": "Erspring",
+      "variant": "alpha",
+      "file": "sprites/281-erspring-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 281,
+      "name": "Erspring",
+      "variant": "base",
+      "file": "sprites/281-erspring-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 281,
+      "name": "Erspring",
+      "variant": "gamma",
+      "file": "sprites/281-erspring-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 282,
+      "name": "Wolkin",
+      "variant": "alpha",
+      "file": "sprites/282-wolkin-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 282,
+      "name": "Wolkin",
+      "variant": "base",
+      "file": "sprites/282-wolkin-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 282,
+      "name": "Wolkin",
+      "variant": "gamma",
+      "file": "sprites/282-wolkin-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 283,
+      "name": "Fenreign",
+      "variant": "alpha",
+      "file": "sprites/283-fenreign-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 283,
+      "name": "Fenreign",
+      "variant": "base",
+      "file": "sprites/283-fenreign-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 283,
+      "name": "Fenreign",
+      "variant": "gamma",
+      "file": "sprites/283-fenreign-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 284,
+      "name": "Vermador",
+      "variant": "alpha",
+      "file": "sprites/284-vermador-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 284,
+      "name": "Vermador",
+      "variant": "base",
+      "file": "sprites/284-vermador-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 284,
+      "name": "Vermador",
+      "variant": "gamma",
+      "file": "sprites/284-vermador-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 285,
+      "name": "Puppear",
+      "variant": "alpha",
+      "file": "sprites/285-puppear-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 285,
+      "name": "Puppear",
+      "variant": "base",
+      "file": "sprites/285-puppear-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 285,
+      "name": "Puppear",
+      "variant": "gamma",
+      "file": "sprites/285-puppear-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 286,
+      "name": "Pubble",
+      "variant": "alpha",
+      "file": "sprites/286-pubble-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 286,
+      "name": "Pubble",
+      "variant": "base",
+      "file": "sprites/286-pubble-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 286,
+      "name": "Pubble",
+      "variant": "gamma",
+      "file": "sprites/286-pubble-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 287,
+      "name": "Pompamol",
+      "variant": "alpha",
+      "file": "sprites/287-pompamol-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 287,
+      "name": "Pompamol",
+      "variant": "base",
+      "file": "sprites/287-pompamol-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 287,
+      "name": "Pompamol",
+      "variant": "gamma",
+      "file": "sprites/287-pompamol-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 288,
+      "name": "Cubscoot",
+      "variant": "alpha",
+      "file": "sprites/288-cubscoot-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 288,
+      "name": "Cubscoot",
+      "variant": "base",
+      "file": "sprites/288-cubscoot-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 288,
+      "name": "Cubscoot",
+      "variant": "gamma",
+      "file": "sprites/288-cubscoot-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 289,
+      "name": "Grizzol",
+      "variant": "alpha",
+      "file": "sprites/289-grizzol-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 289,
+      "name": "Grizzol",
+      "variant": "base",
+      "file": "sprites/289-grizzol-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 289,
+      "name": "Grizzol",
+      "variant": "gamma",
+      "file": "sprites/289-grizzol-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 290,
+      "name": "Grizurus",
+      "variant": "alpha",
+      "file": "sprites/290-grizurus-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 290,
+      "name": "Grizurus",
+      "variant": "base",
+      "file": "sprites/290-grizurus-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 290,
+      "name": "Grizurus",
+      "variant": "gamma",
+      "file": "sprites/290-grizurus-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 291,
+      "name": "Larvoll",
+      "variant": "alpha",
+      "file": "sprites/291-larvoll-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 291,
+      "name": "Larvoll",
+      "variant": "base",
+      "file": "sprites/291-larvoll-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 291,
+      "name": "Larvoll",
+      "variant": "gamma",
+      "file": "sprites/291-larvoll-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 292,
+      "name": "Helmant",
+      "variant": "alpha",
+      "file": "sprites/292-helmant-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 292,
+      "name": "Helmant",
+      "variant": "base",
+      "file": "sprites/292-helmant-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 292,
+      "name": "Helmant",
+      "variant": "gamma",
+      "file": "sprites/292-helmant-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 293,
+      "name": "Regaliant",
+      "variant": "alpha",
+      "file": "sprites/293-regaliant-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 293,
+      "name": "Regaliant",
+      "variant": "base",
+      "file": "sprites/293-regaliant-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 293,
+      "name": "Regaliant",
+      "variant": "gamma",
+      "file": "sprites/293-regaliant-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 294,
+      "name": "Spinette",
+      "variant": "alpha",
+      "file": "sprites/294-spinette-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 294,
+      "name": "Spinette",
+      "variant": "base",
+      "file": "sprites/294-spinette-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 294,
+      "name": "Spinette",
+      "variant": "gamma",
+      "file": "sprites/294-spinette-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 295,
+      "name": "Spinder",
+      "variant": "alpha",
+      "file": "sprites/295-spinder-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 295,
+      "name": "Spinder",
+      "variant": "base",
+      "file": "sprites/295-spinder-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 295,
+      "name": "Spinder",
+      "variant": "gamma",
+      "file": "sprites/295-spinder-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 296,
+      "name": "Silegant",
+      "variant": "alpha",
+      "file": "sprites/296-silegant-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 296,
+      "name": "Silegant",
+      "variant": "base",
+      "file": "sprites/296-silegant-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 296,
+      "name": "Silegant",
+      "variant": "gamma",
+      "file": "sprites/296-silegant-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 297,
+      "name": "Trilobit",
+      "variant": "alpha",
+      "file": "sprites/297-trilobit-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 297,
+      "name": "Trilobit",
+      "variant": "base",
+      "file": "sprites/297-trilobit-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 297,
+      "name": "Trilobit",
+      "variant": "gamma",
+      "file": "sprites/297-trilobit-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 298,
+      "name": "Skirmapod",
+      "variant": "alpha",
+      "file": "sprites/298-skirmapod-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 298,
+      "name": "Skirmapod",
+      "variant": "base",
+      "file": "sprites/298-skirmapod-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 298,
+      "name": "Skirmapod",
+      "variant": "gamma",
+      "file": "sprites/298-skirmapod-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 299,
+      "name": "Curccul",
+      "variant": "alpha",
+      "file": "sprites/299-curccul-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 299,
+      "name": "Curccul",
+      "variant": "base",
+      "file": "sprites/299-curccul-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 299,
+      "name": "Curccul",
+      "variant": "gamma",
+      "file": "sprites/299-curccul-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 300,
+      "name": "Culstrum",
+      "variant": "alpha",
+      "file": "sprites/300-culstrum-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 300,
+      "name": "Culstrum",
+      "variant": "base",
+      "file": "sprites/300-culstrum-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 300,
+      "name": "Culstrum",
+      "variant": "gamma",
+      "file": "sprites/300-culstrum-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 301,
+      "name": "Culiosaur",
+      "variant": "alpha",
+      "file": "sprites/301-culiosaur-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 301,
+      "name": "Culiosaur",
+      "variant": "base",
+      "file": "sprites/301-culiosaur-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 301,
+      "name": "Culiosaur",
+      "variant": "gamma",
+      "file": "sprites/301-culiosaur-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 302,
+      "name": "Esperae",
+      "variant": "alpha",
+      "file": "sprites/302-esperae-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 302,
+      "name": "Esperae",
+      "variant": "base",
+      "file": "sprites/302-esperae-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 302,
+      "name": "Esperae",
+      "variant": "gamma",
+      "file": "sprites/302-esperae-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 303,
+      "name": "Infaella",
+      "variant": "alpha",
+      "file": "sprites/303-infaella-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 303,
+      "name": "Infaella",
+      "variant": "base",
+      "file": "sprites/303-infaella-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 303,
+      "name": "Infaella",
+      "variant": "gamma",
+      "file": "sprites/303-infaella-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 304,
+      "name": "Ponite",
+      "variant": "alpha",
+      "file": "sprites/304-ponite-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 304,
+      "name": "Ponite",
+      "variant": "base",
+      "file": "sprites/304-ponite-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 304,
+      "name": "Ponite",
+      "variant": "gamma",
+      "file": "sprites/304-ponite-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 305,
+      "name": "Krystallion",
+      "variant": "alpha",
+      "file": "sprites/305-krystallion-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 305,
+      "name": "Krystallion",
+      "variant": "base",
+      "file": "sprites/305-krystallion-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 305,
+      "name": "Krystallion",
+      "variant": "gamma",
+      "file": "sprites/305-krystallion-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 306,
+      "name": "Sylphairi",
+      "variant": "alpha",
+      "file": "sprites/306-sylphairi-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 306,
+      "name": "Sylphairi",
+      "variant": "base",
+      "file": "sprites/306-sylphairi-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 306,
+      "name": "Sylphairi",
+      "variant": "gamma",
+      "file": "sprites/306-sylphairi-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 307,
+      "name": "Sylphae",
+      "variant": "alpha",
+      "file": "sprites/307-sylphae-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 307,
+      "name": "Sylphae",
+      "variant": "base",
+      "file": "sprites/307-sylphae-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 307,
+      "name": "Sylphae",
+      "variant": "gamma",
+      "file": "sprites/307-sylphae-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 308,
+      "name": "Sylphyr",
+      "variant": "alpha",
+      "file": "sprites/308-sylphyr-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 308,
+      "name": "Sylphyr",
+      "variant": "base",
+      "file": "sprites/308-sylphyr-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 308,
+      "name": "Sylphyr",
+      "variant": "gamma",
+      "file": "sprites/308-sylphyr-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 309,
+      "name": "Humby",
+      "variant": "alpha",
+      "file": "sprites/309-humby-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 309,
+      "name": "Humby",
+      "variant": "base",
+      "file": "sprites/309-humby-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 309,
+      "name": "Humby",
+      "variant": "gamma",
+      "file": "sprites/309-humby-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 310,
+      "name": "Kolipeep",
+      "variant": "alpha",
+      "file": "sprites/310-kolipeep-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 310,
+      "name": "Kolipeep",
+      "variant": "base",
+      "file": "sprites/310-kolipeep-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 310,
+      "name": "Kolipeep",
+      "variant": "gamma",
+      "file": "sprites/310-kolipeep-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 311,
+      "name": "Cubali",
+      "variant": "alpha",
+      "file": "sprites/311-cubali-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 311,
+      "name": "Cubali",
+      "variant": "base",
+      "file": "sprites/311-cubali-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 311,
+      "name": "Cubali",
+      "variant": "gamma",
+      "file": "sprites/311-cubali-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 312,
+      "name": "Psygris",
+      "variant": "alpha",
+      "file": "sprites/312-psygris-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 312,
+      "name": "Psygris",
+      "variant": "base",
+      "file": "sprites/312-psygris-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 312,
+      "name": "Psygris",
+      "variant": "gamma",
+      "file": "sprites/312-psygris-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 313,
+      "name": "Arketta",
+      "variant": "alpha",
+      "file": "sprites/313-arketta-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 313,
+      "name": "Arketta",
+      "variant": "base",
+      "file": "sprites/313-arketta-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 313,
+      "name": "Arketta",
+      "variant": "gamma",
+      "file": "sprites/313-arketta-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 314,
+      "name": "Brawfin",
+      "variant": "alpha",
+      "file": "sprites/314-brawfin-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 314,
+      "name": "Brawfin",
+      "variant": "base",
+      "file": "sprites/314-brawfin-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 314,
+      "name": "Brawfin",
+      "variant": "gamma",
+      "file": "sprites/314-brawfin-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 315,
+      "name": "Gajahra",
+      "variant": "alpha",
+      "file": "sprites/315-gajahra-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 315,
+      "name": "Gajahra",
+      "variant": "base",
+      "file": "sprites/315-gajahra-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 315,
+      "name": "Gajahra",
+      "variant": "gamma",
+      "file": "sprites/315-gajahra-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 316,
+      "name": "Glintera",
+      "variant": "alpha",
+      "file": "sprites/316-glintera-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 316,
+      "name": "Glintera",
+      "variant": "base",
+      "file": "sprites/316-glintera-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 316,
+      "name": "Glintera",
+      "variant": "gamma",
+      "file": "sprites/316-glintera-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 317,
+      "name": "Noctulite",
+      "variant": "alpha",
+      "file": "sprites/317-noctulite-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 317,
+      "name": "Noctulite",
+      "variant": "base",
+      "file": "sprites/317-noctulite-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 317,
+      "name": "Noctulite",
+      "variant": "gamma",
+      "file": "sprites/317-noctulite-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 318,
+      "name": "Bismyotis",
+      "variant": "alpha",
+      "file": "sprites/318-bismyotis-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 318,
+      "name": "Bismyotis",
+      "variant": "base",
+      "file": "sprites/318-bismyotis-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 318,
+      "name": "Bismyotis",
+      "variant": "gamma",
+      "file": "sprites/318-bismyotis-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 319,
+      "name": "Pikbug",
+      "variant": "alpha",
+      "file": "sprites/319-pikbug-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 319,
+      "name": "Pikbug",
+      "variant": "base",
+      "file": "sprites/319-pikbug-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 319,
+      "name": "Pikbug",
+      "variant": "gamma",
+      "file": "sprites/319-pikbug-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 320,
+      "name": "Crawlley",
+      "variant": "alpha",
+      "file": "sprites/320-crawlley-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 320,
+      "name": "Crawlley",
+      "variant": "base",
+      "file": "sprites/320-crawlley-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 320,
+      "name": "Crawlley",
+      "variant": "gamma",
+      "file": "sprites/320-crawlley-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 321,
+      "name": "Carapede",
+      "variant": "alpha",
+      "file": "sprites/321-carapede-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 321,
+      "name": "Carapede",
+      "variant": "base",
+      "file": "sprites/321-carapede-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 321,
+      "name": "Carapede",
+      "variant": "gamma",
+      "file": "sprites/321-carapede-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 322,
+      "name": "Kumiro",
+      "variant": "alpha",
+      "file": "sprites/322-kumiro-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 322,
+      "name": "Kumiro",
+      "variant": "base",
+      "file": "sprites/322-kumiro-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 322,
+      "name": "Kumiro",
+      "variant": "gamma",
+      "file": "sprites/322-kumiro-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 323,
+      "name": "Vixumi",
+      "variant": "alpha",
+      "file": "sprites/323-vixumi-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 323,
+      "name": "Vixumi",
+      "variant": "base",
+      "file": "sprites/323-vixumi-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 323,
+      "name": "Vixumi",
+      "variant": "gamma",
+      "file": "sprites/323-vixumi-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 324,
+      "name": "Vollops",
+      "variant": "alpha",
+      "file": "sprites/324-vollops-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 324,
+      "name": "Vollops",
+      "variant": "base",
+      "file": "sprites/324-vollops-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 324,
+      "name": "Vollops",
+      "variant": "gamma",
+      "file": "sprites/324-vollops-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 325,
+      "name": "Snifflin",
+      "variant": "alpha",
+      "file": "sprites/325-snifflin-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 325,
+      "name": "Snifflin",
+      "variant": "base",
+      "file": "sprites/325-snifflin-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 325,
+      "name": "Snifflin",
+      "variant": "gamma",
+      "file": "sprites/325-snifflin-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 326,
+      "name": "Nostroll",
+      "variant": "alpha",
+      "file": "sprites/326-nostroll-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 326,
+      "name": "Nostroll",
+      "variant": "base",
+      "file": "sprites/326-nostroll-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 326,
+      "name": "Nostroll",
+      "variant": "gamma",
+      "file": "sprites/326-nostroll-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 327,
+      "name": "Svelpup",
+      "variant": "alpha",
+      "file": "sprites/327-svelpup-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 327,
+      "name": "Svelpup",
+      "variant": "base",
+      "file": "sprites/327-svelpup-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 327,
+      "name": "Svelpup",
+      "variant": "gamma",
+      "file": "sprites/327-svelpup-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 328,
+      "name": "Sigleo",
+      "variant": "alpha",
+      "file": "sprites/328-sigleo-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 328,
+      "name": "Sigleo",
+      "variant": "base",
+      "file": "sprites/328-sigleo-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 328,
+      "name": "Sigleo",
+      "variant": "gamma",
+      "file": "sprites/328-sigleo-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 329,
+      "name": "Berserus",
+      "variant": "alpha",
+      "file": "sprites/329-berserus-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 329,
+      "name": "Berserus",
+      "variant": "base",
+      "file": "sprites/329-berserus-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 329,
+      "name": "Berserus",
+      "variant": "gamma",
+      "file": "sprites/329-berserus-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 330,
+      "name": "Tadplode",
+      "variant": "alpha",
+      "file": "sprites/330-tadplode-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 330,
+      "name": "Tadplode",
+      "variant": "base",
+      "file": "sprites/330-tadplode-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 330,
+      "name": "Tadplode",
+      "variant": "gamma",
+      "file": "sprites/330-tadplode-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 331,
+      "name": "Nitroad",
+      "variant": "alpha",
+      "file": "sprites/331-nitroad-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 331,
+      "name": "Nitroad",
+      "variant": "base",
+      "file": "sprites/331-nitroad-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 331,
+      "name": "Nitroad",
+      "variant": "gamma",
+      "file": "sprites/331-nitroad-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 332,
+      "name": "Snugguin",
+      "variant": "alpha",
+      "file": "sprites/332-snugguin-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 332,
+      "name": "Snugguin",
+      "variant": "base",
+      "file": "sprites/332-snugguin-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 332,
+      "name": "Snugguin",
+      "variant": "gamma",
+      "file": "sprites/332-snugguin-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 333,
+      "name": "Penguard",
+      "variant": "alpha",
+      "file": "sprites/333-penguard-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 333,
+      "name": "Penguard",
+      "variant": "base",
+      "file": "sprites/333-penguard-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 333,
+      "name": "Penguard",
+      "variant": "gamma",
+      "file": "sprites/333-penguard-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 334,
+      "name": "Frigicrest",
+      "variant": "alpha",
+      "file": "sprites/334-frigicrest-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 334,
+      "name": "Frigicrest",
+      "variant": "base",
+      "file": "sprites/334-frigicrest-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 334,
+      "name": "Frigicrest",
+      "variant": "gamma",
+      "file": "sprites/334-frigicrest-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 335,
+      "name": "Plasmite",
+      "variant": "alpha",
+      "file": "sprites/335-plasmite-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 335,
+      "name": "Plasmite",
+      "variant": "base",
+      "file": "sprites/335-plasmite-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 335,
+      "name": "Plasmite",
+      "variant": "gamma",
+      "file": "sprites/335-plasmite-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 336,
+      "name": "Coagulex",
+      "variant": "alpha",
+      "file": "sprites/336-coagulex-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 336,
+      "name": "Coagulex",
+      "variant": "base",
+      "file": "sprites/336-coagulex-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 336,
+      "name": "Coagulex",
+      "variant": "gamma",
+      "file": "sprites/336-coagulex-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 337,
+      "name": "Embryx",
+      "variant": "alpha",
+      "file": "sprites/337-embryx-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 337,
+      "name": "Embryx",
+      "variant": "base",
+      "file": "sprites/337-embryx-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 337,
+      "name": "Embryx",
+      "variant": "gamma",
+      "file": "sprites/337-embryx-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 338,
+      "name": "Cocoonyx",
+      "variant": "alpha",
+      "file": "sprites/338-cocoonyx-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 338,
+      "name": "Cocoonyx",
+      "variant": "base",
+      "file": "sprites/338-cocoonyx-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 338,
+      "name": "Cocoonyx",
+      "variant": "gamma",
+      "file": "sprites/338-cocoonyx-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 339,
+      "name": "Archanox",
+      "variant": "alpha",
+      "file": "sprites/339-archanox-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 339,
+      "name": "Archanox",
+      "variant": "base",
+      "file": "sprites/339-archanox-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 339,
+      "name": "Archanox",
+      "variant": "gamma",
+      "file": "sprites/339-archanox-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 340,
+      "name": "Koz Moh",
+      "variant": "alpha",
+      "file": "sprites/340-koz-moh-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 340,
+      "name": "Koz Moh",
+      "variant": "base",
+      "file": "sprites/340-koz-moh-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 340,
+      "name": "Koz Moh",
+      "variant": "gamma",
+      "file": "sprites/340-koz-moh-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 341,
+      "name": "Ohni On",
+      "variant": "alpha",
+      "file": "sprites/341-ohni-on-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 341,
+      "name": "Ohni On",
+      "variant": "base",
+      "file": "sprites/341-ohni-on-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 341,
+      "name": "Ohni On",
+      "variant": "gamma",
+      "file": "sprites/341-ohni-on-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 342,
+      "name": "Koz Mech",
+      "variant": "alpha",
+      "file": "sprites/342-koz-mech-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 342,
+      "name": "Koz Mech",
+      "variant": "base",
+      "file": "sprites/342-koz-mech-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 342,
+      "name": "Koz Mech",
+      "variant": "gamma",
+      "file": "sprites/342-koz-mech-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 343,
+      "name": "Navilite",
+      "variant": "alpha",
+      "file": "sprites/343-navilite-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 343,
+      "name": "Navilite",
+      "variant": "base",
+      "file": "sprites/343-navilite-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 343,
+      "name": "Navilite",
+      "variant": "gamma",
+      "file": "sprites/343-navilite-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 344,
+      "name": "Xenark",
+      "variant": "alpha",
+      "file": "sprites/344-xenark-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 344,
+      "name": "Xenark",
+      "variant": "base",
+      "file": "sprites/344-xenark-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 344,
+      "name": "Xenark",
+      "variant": "gamma",
+      "file": "sprites/344-xenark-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 345,
+      "name": "Radiarc",
+      "variant": "alpha",
+      "file": "sprites/345-radiarc-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 345,
+      "name": "Radiarc",
+      "variant": "base",
+      "file": "sprites/345-radiarc-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 345,
+      "name": "Radiarc",
+      "variant": "gamma",
+      "file": "sprites/345-radiarc-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 346,
+      "name": "Eagrim",
+      "variant": "alpha",
+      "file": "sprites/346-eagrim-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 346,
+      "name": "Eagrim",
+      "variant": "base",
+      "file": "sprites/346-eagrim-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 346,
+      "name": "Eagrim",
+      "variant": "gamma",
+      "file": "sprites/346-eagrim-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 347,
+      "name": "Fowlgur",
+      "variant": "alpha",
+      "file": "sprites/347-fowlgur-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 347,
+      "name": "Fowlgur",
+      "variant": "base",
+      "file": "sprites/347-fowlgur-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 347,
+      "name": "Fowlgur",
+      "variant": "gamma",
+      "file": "sprites/347-fowlgur-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 348,
+      "name": "Fulgurath",
+      "variant": "alpha",
+      "file": "sprites/348-fulgurath-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 348,
+      "name": "Fulgurath",
+      "variant": "base",
+      "file": "sprites/348-fulgurath-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 348,
+      "name": "Fulgurath",
+      "variant": "gamma",
+      "file": "sprites/348-fulgurath-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 349,
+      "name": "Sprigna",
+      "variant": "alpha",
+      "file": "sprites/349-sprigna-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 349,
+      "name": "Sprigna",
+      "variant": "base",
+      "file": "sprites/349-sprigna-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 349,
+      "name": "Sprigna",
+      "variant": "gamma",
+      "file": "sprites/349-sprigna-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 350,
+      "name": "Kelpos",
+      "variant": "alpha",
+      "file": "sprites/350-kelpos-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 350,
+      "name": "Kelpos",
+      "variant": "base",
+      "file": "sprites/350-kelpos-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 350,
+      "name": "Kelpos",
+      "variant": "gamma",
+      "file": "sprites/350-kelpos-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 351,
+      "name": "Slugoona",
+      "variant": "alpha",
+      "file": "sprites/351-slugoona-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 351,
+      "name": "Slugoona",
+      "variant": "base",
+      "file": "sprites/351-slugoona-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 351,
+      "name": "Slugoona",
+      "variant": "gamma",
+      "file": "sprites/351-slugoona-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 352,
+      "name": "Ignigrub",
+      "variant": "alpha",
+      "file": "sprites/352-ignigrub-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 352,
+      "name": "Ignigrub",
+      "variant": "base",
+      "file": "sprites/352-ignigrub-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 352,
+      "name": "Ignigrub",
+      "variant": "gamma",
+      "file": "sprites/352-ignigrub-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 353,
+      "name": "Caranade",
+      "variant": "alpha",
+      "file": "sprites/353-caranade-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 353,
+      "name": "Caranade",
+      "variant": "base",
+      "file": "sprites/353-caranade-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 353,
+      "name": "Caranade",
+      "variant": "gamma",
+      "file": "sprites/353-caranade-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 354,
+      "name": "Stagnite",
+      "variant": "alpha",
+      "file": "sprites/354-stagnite-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 354,
+      "name": "Stagnite",
+      "variant": "base",
+      "file": "sprites/354-stagnite-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 354,
+      "name": "Stagnite",
+      "variant": "gamma",
+      "file": "sprites/354-stagnite-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 355,
+      "name": "Mudmelo",
+      "variant": "alpha",
+      "file": "sprites/355-mudmelo-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 355,
+      "name": "Mudmelo",
+      "variant": "base",
+      "file": "sprites/355-mudmelo-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 355,
+      "name": "Mudmelo",
+      "variant": "gamma",
+      "file": "sprites/355-mudmelo-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 356,
+      "name": "Chocolotl",
+      "variant": "alpha",
+      "file": "sprites/356-chocolotl-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 356,
+      "name": "Chocolotl",
+      "variant": "base",
+      "file": "sprites/356-chocolotl-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 356,
+      "name": "Chocolotl",
+      "variant": "gamma",
+      "file": "sprites/356-chocolotl-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 357,
+      "name": "Smorasaur",
+      "variant": "alpha",
+      "file": "sprites/357-smorasaur-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 357,
+      "name": "Smorasaur",
+      "variant": "base",
+      "file": "sprites/357-smorasaur-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 357,
+      "name": "Smorasaur",
+      "variant": "gamma",
+      "file": "sprites/357-smorasaur-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 358,
+      "name": "Steekey",
+      "variant": "alpha",
+      "file": "sprites/358-steekey-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 358,
+      "name": "Steekey",
+      "variant": "base",
+      "file": "sprites/358-steekey-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 358,
+      "name": "Steekey",
+      "variant": "gamma",
+      "file": "sprites/358-steekey-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 359,
+      "name": "Clerimel",
+      "variant": "alpha",
+      "file": "sprites/359-clerimel-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 359,
+      "name": "Clerimel",
+      "variant": "base",
+      "file": "sprites/359-clerimel-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 359,
+      "name": "Clerimel",
+      "variant": "gamma",
+      "file": "sprites/359-clerimel-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 367,
+      "name": "Duskit",
+      "variant": "alpha",
+      "file": "sprites/367-duskit-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 367,
+      "name": "Duskit",
+      "variant": "base",
+      "file": "sprites/367-duskit-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 367,
+      "name": "Duskit",
+      "variant": "gamma",
+      "file": "sprites/367-duskit-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 368,
+      "name": "Ikazune",
+      "variant": "alpha",
+      "file": "sprites/368-ikazune-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 368,
+      "name": "Ikazune",
+      "variant": "base",
+      "file": "sprites/368-ikazune-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 368,
+      "name": "Ikazune",
+      "variant": "gamma",
+      "file": "sprites/368-ikazune-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 369,
+      "name": "Protogon",
+      "variant": "alpha",
+      "file": "sprites/369-protogon-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 369,
+      "name": "Protogon",
+      "variant": "base",
+      "file": "sprites/369-protogon-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 369,
+      "name": "Protogon",
+      "variant": "gamma",
+      "file": "sprites/369-protogon-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 370,
+      "name": "Dakuda",
+      "variant": "alpha",
+      "file": "sprites/370-dakuda-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 370,
+      "name": "Dakuda",
+      "variant": "base",
+      "file": "sprites/370-dakuda-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 370,
+      "name": "Dakuda",
+      "variant": "gamma",
+      "file": "sprites/370-dakuda-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 371,
+      "name": "Yamashkigal",
+      "variant": "alpha",
+      "file": "sprites/371-yamashkigal-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 371,
+      "name": "Yamashkigal",
+      "variant": "base",
+      "file": "sprites/371-yamashkigal-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 371,
+      "name": "Yamashkigal",
+      "variant": "gamma",
+      "file": "sprites/371-yamashkigal-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 373,
+      "name": "Cosmeleon",
+      "variant": "alpha",
+      "file": "sprites/373-cosmeleon-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 373,
+      "name": "Cosmeleon",
+      "variant": "base",
+      "file": "sprites/373-cosmeleon-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 373,
+      "name": "Cosmeleon",
+      "variant": "gamma",
+      "file": "sprites/373-cosmeleon-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 374,
+      "name": "Mutagon",
+      "variant": "alpha",
+      "file": "sprites/374-mutagon-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 374,
+      "name": "Mutagon",
+      "variant": "base",
+      "file": "sprites/374-mutagon-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 374,
+      "name": "Mutagon",
+      "variant": "gamma",
+      "file": "sprites/374-mutagon-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 375,
+      "name": "Cephalops",
+      "variant": "alpha",
+      "file": "sprites/375-cephalops-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 375,
+      "name": "Cephalops",
+      "variant": "base",
+      "file": "sprites/375-cephalops-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 375,
+      "name": "Cephalops",
+      "variant": "gamma",
+      "file": "sprites/375-cephalops-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 376,
+      "name": "Elephage",
+      "variant": "alpha",
+      "file": "sprites/376-elephage-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 376,
+      "name": "Elephage",
+      "variant": "base",
+      "file": "sprites/376-elephage-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 376,
+      "name": "Elephage",
+      "variant": "gamma",
+      "file": "sprites/376-elephage-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 377,
+      "name": "Phagenaut",
+      "variant": "alpha",
+      "file": "sprites/377-phagenaut-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 377,
+      "name": "Phagenaut",
+      "variant": "base",
+      "file": "sprites/377-phagenaut-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 377,
+      "name": "Phagenaut",
+      "variant": "gamma",
+      "file": "sprites/377-phagenaut-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 378,
+      "name": "Glacadia",
+      "variant": "alpha",
+      "file": "sprites/378-glacadia-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 378,
+      "name": "Glacadia",
+      "variant": "base",
+      "file": "sprites/378-glacadia-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 378,
+      "name": "Glacadia",
+      "variant": "gamma",
+      "file": "sprites/378-glacadia-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 379,
+      "name": "Arceros",
+      "variant": "alpha",
+      "file": "sprites/379-arceros-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 379,
+      "name": "Arceros",
+      "variant": "base",
+      "file": "sprites/379-arceros-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 379,
+      "name": "Arceros",
+      "variant": "gamma",
+      "file": "sprites/379-arceros-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 380,
+      "name": "Novadeaus",
+      "variant": "alpha",
+      "file": "sprites/380-novadeaus-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 380,
+      "name": "Novadeaus",
+      "variant": "base",
+      "file": "sprites/380-novadeaus-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 380,
+      "name": "Novadeaus",
+      "variant": "gamma",
+      "file": "sprites/380-novadeaus-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 381,
+      "name": "Morphezu",
+      "variant": "alpha",
+      "file": "sprites/381-morphezu-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 381,
+      "name": "Morphezu",
+      "variant": "base",
+      "file": "sprites/381-morphezu-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 381,
+      "name": "Morphezu",
+      "variant": "gamma",
+      "file": "sprites/381-morphezu-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 382,
+      "name": "Behemoroth",
+      "variant": "alpha",
+      "file": "sprites/382-behemoroth-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 382,
+      "name": "Behemoroth",
+      "variant": "base",
+      "file": "sprites/382-behemoroth-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 382,
+      "name": "Behemoroth",
+      "variant": "gamma",
+      "file": "sprites/382-behemoroth-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 383,
+      "name": "Leviatross",
+      "variant": "alpha",
+      "file": "sprites/383-leviatross-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 383,
+      "name": "Leviatross",
+      "variant": "base",
+      "file": "sprites/383-leviatross-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 383,
+      "name": "Leviatross",
+      "variant": "gamma",
+      "file": "sprites/383-leviatross-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 386,
+      "name": "Solnecta",
+      "variant": "alpha",
+      "file": "sprites/386-solnecta-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 386,
+      "name": "Solnecta",
+      "variant": "base",
+      "file": "sprites/386-solnecta-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 386,
+      "name": "Solnecta",
+      "variant": "gamma",
+      "file": "sprites/386-solnecta-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 387,
+      "name": "Nymaurae",
+      "variant": "alpha",
+      "file": "sprites/387-nymaurae-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 387,
+      "name": "Nymaurae",
+      "variant": "base",
+      "file": "sprites/387-nymaurae-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 387,
+      "name": "Nymaurae",
+      "variant": "gamma",
+      "file": "sprites/387-nymaurae-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 388,
+      "name": "Nymesis",
+      "variant": "alpha",
+      "file": "sprites/388-nymesis-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 388,
+      "name": "Nymesis",
+      "variant": "base",
+      "file": "sprites/388-nymesis-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 388,
+      "name": "Nymesis",
+      "variant": "gamma",
+      "file": "sprites/388-nymesis-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 389,
+      "name": "Metronette",
+      "variant": "alpha",
+      "file": "sprites/389-metronette-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 389,
+      "name": "Metronette",
+      "variant": "base",
+      "file": "sprites/389-metronette-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 389,
+      "name": "Metronette",
+      "variant": "gamma",
+      "file": "sprites/389-metronette-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 390,
+      "name": "Nevermare",
+      "variant": "alpha",
+      "file": "sprites/390-nevermare-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 390,
+      "name": "Nevermare",
+      "variant": "base",
+      "file": "sprites/390-nevermare-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 390,
+      "name": "Nevermare",
+      "variant": "gamma",
+      "file": "sprites/390-nevermare-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 391,
+      "name": "Gargolem",
+      "variant": "alpha",
+      "file": "sprites/391-gargolem-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 391,
+      "name": "Gargolem",
+      "variant": "base",
+      "file": "sprites/391-gargolem-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 391,
+      "name": "Gargolem",
+      "variant": "gamma",
+      "file": "sprites/391-gargolem-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 392,
+      "name": "Odoyaga",
+      "variant": "alpha",
+      "file": "sprites/392-odoyaga-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 392,
+      "name": "Odoyaga",
+      "variant": "base",
+      "file": "sprites/392-odoyaga-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 392,
+      "name": "Odoyaga",
+      "variant": "gamma",
+      "file": "sprites/392-odoyaga-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 393,
+      "name": "Gorgamat",
+      "variant": "alpha",
+      "file": "sprites/393-gorgamat-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 393,
+      "name": "Gorgamat",
+      "variant": "base",
+      "file": "sprites/393-gorgamat-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 393,
+      "name": "Gorgamat",
+      "variant": "gamma",
+      "file": "sprites/393-gorgamat-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 394,
+      "name": "Wabalisc",
+      "variant": "alpha",
+      "file": "sprites/394-wabalisc-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 394,
+      "name": "Wabalisc",
+      "variant": "base",
+      "file": "sprites/394-wabalisc-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 394,
+      "name": "Wabalisc",
+      "variant": "gamma",
+      "file": "sprites/394-wabalisc-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 395,
+      "name": "Akhalos",
+      "variant": "alpha",
+      "file": "sprites/395-akhalos-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 395,
+      "name": "Akhalos",
+      "variant": "base",
+      "file": "sprites/395-akhalos-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 395,
+      "name": "Akhalos",
+      "variant": "gamma",
+      "file": "sprites/395-akhalos-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 396,
+      "name": "Celesting",
+      "variant": "alpha",
+      "file": "sprites/396-celesting-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 396,
+      "name": "Celesting",
+      "variant": "base",
+      "file": "sprites/396-celesting-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 396,
+      "name": "Celesting",
+      "variant": "gamma",
+      "file": "sprites/396-celesting-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 397,
+      "name": "Mimask",
+      "variant": "alpha",
+      "file": "sprites/397-mimask-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 397,
+      "name": "Mimask",
+      "variant": "base",
+      "file": "sprites/397-mimask-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 397,
+      "name": "Mimask",
+      "variant": "gamma",
+      "file": "sprites/397-mimask-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 398,
+      "name": "Grimyuline",
+      "variant": "alpha",
+      "file": "sprites/398-grimyuline-alpha.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 398,
+      "name": "Grimyuline",
+      "variant": "base",
+      "file": "sprites/398-grimyuline-base.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
+    },
+    {
+      "id": 398,
+      "name": "Grimyuline",
+      "variant": "gamma",
+      "file": "sprites/398-grimyuline-gamma.png",
+      "source": "user-supplied screenshot catalogue",
+      "enhancement": "2x nearest-neighbour enlargement; restrained unsharp mask"
     }
   ],
   "missingEntries": [
@@ -6193,5 +9145,7 @@
       "reason": "No matching base image title found in standard names, individual Loomian page, or sprite index pages",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Grimyuline"
     }
-  ]
+  ],
+  "screenshotImported": 369,
+  "importNotes": "Screenshot-derived Base, Alpha and Gamma crops are distinguished from original wiki assets by the source field."
 }
