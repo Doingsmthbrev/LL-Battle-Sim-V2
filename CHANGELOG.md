@@ -1,3 +1,8 @@
+## 2 January 2027 — Sprite index fallback and manifest preservation
+- The wiki collector now checks both the individual Loomian page and the community-maintained Loomian Menu Sprites index pages for Base, Alpha, Gamma and Halloween image titles.
+- Collection runs merge with the previous manifest and verify that each referenced file exists, preventing a partial or rate-limited response from removing already collected sprites.
+- A first expanded-page run completed but returned fewer assets than the earlier collection; the 507 previously recorded assets were preserved in the manifest. The next run tests the sprite-index fallback.
+
 ## 2 January 2027 — Sprite rendering clarity
 - Set sprite artwork to pixelated image interpolation at display sizes, preserving crisp pixel-art edges rather than browser-smoothing tiny source sprites.
 - The screenshot-derived crop enhancement work uses pixel-preserving enlargement; it does not invent new sprite details.

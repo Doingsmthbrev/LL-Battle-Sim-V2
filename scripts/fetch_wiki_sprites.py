@@ -7,6 +7,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA, OUT = ROOT / "data/loomians.json", ROOT / "sprites"
+MANIFEST = OUT / "manifest.json"
 API = "https://loomian-legacy.fandom.com/api.php"
 S = requests.Session()
 S.headers["User-Agent"] = "LL-Battle-Sim-SpriteCollector/2.0 (fan simulator asset indexing)"
@@ -65,6 +66,19 @@ def save_image(url, path_without_ext):
 def main():
     roster=json.loads(DATA.read_text(encoding="utf-8"))
     saved=[]; missing=[]; total=len(roster)
+    previous=[]
+    try:
+        previous=json.loads(MANIFEST.read_text(encoding="utf-8")).get("sprites",[])
+    except (OSError, ValueError):
+        previous=[]
+    # The menu-sprite index pages contain additional gallery entries beyond individual Loomian pages.
+    blog_titles=[]
+    for blog in ("User_blog:SkeleNumber/Loomian_Menu_Sprites:_Continued",
+                 "User_blog:Donut5162/Loomian_Menu_Sprites"):
+        try:
+            blog_titles.extend(page_images(blog))
+        except requests.RequestException as e:
+            print(f"Sprite index unavailable ({blog}): {e}",flush=True)
     for i,row in enumerate(roster,1):
         name=row[0] if isinstance(row,list) else row.get("name")
         if not name:
@@ -77,7 +91,7 @@ def main():
             ("halloween",[f"{name}-Halloween-menu.png",f"{name} (Halloween)-menu.png",f"{name}-Vampire-menu.png"])
         ]
         try:
-            listed_titles = page_images(name)
+            listed_titles = page_images(name) + blog_titles
         except requests.RequestException as e:
             listed_titles = []
             print(f"[{i}/{total}] {name}: page image listing failed: {e}",flush=True)
@@ -102,11 +116,23 @@ def main():
                 missing.append({"id":i,"name":name,"variant":variant,
                     "reason":"No matching base image title found on individual page or standard file names","wikiPage":page})
         time.sleep(.12)
-    report={"sourceWiki":"https://loomian-legacy.fandom.com/","retrievalMethod":"Public MediaWiki Action API; PNG, WebP and GIF payloads retained in original format",
+    # Merge with the previous manifest so a partial/rate-limited wiki response never drops working sprites.
+    merged={}
+    for item in previous + saved:
+        if (ROOT / item.get("file","")).is_file():
+            merged[(item.get("id"),item.get("variant"))]=item
+    saved=list(merged.values())
+    saved.sort(key=lambda x:(x.get("id",0),x.get("variant","")))
+    base_ids={x["id"] for x in saved if x.get("variant")=="base"}
+    missing=[{"id":i,"name":(row[0] if isinstance(row,list) else row.get("name")),
+              "variant":"base","reason":"No matching base image title found in standard names, individual Loomian page, or sprite index pages",
+              "wikiPage":"https://loomian-legacy.fandom.com/wiki/"+quote(str(row[0] if isinstance(row,list) else row.get("name","")).replace(" ","_"))}
+             for i,row in enumerate(roster,1) if i not in base_ids]
+    report={"sourceWiki":"https://loomian-legacy.fandom.com/","retrievalMethod":"Public MediaWiki Action API; standard file names, individual Loomian pages and sprite index pages; PNG/WebP/GIF payloads retained",
         "allowedVariants":["base","alpha","gamma","halloween"],"totalRosterEntries":total,
-        "downloaded":len(saved),"missingBase":sum(1 for x in missing if x["variant"]=="base"),
+        "downloaded":len(saved),"missingBase":len(missing),
         "sprites":saved,"missingEntries":missing}
-    (OUT/"manifest.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    MANIFEST.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     (OUT/"README.md").write_text("# Loomian Legacy sprites\n\nOnly Base, Alpha, Gamma and Halloween variants are collected where available. Original PNG/WebP/GIF formats are preserved. Every saved image records its individual Loomian wiki page, source file title and original image URL in manifest.json. Unavailable forms are not fabricated.\n\nLoomian Legacy artwork belongs to its respective owners, including Llama Train Studio. This is an unofficial fan simulator.\n",encoding="utf-8")
     print(f"Finished: {len(saved)} variant images; {len(missing)} base entries missing.",flush=True)
 
