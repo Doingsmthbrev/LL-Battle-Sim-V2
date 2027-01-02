@@ -1,3 +1,10 @@
+## 2 January 2027 — Screenshot sprite extraction through #398
+- Processed the supplied screenshot catalogue for Loomians #266–398 and produced 369 Base/Alpha/Gamma crops covering 123 listed Loomians. The crops were enlarged 2x with nearest-neighbour resampling and a restrained unsharp mask to keep pixel-art edges crisp; no generative detail was invented.
+- The screenshot set does not provide reliable triads for #360–366. #372 and #384 are unlisted roster slots; #385 Cosmiore shows multiple special states without a clear Base/Alpha/Gamma mapping. These are explicitly excluded rather than guessed.
+- Enhanced archive created: `loomian_sprites_266-398_enhanced.zip`. It is ready for repository import, but has not been merged into the live `sprites/` folder because the current GitHub file tools cannot transfer the local binary archive directly.
+- The expanded wiki workflow completed successfully but found no new unique assets beyond the existing collection. The previous 507 original wiki assets were preserved; the manifest still reports 231 missing Base sprites.
+- Live UI remains deployed on Render. Latest verified deploy before this changelog update: `dep-dcsd5se7bikc73fkocjg` (LIVE).
+
 ## 2 January 2027 — Sprite index fallback and manifest preservation
 - The wiki collector now checks both the individual Loomian page and the community-maintained Loomian Menu Sprites index pages for Base, Alpha, Gamma and Halloween image titles.
 - Collection runs merge with the previous manifest and verify that each referenced file exists, preventing a partial or rate-limited response from removing already collected sprites.
