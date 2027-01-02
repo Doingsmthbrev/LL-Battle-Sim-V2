@@ -1,3 +1,9 @@
+## 2 January 2027 — Team Builder button reliability
+- Audited and hardened create, select, rename, duplicate, delete and save workflows.
+- Added feedback for actions requiring a selected team and maintained selected-team state after updates.
+- Both Save team and Save changes use the same save handler.
+- GitHub implementation commit: pending; Render deployment: pending verification.
+
 ## 2 January 2027 — Loomian Legacy Team Builder
 - Added a Pokémon Showdown-inspired team-management workflow to My Team: create, select, rename, duplicate, delete and save teams.
 - Selecting a saved team loads its seven Loomian slots, loadouts, lead and battle picks into the existing editor.
