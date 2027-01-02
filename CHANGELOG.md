@@ -348,3 +348,9 @@ All dates are 2 January 2027 (project-local development date).
 - Corrected an extra closing tag in My Team Loomian cards so each loadout remains inside its Loomian card.
 - Validated both inline script blocks and ran mocked-DOM smoke tests for Team Preview search, add/remove, and card rendering. Interactive browser testing was not available in this environment.
 - GitHub implementation commit: `3e4e29a`; documentation commit: `cd363c9`. Render implementation deployment: LIVE (`dep-dcsfo0c0916s73cmoff0`); changelog deployment: LIVE (`dep-dcsfo17iq4ic73eugcf0`).
+
+## 2 January 2027 — Team Preview add confirmation and roster visibility
+- Search results now keep already-added Loomians visible and label them “Already in YOUR roster” instead of dropping them and reporting zero matches.
+- Adding a Loomian now gives an explicit confirmation naming it and its roster position count, scrolls the newly added roster card into view, and briefly highlights that card.
+- Corrected stale “Your selected five” search wording to distinguish the seven-member roster from the five battle picks. Added a clear full-roster message.
+- Validation: pending local JavaScript and DOM smoke tests; Render deployment: pending.
