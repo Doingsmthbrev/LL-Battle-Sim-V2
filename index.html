@@ -141,6 +141,10 @@ nav::-webkit-scrollbar-thumb { background: #c8b15f; border-radius: 8px; }
 .profile-builder-mon .builder-mon-loadout{min-width:0}
 .profile-builder-mon .move-pick-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
 .profile-builder-mon .tp-up-section{margin-top:12px}
+/* Make a newly added Loomian unmistakable in the roster. */
+#teamSlots .team-mon.just-added{outline:4px solid #1b9b65;outline-offset:3px;box-shadow:0 0 0 7px rgba(27,155,101,.16)}
+.search-result.already-added{border-color:#279b68;background:#edf9f2}
+.search-result button:disabled{opacity:1;cursor:default;background:#dff2e7;color:#145b3a;border:1px solid #86c9a5}
 /* Team Builder polish */
 #team{display:grid;gap:18px}
 #team.hidden{display:none!important}
@@ -679,10 +683,11 @@ const $=id=>document.getElementById(id);
 function typePills(x){return x.types.map(t=>{const key=String(t).toLowerCase();return `<span class="pill type-pill type-${key}"><img class="type-sprite" src="types/${key}.png" alt="" loading="lazy" onerror="this.hidden=true">${escapeHtml(t)}</span>`}).join("")}
 function spriteHTML(x,cls="loomian-sprite"){const id=String(x.id).padStart(3,"0"),slug=String(x.name).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,""),raw=String(x.variant||"base").toLowerCase(),variant=raw.includes("gamma")?"gamma":raw.includes("alpha")?"alpha":raw.includes("halloween")?"halloween":"base",stem=`sprites/${id}-${slug}-`,base=stem+"base.webp",basePng=stem+"base.png",src=stem+variant+".webp",srcPng=stem+variant+".png";return `<img class="${cls}" src="${src}" data-base-src="${base}" data-base-png="${basePng}" data-png-src="${srcPng}" data-fallback-step="0" alt="${escapeAttr(x.name)}" loading="lazy" onerror="const s=+(this.dataset.fallbackStep||0);this.dataset.fallbackStep=s+1;if(s===0){this.src=this.dataset.pngSrc}else if(s===1&&this.dataset.pngSrc!==this.dataset.basePng){this.src=this.dataset.baseSrc}else if(s<=2){this.src=this.dataset.basePng}else{this.hidden=true}">`}
 function renderRoster(){
- let q=$("search").value.trim().toLowerCase(),t=$("typeFilter").value;
- let rows=roster.filter(x=>!x.isEmpty&&(x.name.toLowerCase().includes(q)||String(x.id).includes(q))&&(!t||x.types.includes(t))&&!chosen.includes(x.id)&&!foeTeam.some(f=>f.id===x.id)).slice(0,24);
- $("roster").innerHTML=q?rows.map(x=>`<div class="card search-result"><div class="sprite-row">${spriteHTML(x)}<div><div class="row"><b>#${String(x.id).padStart(3,"0")} ${x.name}</b><span class="tag">${x.verified?"":"UNVERIFIED"}</span></div><div>${typePills(x)}</div><div class="muted">Abilities: ${x.abilities.join(", ")||"not listed"} · Secret: ${x.secretAbilities.join(", ")||"not listed"}</div></div></div><button class="primary" onclick="toggle(${x.id})">Add to YOUR roster</button></div>`).join(""):'<div class="muted">Start typing a name or Loomian number to see matching results.</div>';
- $("selectionHint").textContent=q?`${rows.length} matching Loomians shown. Select one to pin it in Your selected five.`:"Search is required to select a Loomian. Opponent Loomians are excluded from your selection.";
+ const q=$("search").value.trim().toLowerCase(),t=$("typeFilter").value;
+ const rows=roster.filter(x=>!x.isEmpty&&(x.name.toLowerCase().includes(q)||String(x.id).includes(q))&&(!t||x.types.includes(t))&&!foeTeam.some(f=>f.id===x.id)).slice(0,24);
+ $("roster").innerHTML=q?rows.map(x=>{const added=chosen.includes(x.id);return `<div class="card search-result ${added?"already-added":""}"><div class="sprite-row">${spriteHTML(x)}<div><div class="row"><b>#${String(x.id).padStart(3,"0")} ${x.name}</b><span class="tag">${x.verified?"":"UNVERIFIED"}</span></div><div>${typePills(x)}</div><div class="muted">Abilities: ${x.abilities.join(", ")||"not listed"} · Secret: ${x.secretAbilities.join(", ")||"not listed"}</div></div></div><button class="${added?"":"primary"}" ${added?"disabled":""} onclick="toggle(${x.id})">${added?"✓ Already in YOUR roster":"Add to YOUR roster"}</button></div>`}).join(""):'<div class="muted">Start typing a name or Loomian number to see matching results.</div>';
+ const addedMatch=q?rows.find(x=>chosen.includes(x.id)):null;
+ $("selectionHint").textContent=addedMatch?`✓ ${addedMatch.name} is in Your seven-Loomian roster above. You can keep searching for another Loomian.`:q?`${rows.length} matching Loomians shown. Added Loomians remain visible and are marked as already in your roster.`:"Search by Loomian name or number. Your seven-member roster appears above.";
 }
 function openTeamSprite(id){const mon=roster[id-1];if(!mon)return;const l=ensureLoadout(id),modal=$("teamSpriteModal"),img=$("teamSpriteImage"),select=$("teamSpriteVariant"),status=$("teamSpriteStatus");let attempt=0;select.value=l.variant==="Alpha Gleaming"?"alpha":l.variant==="Gamma Gleaming"?"gamma":l.variant==="Halloween"?"halloween":"base";$("teamSpriteTitle").textContent="Choose sprite appearance";$("teamSpriteCaption").textContent="#"+String(id).padStart(3,"0")+" "+mon.name;function load(v){attempt=0;const slug=mon.name.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");const stem="sprites/"+String(id).padStart(3,"0")+"-"+slug+"-"+v;img.hidden=false;img.onerror=function(){if(attempt++===0){img.src=stem+".webp"}else{img.hidden=true;status.textContent=v==="base"?"Base sprite unavailable.":"That appearance is not available for this Loomian.";select.value=l.variant==="Alpha Gleaming"?"alpha":l.variant==="Gamma Gleaming"?"gamma":l.variant==="Halloween"?"halloween":"base"}};img.onload=()=>{status.textContent="Previewing "+(v==="base"?"Base":v==="alpha"?"Alpha Gleaming":v==="gamma"?"Gamma Gleaming":"Halloween")+". Click the image option to apply."};img.src=stem+".png"}select.value=l.variant==="Alpha Gleaming"?"alpha":l.variant==="Gamma Gleaming"?"gamma":l.variant==="Halloween"?"halloween":"base";load(select.value);select.onchange=()=>{const v=select.value;load(v);img.onload=()=>{l.variant=v==="alpha"?"Alpha Gleaming":v==="gamma"?"Gamma Gleaming":v==="halloween"?"Halloween":"Normal";status.textContent="Applied "+select.options[select.selectedIndex].text+".";renderTeam()}};modal.classList.add("open")}function closeTeamSprite(){$("teamSpriteModal").classList.remove("open")}function openProfileSprite(index){const p=profileNow(),m=p?.team?.[index];if(!p||!m)return;const src=roster[m.id-1],modal=$("teamSpriteModal"),img=$("teamSpriteImage"),select=$("teamSpriteVariant"),status=$("teamSpriteStatus");let step=0;const slug=src.name.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,""),stem="sprites/"+String(m.id).padStart(3,"0")+"-"+slug+"-";$("teamSpriteTitle").textContent="Choose sprite appearance";$("teamSpriteCaption").textContent=p.name+" · "+src.name;select.value=m.variant==="Alpha Gleaming"?"alpha":m.variant==="Gamma Gleaming"?"gamma":m.variant==="Halloween"?"halloween":"base";function preview(v){step=0;img.hidden=false;img.onerror=()=>{if(step++===0)img.src=stem+v+".webp";else if(v!=="base"&&step===2)img.src=stem+"base.png";else if(v!=="base"&&step===3)img.src=stem+"base.webp";else{img.hidden=true;status.textContent="That appearance is unavailable for this Loomian."}};img.onload=()=>{m.variant=v==="alpha"?"Alpha Gleaming":v==="gamma"?"Gamma Gleaming":v==="halloween"?"Halloween":"Normal";saveProfiles();status.textContent="Applied "+select.options[select.selectedIndex].text+" to "+src.name+".";refreshProfiles()};img.src=stem+v+".png"}preview(select.value);select.onchange=()=>preview(select.value);modal.classList.add("open")}
 const collapsedTeamMonIds=new Set();
@@ -691,7 +696,7 @@ function setTeamPreviewSubtab(side){const mine=side!=='opponent';$('team').class
 function renderTeam(){
  $("count").textContent=`Roster: ${chosen.length} / 7`; $("teamStatus").textContent=`Battle picks: ${battlePicks.length} / 5`;
  $("leadHint").textContent=chosen.length?"Choose five roster members for battle and set a lead.":"Add seven Loomians, then choose five for battle.";
- $("teamSlots").innerHTML=chosen.map(id=>{let x=roster[id-1],picked=battlePicks.includes(id),collapsed=collapsedTeamMonIds.has(id);return `<article class="mon team-mon builder-mon-row ${lead===id?"selected":""} ${picked?"battle-picked":""}">
+ $("teamSlots").innerHTML=chosen.map(id=>{let x=roster[id-1],picked=battlePicks.includes(id),collapsed=collapsedTeamMonIds.has(id);return `<article data-team-mon-id="${id}" class="mon team-mon builder-mon-row ${lead===id?"selected":""} ${picked?"battle-picked":""}">
  <div class="builder-mon-identity"><div class="sprite-row"><button type="button" class="team-sprite-trigger" onclick="openTeamSprite(${id})" aria-label="Change ${escapeAttr(x.name)} appearance">${spriteHTML({...x,variant:ensureLoadout(id).variant||"Normal"})}<span>Change sprite</span></button><div><strong>#${String(id).padStart(3,"0")} ${x.name}</strong>${typePills(x)}<small>${picked?"✓ SELECTED FOR BATTLE":lead===id?"★ LEAD":"Roster member"}</small></div></div>
  <div class="team-actions"><button class="${picked?"primary":""}" onclick="toggleBattlePick(${id})">${picked?"Remove from five":"Select for battle"}</button><button onclick="setLead(${id})">Set lead</button><button class="danger" onclick="toggle(${id})">Remove</button></div>
  <div class="builder-mon-loadout">${renderLoadout(id)}</div></article>`}).join("")||'<div class="muted">Your seven roster members will appear here.</div>';
@@ -719,8 +724,14 @@ function toggle(id){
  let added=false;
  if(chosen.includes(id)){chosen=chosen.filter(x=>x!==id);battlePicks=battlePicks.filter(x=>x!==id);if(lead===id)lead=chosen[0]||0}
  else if(chosen.length<7&&!foeTeam.some(f=>f.id===id)){chosen.push(id);if(!lead)lead=id;added=true}
- renderRoster();renderTeam();
- if(added)requestAnimationFrame(()=>$("teamSlots")?.closest(".team-preview-card")?.scrollIntoView({behavior:"smooth",block:"start"}));
+ renderTeam();renderRoster();
+ if(added){
+  const mon=roster[id-1],card=$("teamSlots")?.querySelector(`[data-team-mon-id="${id}"]`);
+  $("selectionHint").textContent=`✓ ${mon.name} added to Your seven-Loomian roster above (${chosen.length}/7). Select five for battle.`;
+  requestAnimationFrame(()=>{card?.scrollIntoView({behavior:"smooth",block:"center"});if(card){card.classList.add("just-added");setTimeout(()=>card.classList.remove("just-added"),2200)}});
+ }else if(!chosen.includes(id)&&chosen.length>=7){
+  $("selectionHint").textContent="Your seven-Loomian roster is full. Remove a Loomian above before adding another.";
+ }
 }
 function toggleBattlePick(id){
  if(battlePicks.includes(id))battlePicks=battlePicks.filter(x=>x!==id);
