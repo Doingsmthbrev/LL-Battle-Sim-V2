@@ -277,3 +277,8 @@ All dates are 2 January 2027 (project-local development date).
 - Fixed legacy Opponent Team mode migration and filtered unselected slots out of battle calculations.
 - Kept the actual trait-to-stat mapping and ±10%/±20% modifiers in the battle-stat calculation. Runtime tests verified all six stat pairings, both Totem layouts, restricted-species options, slot preservation, and mode inference; inline JavaScript syntax passed.
 - GitHub correction commits: `00e066f`, `b430d97`, `5fdf315`. Render deployment: pending verification.
+
+## 2 January 2027 — Personality trait selectors visible by default
+- New and legacy loadouts without a saved personality setup now open on the Standard setup, exposing the two actual trait dropdowns immediately instead of defaulting to Indifferent and hiding all trait selectors.
+- Explicitly saved Indifferent and other selected formats remain respected. Verified the generated Team Builder markup contains two selectable trait slots for a new regular Loomian loadout; JavaScript syntax passed.
+- GitHub implementation commit: `1d79bf2`. Render deployment: pending verification.
