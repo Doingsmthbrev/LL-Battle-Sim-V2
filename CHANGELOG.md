@@ -161,3 +161,8 @@ All dates are 2 January 2027 (project-local development date).
 - Updated the playable roster's type badges to render image-backed icons from `types/<type>.png`, while retaining text labels as an accessible fallback.
 - Prepared 17 cropped type icons from the user-provided Loomian Legacy type chart. The icon archive is awaiting upload to the repository before the images can appear in the live simulator.
 - Render deployment status: pending verification after the type asset upload.
+
+## 2 January 2027 — Screenshot sprite archives imported
+- Imported the supplied Base, Alpha and Gamma sprite PNGs for the roster ranges #090–265 and #266–398 into the bundled `sprites/` directory, preserving existing wiki-sourced assets and their provenance in `sprites/manifest.json`.
+- The importer skips any ID/variant already represented in the manifest and does not guess missing or ambiguous forms. Uploaded ZIP archives are removed after successful extraction to avoid keeping duplicate binary payloads in the repository.
+- GitHub Actions performs the import; Render deployment status is recorded after the frontend deploy is verified.

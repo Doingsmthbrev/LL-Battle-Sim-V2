@@ -1,0 +1,73 @@
+{
+  "source": "User-provided Loomian Legacy type chart screenshot",
+  "types": [
+    {
+      "name": "Fire",
+      "file": "types/fire.png"
+    },
+    {
+      "name": "Water",
+      "file": "types/water.png"
+    },
+    {
+      "name": "Plant",
+      "file": "types/plant.png"
+    },
+    {
+      "name": "Light",
+      "file": "types/light.png"
+    },
+    {
+      "name": "Dark",
+      "file": "types/dark.png"
+    },
+    {
+      "name": "Ice",
+      "file": "types/ice.png"
+    },
+    {
+      "name": "Electric",
+      "file": "types/electric.png"
+    },
+    {
+      "name": "Air",
+      "file": "types/air.png"
+    },
+    {
+      "name": "Bug",
+      "file": "types/bug.png"
+    },
+    {
+      "name": "Earth",
+      "file": "types/earth.png"
+    },
+    {
+      "name": "Toxic",
+      "file": "types/toxic.png"
+    },
+    {
+      "name": "Metal",
+      "file": "types/metal.png"
+    },
+    {
+      "name": "Ancient",
+      "file": "types/ancient.png"
+    },
+    {
+      "name": "Spirit",
+      "file": "types/spirit.png"
+    },
+    {
+      "name": "Brawler",
+      "file": "types/brawler.png"
+    },
+    {
+      "name": "Mind",
+      "file": "types/mind.png"
+    },
+    {
+      "name": "Simple",
+      "file": "types/simple.png"
+    }
+  ]
+}
