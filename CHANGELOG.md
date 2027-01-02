@@ -1,3 +1,9 @@
+## 2 January 2027 — Restored Team Preview navigation
+- Restored one top-level **Team Preview** menu containing exactly two subtabs: **My Team** and **Opponent Team**.
+- Removed the independent My Team and Opponent Team navigation buttons.
+- No other menus or team features added.
+- GitHub implementation commit: pending; Render deployment: pending verification.
+
 ## 2 January 2027 — Removed Team Preview menu
 - Removed the Team Selection / Team Preview container and nested side tabs completely.
 - Promoted **My Team** and **Opponent Team** to independent top-level navigation pages.
