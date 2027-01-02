@@ -6,6 +6,7 @@ import json, re, shutil, zipfile
 ROOT = Path(__file__).resolve().parents[1]
 SPRITES = ROOT / "sprites"
 ARCHIVES = [ROOT / "loomian_sprites_090-265.zip", ROOT / "loomian_sprites_266-398_enhanced.zip"]
+TYPE_ARCHIVE = ROOT / "ll_type_sprites.zip"
 manifest_path = SPRITES / "manifest.json"
 manifest = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {"sprites": []}
 entries = manifest.setdefault("sprites", [])
@@ -51,5 +52,17 @@ manifest["importNotes"] = "Screenshot-derived Base, Alpha and Gamma crops are di
 manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(f"Imported {added} PNG sprites; retained {len(entries)-added} existing manifest entries.")
 print(f"Screenshot-derived total: {manifest['screenshotImported']}.")
+if TYPE_ARCHIVE.exists():
+    with zipfile.ZipFile(TYPE_ARCHIVE) as zf:
+        for member in zf.infolist():
+            if member.is_dir():
+                continue
+            name = Path(member.filename)
+            if not name.parts or name.parts[0] != "types" or ".." in name.parts:
+                continue
+            target = ROOT / name
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(zf.read(member))
+    print("Imported type sprite archive.")
 if skipped:
     print("Skipped:", *skipped[:30], sep="\n- ")
