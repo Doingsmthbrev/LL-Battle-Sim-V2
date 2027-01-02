@@ -336,3 +336,9 @@ All dates are 2 January 2027 (project-local development date).
 - New and legacy loadouts without a saved personality setup now open on the Standard setup, exposing the two actual trait dropdowns immediately instead of defaulting to Indifferent and hiding all trait selectors.
 - Explicitly saved Indifferent and other selected formats remain respected. Verified the generated Team Builder markup contains two selectable trait slots for a new regular Loomian loadout; JavaScript syntax passed.
 - GitHub implementation commit: `1d79bf2`. Render deployment: pending verification.
+
+## 2 January 2027 — Team Preview startup and card-rendering repair
+- Fixed malformed escaping in the Loomian information popup that caused the main inline JavaScript to fail parsing and prevented all simulator initialisation, including Loomian search.
+- Corrected an extra closing tag in My Team Loomian cards so each loadout remains inside its Loomian card.
+- Validated both inline script blocks and ran mocked-DOM smoke tests for Team Preview search, add/remove, and card rendering. Interactive browser testing was not available in this environment.
+- GitHub implementation commit: pending. Render deployment: pending.
