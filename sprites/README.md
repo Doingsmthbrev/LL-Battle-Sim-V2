@@ -1,5 +1,5 @@
-# Loomian Legacy Wiki sprites
+# Loomian Legacy sprites
 
-Sprites are collected from the Loomian Legacy Fandom Wiki via its public MediaWiki API. Each manifest entry records the individual Loomian wiki page and original file URL. The collector never substitutes artwork from another source; unavailable sprites are listed in missingEntries.
+Only Base, Alpha, Gamma and Halloween variants are collected where available. Original PNG/WebP/GIF formats are preserved. Every saved image records its individual Loomian wiki page, source file title and original image URL in manifest.json. Unavailable forms are not fabricated.
 
-Loomian Legacy and its characters are the property of their respective owners, including Llama Train Studio. This is an unofficial fan simulator and does not claim ownership of the artwork.
+Loomian Legacy artwork belongs to its respective owners, including Llama Train Studio. This is an unofficial fan simulator.
