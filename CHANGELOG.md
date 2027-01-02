@@ -258,4 +258,4 @@ All dates are 2 January 2027 (project-local development date).
 - Reformatted `data/soul-burst-source.txt` into paired regular/Soul Burst comparison tables with abilities, Soul Moves and stat rows.
 - JavaScript syntax validation passed for the updated inline scripts.
 - GitHub implementation commits: `3899702`, `72590f2`, `4f4f331`, `06d6e06`, `2a704df`; Soul Burst table commits: `9be898f`, `bc245bf`.
-- Render deployment: pending verification.
+- Render frontend deployment: `dep-dcsen53hi61s73aghlb0` — LIVE.
