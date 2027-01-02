@@ -870,14 +870,14 @@ function renderTrainingPreview(){
  const left=side==="you"?(p?.team||[]):trainingOpponentIds.map(id=>({id}));
  const right=side==="foe"?(p?.team||[]):trainingOpponentIds.map(id=>({id}));
  const render=(rows,container,selectedSide)=>{
-  container.innerHTML=rows.map((entry,i)=>{const id=entry.id,src=roster[id-1],picked=(selectedSide==="you"?trainingLeftPicks:trainingRightPicks).includes(id);return "<div class='row' style='padding:7px 0;border-bottom:1px solid var(--line)'><label style='display:flex;gap:8px;align-items:center;min-width:0'><input type='checkbox' "+(picked?"checked":"")+" data-training-pick='"+selectedSide+"' value='"+id+"'><span><b>#"+String(id).padStart(3,"0")+" "+escapeHtml(src?.name||"Unknown")+"</b><small class='muted' style='display:block'>"+(picked?"Selected for battle":"Roster member")+"</small></span></label></div>"}).join("")||"<p class='muted'>No Loomians in this roster.</p>";
+  container.innerHTML=rows.map((entry,i)=>{const id=entry.id,src=roster[id-1],picked=(selectedSide==="you"?trainingLeftPicks:trainingRightPicks).includes(id);const sprite=src?spriteHTML({...src,variant:"base"},"training-preview-sprite"):"";return "<div class='row training-preview-row' style='padding:7px 0;border-bottom:1px solid var(--line)'><label style='display:flex;gap:8px;align-items:center;min-width:0'><input type='checkbox' "+(picked?"checked":"")+" data-training-pick='"+selectedSide+"' value='"+id+"'>"+sprite+"<span><b>#"+String(id).padStart(3,"0")+" "+escapeHtml(src?.name||"Unknown")+"</b><small class='muted' style='display:block'>"+(picked?"Selected for battle":"Roster member")+"</small></span></label></div>"}).join("")||"<p class='muted'>No Loomians in this roster.</p>";
   container.querySelectorAll("[data-training-pick]").forEach(input=>input.addEventListener("change",()=>{const arr=selectedSide==="you"?trainingLeftPicks:trainingRightPicks;if(input.checked){if(arr.length>=5){input.checked=false;return}arr.push(Number(input.value))}else{const i=arr.indexOf(Number(input.value));if(i>=0)arr.splice(i,1)}renderTrainingPreview()}));
  };
- if(!p){$("trainingAgentStatus").textContent="Choose an AI agent."; $("trainingLeftPreview").innerHTML="";$("trainingRightPreview").innerHTML="";$("beginTrainingBattle").disabled=true;return}
+ if(!p){$("trainingAgentStatus").textContent="Choose a player profile."; $("trainingLeftPreview").innerHTML="";$("trainingRightPreview").innerHTML="";$("beginTrainingBattle").disabled=true;return}
  const rosterValid=p.team.length===7;
- $("trainingAgentStatus").textContent=p.name+" · "+p.team.length+"/7 Loomians · "+(rosterValid?"Ready to prepare both sides.":"This agent needs seven Loomians before training.");
- $("trainingLeftTitle").textContent="LEFT · "+(side==="you"?p.name+" (agent)":"Practice team");
- $("trainingRightTitle").textContent="RIGHT · "+(side==="foe"?p.name+" (agent)":"Practice team");
+ $("trainingAgentStatus").textContent=p.name+" · "+p.team.length+"/7 Loomians · "+(rosterValid?"Ready to prepare both sides.":"This profile needs seven Loomians before training.");
+ $("trainingLeftTitle").textContent="LEFT · "+(side==="you"?p.name+" (profile)":"Practice team");
+ $("trainingRightTitle").textContent="RIGHT · "+(side==="foe"?p.name+" (profile)":"Practice team");
  render(left,$("trainingLeftPreview"),"you");render(right,$("trainingRightPreview"),"foe");
  $("trainingPreviewStatus").textContent="LEFT "+trainingLeftPicks.length+"/5 · RIGHT "+trainingRightPicks.length+"/5";
  $("beginTrainingBattle").disabled=!rosterValid||trainingLeftPicks.length!==5||trainingRightPicks.length!==5;
