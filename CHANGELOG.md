@@ -1,3 +1,13 @@
+## 2 January 2027 — Team Preview usability and team persistence
+- Moved **Find a Loomian to Add** above the player's roster so the search and add workflow is immediately accessible.
+- Added per-Loomian **Minimise details / Expand details** controls. The compact card retains the sprite, identity, types, battle-pick state and roster actions; the loadout details can be hidden without removing the Loomian.
+- Added **Save team** in My Team. It stores the current roster, lead, selected five and complete loadouts in **Saved Teams** using the existing browser save store.
+- Kept the existing Saved Teams **Load** action and strengthened it to restore the selected saved roster into Team Preview, including its saved battle picks and loadouts.
+- Removed the automatic battle-end duplicate save. The prepared player roster remains in Team Preview, and the full seven-member opponent preview roster is restored when returning from a finished battle (including when loading a saved team first).
+- Validation: both inline JavaScript blocks passed syntax compilation. Interactive browser battle/save/load testing remains to be completed after deployment.
+- GitHub implementation commits: `116e51e1c3bc6b99c078647ba00152c44f254fcd`, `9f22478008689bc050571ba6ddb3be5a284cddb9`, `8c5a91193369a281fa2c5dc7d80f793d9d3836c7`.
+- Render deployment: pending verification.
+
 ## 2 January 2027 — Screenshot sprite extraction through #398
 - Processed the supplied screenshot catalogue for Loomians #266–398 and produced 369 Base/Alpha/Gamma crops covering 123 listed Loomians. The crops were enlarged 2x with nearest-neighbour resampling and a restrained unsharp mask to keep pixel-art edges crisp; no generative detail was invented.
 - The screenshot set does not provide reliable triads for #360–366. #372 and #384 are unlisted roster slots; #385 Cosmiore shows multiple special states without a clear Base/Alpha/Gamma mapping. These are explicitly excluded rather than guessed.
