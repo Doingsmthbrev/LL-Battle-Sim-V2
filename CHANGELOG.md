@@ -1,3 +1,10 @@
+## 2 January 2027 — Clean Incognito cloud-backup API rebuild
+- Prepared the existing Node.js backup API for a fresh Render service under the transferred repository owner.
+- Isolated the new cloud backup at `backups/incognito-cloud-v1.json`; the previous backup file is not read, imported, overwritten or deleted.
+- Updated the API's default CORS origin to the newly created Render static-site URL. Render service creation and secret configuration are still pending.
+- Storage remains the existing private GitHub-backed backup repository for this first API rebuild; no old saved data is migrated. A database-backed per-user save system would be a separate upgrade.
+- Validation: source inspected; deployment not yet created or verified.
+
 ## 2 January 2027 — Dream Team decoder research started
 - Added an attributed public sample corpus covering 166 unique individual-set codes, three full-team codes from Kilson videos, and one additional individual-set code.
 - Added an offline Node.js probe for character-set checks, standard Base64 structural validity, decoded byte lengths, and common compression signatures.
