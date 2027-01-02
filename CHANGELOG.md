@@ -1,3 +1,8 @@
+## 2 January 2027 — Opponent move editor markup correction
+- Corrected a malformed value attribute in Opponent Team's four move inputs; the input now retains the selected move and its search/Details controls render correctly.
+- Confirmed Obsidrugon is present in the species roster and now has explicit base stats instead of generic fallback values.
+- Render deployment: pending verification.
+
 ## 2 January 2027 — Unified Showdown-style team builder and Obsidrugon roster repair
 - Reworked Player Profile Loomian cards to use the same team-slot and expanded loadout layout as My Team.
 - Standardised move search and Details previews across My Team, Opponent Team and Player Profiles.
