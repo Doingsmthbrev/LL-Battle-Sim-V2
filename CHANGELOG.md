@@ -349,8 +349,7 @@ All dates are 2 January 2027 (project-local development date).
 - Validated both inline script blocks and ran mocked-DOM smoke tests for Team Preview search, add/remove, and card rendering. Interactive browser testing was not available in this environment.
 - GitHub implementation commit: `3e4e29a`; documentation commit: `cd363c9`. Render implementation deployment: LIVE (`dep-dcsfo0c0916s73cmoff0`); changelog deployment: LIVE (`dep-dcsfo17iq4ic73eugcf0`).
 
-## 2 January 2027 — Team Preview roster add/remove interaction repair
-- Replaced the fragile inline `onclick="toggle(...)"` controls with one delegated click handler using explicit `data-roster-action` and Loomian ID attributes. This prevents the Add button from silently failing to update the player roster.
-- Added a single, explicit add/remove path that updates the chosen roster, battle picks, lead, roster cards and search-result state together; added Loomian cards are highlighted and scrolled into view.
-- Kept added Loomians visible in search results with a disabled “Already in YOUR roster” state, and added an accessible live status message for confirmations and full-roster feedback.
-- JavaScript syntax and targeted add/remove state tests: pending; Render deployment: pending.
+## 2 January 2027 — Team Preview button action binding hardened
+- The previous delegated click handler did not resolve the reported live interaction failure. Replaced it with an explicit, namespaced `window.llBattleSimRosterAction` entry point invoked directly by each Add and Remove button, avoiding reliance on event bubbling or the generic `toggle` name.
+- Both actions continue through one state-update function that synchronizes the chosen roster, battle picks, lead, visible cards and status feedback.
+- Validation: pending syntax and click-path tests; Render deployment: pending.
