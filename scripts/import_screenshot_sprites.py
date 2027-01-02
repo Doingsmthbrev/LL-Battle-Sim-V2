@@ -17,7 +17,8 @@ pattern = re.compile(r"^(\d{3})-(.+?)-(base|alpha|gamma)\.png$", re.I)
 
 for archive in ARCHIVES:
     if not archive.exists():
-        raise SystemExit(f"Missing expected archive: {archive.name}")
+        print(f"Archive not present (skipping): {archive.name}")
+        continue
     with zipfile.ZipFile(archive) as zf:
         for member in zf.infolist():
             if member.is_dir() or not member.filename.lower().endswith(".png"):
