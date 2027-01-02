@@ -135,6 +135,12 @@ nav::-webkit-scrollbar-thumb { background: #c8b15f; border-radius: 8px; }
 #updatePatchnotes .catalog-row h3{font-size:15px}
 
 
+/* Shared Showdown-style layout for all team editors */
+#teamSlots,.profile-builder-mon{display:grid;grid-template-columns:1fr;gap:12px}
+.profile-builder-mon{margin:12px 0;padding:14px;border:1px solid #d8d8d8;border-radius:14px;background:#fff}
+.profile-builder-mon .builder-mon-loadout{min-width:0}
+.profile-builder-mon .move-pick-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.profile-builder-mon .tp-up-section{margin-top:12px}
 /* Team Builder polish */
 #team{display:grid;gap:18px}
 #team.hidden{display:none!important}
@@ -652,7 +658,7 @@ function ensureLoadout(id){const src=roster[id-1];if(!loadouts[id])loadouts[id]=
 function moveOption(m){return `<option value="${escapeAttr(m.name)}">${escapeHtml(m.name)} · ${escapeHtml(m.type)} · ${m.power===null?"Support":m.power+" PWR"}</option>`}
 function escapeHtml(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function escapeAttr(s){return escapeHtml(s)}
-function updateLoadout(id,field,index,value){const l=ensureLoadout(id);if(field==="move")l.moves[index]=value;else l[field]=value}function updatePersonality(id,slot,value){const src=roster[id-1],l=ensureLoadout(id);applyPersonalityEdit(src,l,slot,value);renderTeam()}
+function updateLoadout(id,field,index,value){const l=ensureLoadout(id);if(field==="move"){const found=moveByName(value);l.moves[index]=found?found.name:String(value||"").trim();return}l[field]=value}function updatePersonality(id,slot,value){const src=roster[id-1],l=ensureLoadout(id);applyPersonalityEdit(src,l,slot,value);renderTeam()}
 function updateLoadoutStat(id,bucket,key,value){const l=ensureLoadout(id);l[bucket]??={};l[bucket][key]=Math.max(0,Math.min(bucket==="ups"?40:200,Number(value)||0));updateTeamStatSummary(id)}
 
 function loadoutStatsHTML(src,cfg,side,id){const keys=['hp','energy','attack','defense','rattack','rdefense','speed'],labels=['HP','Energy','Melee Atk','Melee Def','Ranged Atk','Ranged Def','Speed'],traits=normalizedPersonalities(src,cfg).filter(Boolean),base=calcBattleStats(src.baseStats||src.stats,[],0,0,50),now=calcBattleStats(src.baseStats||src.stats,traits,cfg.ups||40,cfg.tps||0,50);return '<div class="builder-stat-summary" id="'+side+'StatSummary'+id+'">'+keys.map((k,i)=>{const d=now[k]-base[k];return '<div class="builder-stat-cell"><span>'+labels[i]+'</span><strong>'+now[k]+'</strong><small class="'+(d>0?'positive':d<0?'negative':'unchanged')+'">'+(d>0?'+':'')+(d||'±0')+' vs neutral base</small></div>'}).join('')+'</div>'}
@@ -956,6 +962,15 @@ function setAITrainerPanel(panel){
 
 function saveProfiles(){localStorage.setItem("roria-ai-profiles",JSON.stringify(aiProfiles))}
 function profileNow(){return aiProfiles.find(p=>p.id===selectedProfileId)||null}
+
+function renderProfileBuilderMon(m,i,src){
+ const cfg={...m,personalities:m.personalities||[],personalityMode:m.personalityMode||"natural"};
+ const moves=[0,1,2,3].map(j=>`<div class="move-pick"><label>Move ${j+1}</label><input class="move-search profile-move-field" list="moveOptions" placeholder="Search moves…" value="${escapeAttr(m.moves?.[j]||"")}" oninput="showMoveInfo(this.value)" onchange="setProfileMove(${i},${j},this.value);showMoveInfo(this.value)" onfocus="showMoveInfo(this.value)"><button type="button" class="move-info-button" onclick="showMoveInfo(this.previousElementSibling.value)">Details</button></div>`).join("");
+ const abilities=validAbilities(src).map(x=>`<option value="${escapeAttr(x)}" ${m.ability===x?"selected":""}>${escapeHtml(x)}</option>`).join("");
+ const items=itemCatalog.map(x=>`<option value="${escapeAttr(x.name)}" ${m.item===x.name?"selected":""}>${escapeHtml(x.name)}</option>`).join("");
+ const statControls=["hp","energy","attack","defense","rattack","rdefense","speed"].map(k=>["ups","tps"].map(bucket=>{const max=bucket==="ups"?40:200,val=m[bucket]?.[k]??(bucket==="ups"?40:0),label=k.toUpperCase()+" "+(bucket==="ups"?"UP":"TP");return `<label>${label}<div class="tp-control"><input class="tp-range" type="range" min="0" max="${max}" value="${val}" oninput="setProfileStat(${i},'${bucket}','${k}',this.value);this.nextElementSibling.value=this.value"><input class="field tp-number" type="number" min="0" max="${max}" value="${val}" oninput="setProfileStat(${i},'${bucket}','${k}',this.value);this.previousElementSibling.value=this.value"></div></label>`}).join("")).join("");
+ return `<article class="mon team-mon builder-mon-row profile-builder-mon"><div class="builder-mon-identity"><div class="sprite-row"><button type="button" class="team-sprite-trigger" onclick="openProfileSprite(${i})" aria-label="Change ${escapeAttr(src.name)} appearance">${spriteHTML({...src,variant:m.variant||"Normal"},"loomian-sprite")}<span>Change sprite</span></button><div><strong>#${String(src.id).padStart(3,"0")} ${escapeHtml(src.name)}</strong>${typePills(src)}<small>Player Profile roster · ${i+1}/7</small></div></div><div class="team-actions"><button type="button" class="danger" onclick="removeProfileMon(${i})">Remove</button></div></div><div class="builder-mon-loadout"><details class="loadout" open><summary>Loadout</summary><div class="loadout-grid move-pick-grid">${moves}</div><label>Ability</label><select class="field" onchange="setProfileValue(${i},'ability',this.value)"><option value="">No ability selected</option>${abilities}</select><label>Personality</label>${personalityControlHTML(src,cfg,"updateProfilePersonality("+i+",{slot},{value})")}<label>Held item</label><select class="field" onchange="setProfileValue(${i},'item',this.value)"><option value="">No item</option>${items}</select><div class="builder-section-label">Calculated battle stats · Level 50</div>${loadoutStatsHTML(src,cfg,"profile",i)}<details class="tp-up-section"><summary>Training Points & Unique Points</summary><div class="loadout-grid tp-up-grid">${statControls}</div></details></details></div></article>`;
+}
 function refreshProfiles(){
  const p=profileNow();
  $("profileSelect").innerHTML=aiProfiles.map(x=>"<option value='"+x.id+"' "+(p&&p.id===x.id?"selected":"")+">"+escapeHtml(x.name)+"</option>").join("");
@@ -963,17 +978,7 @@ function refreshProfiles(){
  $("profileNames").innerHTML=roster.filter(x=>!x.isEmpty).map(x=>"<option value='"+escapeAttr(x.name)+"'></option>").join("");
  if(!p){$("profileTeam").innerHTML="<p class='muted'>Create a profile, then add up to seven Loomians.</p>";return}
  const learned=p.learning?.moveTypes||{},learnedTop=Object.entries(learned).sort((a,b)=>b[1]-a[1]).slice(0,3);let html="<h3>"+escapeHtml(p.name)+" · "+p.team.length+"/7</h3><p class=\"muted\">Adaptive battle memory: "+(p.learning?.turns||0)+" player moves observed"+(learnedTop.length?"; frequent types: "+learnedTop.map(x=>escapeHtml(x[0])+" ("+x[1]+")").join(", "):"")+". This profile learns locally from battles played against it.</p>";
- p.team.forEach((m,i)=>{
-  const src=roster[m.id-1],ab=validAbilities(src);
-  html+="<div class='catalog-row profile-mon-card'><div class='row profile-mon-heading'><button type='button' class='profile-sprite-trigger' onclick='openProfileSprite("+i+")' aria-label='Change "+escapeAttr(src.name)+" appearance'>"+spriteHTML({...src,variant:"base"},"profile-mon-sprite")+"<span>Change sprite</span></button><div class='profile-mon-title'><b>"+escapeHtml(src.name)+"</b>"+typePills(src)+"</div><button onclick='removeProfileMon("+i+")'>Remove</button></div>";
-  for(let j=0;j<4;j++)html+="<label>Move "+(j+1)+"</label><input class='field profile-move-field' list='moveOptions' value='"+escapeAttr(m.moves[j]||"")+"' onchange='setProfileMove("+i+","+j+",this.value)' style='width:100%'>";
-  html+="<label>Ability</label><select class='field' onchange='setProfileValue("+i+",\"ability\",this.value)' style='width:100%'><option value=''>None</option>"+ab.map(a=>"<option "+(m.ability===a?"selected":"")+">"+escapeHtml(a)+"</option>").join("")+"</select>";
-  html+="<label>Personality / Speed nature</label><select class='field' onchange='setProfileValue("+i+",\"speedNature\",this.value)' style='width:100%'>"+personalityOptions(src).map(n=>"<option "+((m.speedNature||"Nothing")===n?"selected":"")+">"+n+"</option>").join("")+"</select>";
-  html+="<label>Item</label><select class='field' onchange='setProfileValue("+i+",\"item\",this.value)' style='width:100%'><option value=''>None</option>"+itemCatalog.map(it=>"<option "+(m.item===it.name?"selected":"")+">"+escapeHtml(it.name)+"</option>").join("")+"</select><div class='loadout-grid'>";
-  profileStats.forEach(k=>{html+="<label>"+k.toUpperCase()+" UP<input class='field' type='number' min='0' max='40' value='"+(m.ups?.[k]??40)+"' onchange='setProfileStat("+i+",\"ups\",\""+k+"\",this.value)'></label>"});
-  profileStats.forEach(k=>{html+="<label>"+k.toUpperCase()+" TP<input class='field' type='number' min='0' max='200' value='"+(m.tps?.[k]??0)+"' onchange='setProfileStat("+i+",\"tps\",\""+k+"\",this.value)'></label>"});
-  html+="</div></div>";
- });
+ p.team.forEach((m,i)=>{const src=roster[m.id-1];html+=renderProfileBuilderMon(m,i,src)});
  html+="<div class='catalog-row' style='border:2px solid #d8bd5c;background:#fffdf3!important'><h3>Saved Teams</h3><p class='muted'>Save named versions of this player profile’s team. Each saved team retains its Loomians, moves, abilities, items, UPs and TPs.</p><div class='controls'><input id='profileTeamName' class='field' placeholder='Name this team' maxlength='80'><button type='button' class='primary' onclick='saveProfileTeam()'>Save current team</button></div><div id='profileSavedTeams'>"+renderProfileSavedTeams(p)+"</div></div>";
  html+="<div class='catalog-row' style='border:2px solid #d8bd5c;background:#fffdf3!important'><div class='row'><div><h3>"+escapeHtml(p.name)+" / Training Sessions</h3><p class='muted'>Sessions saved inside this player profile. "+(p.trainingSessions||[]).length+" session(s) · "+(p.trainingLog||[]).length+" paired turn(s).</p></div><button type='button' onclick='openAgentTrainingFolder()'>Open training folder</button></div><div id='agentTrainingFolderContents' class='hidden'><input id='agentTrainingSearch' class='field' type='search' placeholder='Search sessions, Loomians, moves, opponent actions…' oninput='searchAgentTrainingFolder(this.value)' style='width:100%;margin:10px 0'><div id='agentTrainingFolderResults'>"+renderAgentTrainingFolder(p)+"</div></div></div>";;
  $("profileTeam").innerHTML=html;
@@ -1010,7 +1015,8 @@ function openAgentTrainingFolder(){
 function createProfile(){const p={id:"profile"+Date.now(),name:$("profileName").value.trim()||"Practice profile",team:[],trainingLog:[],trainingSessions:[],trainingFolder:{name:"Training Sessions",version:1,sessionIds:[]},learning:{moveTypes:{},moveCategories:{},moveNames:{},turns:0}};aiProfiles.push(p);selectedProfileId=p.id;saveProfiles();refreshProfiles()}
 function addProfileMon(){const p=profileNow(),n=$("profileSearch").value.trim().toLowerCase(),src=roster.find(x=>!x.isEmpty&&!p?.team.some(m=>m.id===x.id)&&(x.name.toLowerCase()===n||String(x.id)===n));if(!p||!src||p.team.length>=7){if(p?.team.length>=7)alert("This profile already has seven Loomians.");else if(n)alert("Choose an exact Loomian name from the suggestions (or enter its number).");return}const ups={},tps={};profileStats.forEach(k=>{ups[k]=40;tps[k]=0});const opts=personalityOptions(src);p.team.push({id:src.id,moves:defaultMoves(src),ability:validAbilities(src)[0]||"",item:"",speedNature:opts.includes("Nothing")?"Nothing":opts[0],ups,tps});$("profileSearch").value="";saveProfiles();refreshProfiles()}
 function removeProfileMon(i){const p=profileNow();if(p){p.team.splice(i,1);saveProfiles();refreshProfiles()}}
-function setProfileMove(i,j,v){const p=profileNow();if(p){p.team[i].moves[j]=v;saveProfiles()}}
+function setProfileMove(i,j,v){const p=profileNow(),m=p?.team?.[i],found=moveByName(v);if(!m)return;m.moves??=[];m.moves[j]=found?found.name:String(v||"").trim();saveProfiles()}
+function updateProfilePersonality(i,slot,value){const p=profileNow(),m=p?.team?.[i];if(!m)return;const src=roster[m.id-1];m.personalities=Array.isArray(m.personalities)?m.personalities:[];m.personalityMode=m.personalityMode||"natural";applyPersonalityEdit(src,m,slot,value);saveProfiles();refreshProfiles()}
 function setProfileValue(i,k,v){const p=profileNow();if(p){p.team[i][k]=v;saveProfiles()}}
 function setProfileStat(i,k,st,v){const p=profileNow();if(p){p.team[i][k]??={};p.team[i][k][st]=Math.max(0,Math.min(k==="ups"?40:200,Number(v)||0));saveProfiles()}}
 function randomiseProfile(){const p=profileNow();if(!p)return;p.team=roster.filter(x=>!x.isEmpty).sort(()=>Math.random()-.5).slice(0,7).map(src=>{const ups={},tps={};profileStats.forEach(k=>{ups[k]=Math.floor(Math.random()*41);tps[k]=Math.floor(Math.random()*201)});return {id:src.id,moves:moveCatalog.filter(m=>src.types.includes(m.type)).sort(()=>Math.random()-.5).slice(0,4).map(m=>m.name),ability:validAbilities(src)[0]||"",item:"",speedNature:personalityOptions(src)[Math.floor(Math.random()*personalityOptions(src).length)],ups,tps}});saveProfiles();refreshProfiles()}
