@@ -4,7 +4,7 @@
 - 101/121 Support moves now have descriptions. The remaining 20 Support and 94 non-Support descriptions are itemised in `data/MOVE_DESCRIPTION_SOURCES.md` for follow-up verification.
 - Audited other reference fields: 292/292 ability descriptions and 57/57 item effects are populated. Flagged disputed/missing move strength data without guessing.
 - Official Wiki access was blocked during this pass; community-source descriptions are attributed and are not represented as official Wiki text.
-- JavaScript syntax validation: pending. GitHub commit: pending. Render deployment: pending.
+- JavaScript syntax validation: passed for both script blocks (syntax-only; no interactive browser test). Implementation: `d8f433cb423a061b5ab792bda5281b3c9e0c7fa3` — Render LIVE (`dep-dcs6jbqfngtc73evu8d0`). Source audit: `4a7b2a7c04ee64b330d3911c24808f183fcf6a66` — Render LIVE (`dep-dcs6jccaqiuc73an6evg`).
 ## 2 January 2027 — Training Arena repair and named Player Profile teams
 - Fixed Training Arena navigation lifecycle: leaving the Training Arena now cleanly ends the active training view, returns the battle panel to its normal mount, clears pending half-turn choices and preserves all completed training records.
 - Added an explicit **End Training** control with confirmation; completed training data remains saved in the selected Player Profile.
