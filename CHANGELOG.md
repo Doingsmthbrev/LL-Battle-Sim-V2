@@ -174,3 +174,12 @@ All dates are 2 January 2027 (project-local development date).
 - Updated the in-game type-pill renderer to display the type icons with text fallbacks.
 - GitHub import commit: `0661b7212a7e2cf687c4843609e2fa53524b0900`; interface/status commit: `fd5954656f5a513b60356df4546a75642689ee0b`.
 - Render frontend deployment: `dep-dcsdr9mc6qcc73b71ph0` — LIVE.
+
+
+## 2 January 2027 — Sprite contrast, team picker and Damage Calculator viewer
+- Changed sprite tile surfaces to pale neutral white-blue with defined borders, contrasting against the light-blue All Loomians cards; replaced the dark team-menu sprite backgrounds.
+- Team Selection now displays only each Loomian’s Base sprite. Clicking it opens a Base / Alpha Gleaming / Gamma Gleaming / Halloween picker; a successfully loaded selection updates that Loomian’s loadout appearance for battle. Removed the duplicate appearance dropdown from loadout settings.
+- Repaired the Damage Calculator sprite viewer path to `../sprites/`, with PNG-first and WebP fallback. The Sprite button is inserted beside each Loomian selector, accounting for Select2-rendered controls.
+- JavaScript syntax validation passed for all inline scripts in both `index.html` and `damage-calculator/index.html`.
+- GitHub commits: `bc5d2769f2733e607202fcde6a27bef6d0f7c7a0`, `35811ec30c9d1f1aa49b37bd8f15159e16436237`, `86e612261b61157660af703a5cc79b910c7b71d7`, `f5cf2067a87183be0e8c6b3c5cad2fd1332e5d29`.
+- Render deployment status: pending verification.
