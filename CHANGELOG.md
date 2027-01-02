@@ -1,3 +1,13 @@
+## 2 January 2027 — Complete Loomian personality support
+- Replaced the single Speed-nature control in My Team and Opponent Team loadouts with a full personality-format selector and individual trait selectors.
+- Normal Loomians support: one Very positive + two negative traits; two positive + one Very negative trait; one positive + one negative; one regular trait; or Indifferent.
+- Roamers, fossils and the existing restricted/non-rallyable species group support: one regular positive + one regular negative; one regular positive or negative trait; or Indifferent. Very traits and three-trait Totem formats are not offered to this group.
+- Added all six personality stat pairs: Hyper/Dull (Energy), Brawny/Frail (Melee Attack), Robust/Tender (Melee Defense), Smart/Clumsy (Ranged Attack), Clever/Foolish (Ranged Defense), and Nimble/Sluggish (Speed). Regular traits apply ±10%; Very traits apply ±20%. Health has no personality trait.
+- Battle stat generation now applies the selected personality modifiers to the corresponding calculated stats for both teams. Existing saved Speed-nature-only configurations migrate to compatible single regular traits.
+- Validation: inline JavaScript syntax checks passed; isolated runtime tests confirmed the legal mode lists, default trait uniqueness, stat modifiers and legacy migration.
+- GitHub commits: `ec900b3`, `52299e6`, `24b4458`, `465b4c2`, `bd1efd2`, `0461004`, `8ec28bc`.
+- Render deployment: pending verification.
+
 ## 2 January 2027 — Team Preview usability and team persistence
 - Moved **Find a Loomian to Add** above the player's roster so the search and add workflow is immediately accessible.
 - Added per-Loomian **Minimise details / Expand details** controls. The compact card retains the sprite, identity, types, battle-pick state and roster actions; the loadout details can be hidden without removing the Loomian.
