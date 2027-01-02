@@ -1,3 +1,9 @@
+## 2 January 2027 — Damage Calculator sprite viewer and All Loomians gallery styling
+- Added a Sprite button beside both Loomian selectors in the bundled Damage Calculator. The viewer supports Base, Alpha, Gamma and Halloween, falling back to Base if a requested variant is unavailable.
+- Applied a soft blue background and coordinated sprite tile styling to the All Loomians catalogue.
+- Screenshot-derived sprite extraction through #265 is available as a separate archive; those crops have not yet been merged into the site assets. The remaining roster extraction and crop QA are still in progress.
+- Commit and Render deployment status: pending.
+
 ## 2 January 2027 — Loomian sprite assets collected and appearance selector integrated
 - Successfully committed 507 original wiki sprite files for the 398-entry roster: 167 Base, 164 Alpha, 164 Gamma and 12 Halloween forms. 231 roster entries currently have no matching Base file under the collector's title patterns; these remain explicitly missing, not replaced with unrelated artwork.
 - `sprites/manifest.json` records each collected form, individual Loomian wiki page, source file title and original image URL. Original WebP format is preserved.

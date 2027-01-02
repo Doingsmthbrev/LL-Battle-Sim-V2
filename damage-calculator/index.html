@@ -1771,6 +1771,42 @@
 <style>
 .backup-tabs{display:flex;gap:8px;margin:10px 0}.backup-tab{padding:8px 12px;border:1px solid #888;border-radius:6px;background:#eee;cursor:pointer}.backup-tab.active{background:#34495e;color:white}.backup-editor-field,.backup-editor-data{display:block;box-sizing:border-box;width:100%;margin:6px 0 12px;padding:9px}.backup-editor-data{min-height:170px;font-family:monospace;white-space:pre;overflow:auto}.backup-recall-controls select{max-width:100%;min-width:170px}.backup-set-btn.danger{background:#8b2525;color:white;border-color:#8b2525}[hidden]{display:none!important}
 </style>
+
+<style>
+/* LL Battle Sim sprite viewer */
+.ll-sprite-open{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;margin:5px 0 5px 8px;padding:7px 12px;border:1px solid #8ab9df;border-radius:8px;background:#e7f3ff;color:#173b59;font-weight:700;cursor:pointer}
+.ll-sprite-open:hover{background:#d4eaff;border-color:#4f9bd6}
+.ll-sprite-modal{position:fixed;inset:0;z-index:99999;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(13,35,55,.58)}
+.ll-sprite-modal.is-open{display:flex}
+.ll-sprite-dialog{width:min(420px,100%);padding:20px;border-radius:18px;background:#edf7ff;color:#18364f;border:1px solid #a9cfea;box-shadow:0 18px 60px #102b4666;text-align:center}
+.ll-sprite-dialog h2{margin:0 0 12px;font-size:20px}
+.ll-sprite-dialog img{display:block;width:min(260px,75vw);height:240px;object-fit:contain;margin:10px auto;background:linear-gradient(145deg,#d9efff,#c3e1f8);border:1px solid #b1d4ef;border-radius:14px;padding:12px}
+.ll-sprite-dialog select{max-width:100%;padding:9px 12px;border:1px solid #9dc4e3;border-radius:8px;background:white;color:#18364f}
+.ll-sprite-dialog .ll-sprite-close{margin-top:14px;padding:9px 18px;border-radius:8px;background:#1e6598;color:white;border:0}
+.ll-sprite-caption{font-size:13px;color:#46657e;margin:4px 0}
+</style>
+<div id="llSpriteModal" class="ll-sprite-modal" role="dialog" aria-modal="true" aria-labelledby="llSpriteTitle">
+ <div class="ll-sprite-dialog">
+  <h2 id="llSpriteTitle">Loomian Sprite</h2><div id="llSpriteCaption" class="ll-sprite-caption"></div>
+  <img id="llSpriteImage" alt="Selected Loomian sprite">
+  <label for="llSpriteVariant">Appearance </label><select id="llSpriteVariant"><option value="base">Base</option><option value="alpha">Alpha Gleaming</option><option value="gamma">Gamma Gleaming</option><option value="halloween">Halloween</option></select>
+  <div><button type="button" class="ll-sprite-close" id="llSpriteClose">Close</button></div>
+ </div>
+</div>
+<script>
+(function(){
+ const modal=document.getElementById('llSpriteModal'),img=document.getElementById('llSpriteImage'),caption=document.getElementById('llSpriteCaption'),variant=document.getElementById('llSpriteVariant');
+ let current={id:0,name:''};
+ function slug(s){return String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
+ function show(){const v=variant.value;const base='../../sprites/'+String(current.id).padStart(3,'0')+'-'+slug(current.name)+'-';img.hidden=false;img.src=base+v+'.webp';img.onerror=function(){if(v!=='base'){img.src=base+'base.webp';variant.value='base'}else{img.hidden=true;caption.textContent=current.name+' — sprite not available yet'}};caption.textContent=current.name+' · '+v.charAt(0).toUpperCase()+v.slice(1)}
+ function openFor(side){const sel=document.getElementById('pokes'+side);if(!sel||sel.selectedIndex<0)return;const opt=sel.options[sel.selectedIndex];const name=(opt.textContent||'').trim();const value=opt.value;let id=Number(value);if(!id||!name||/select|choose/i.test(name)){caption.textContent='Select a Loomian first.';return}current={id,name};variant.value='base';show();modal.classList.add('is-open')}
+ [1,2].forEach(side=>{const sel=document.getElementById('pokes'+side);if(!sel)return;const btn=document.createElement('button');btn.type='button';btn.className='ll-sprite-open';btn.textContent='Sprite';btn.setAttribute('aria-label','View sprite for Loomian '+side);btn.addEventListener('click',()=>openFor(side));sel.insertAdjacentElement('afterend',btn)});
+ variant.addEventListener('change',show);
+ document.getElementById('llSpriteClose').addEventListener('click',()=>modal.classList.remove('is-open'));
+ modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('is-open')});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')modal.classList.remove('is-open')});
+})();
+</script>
 </body>
 <script>
     function restrict(value, min, max) {
