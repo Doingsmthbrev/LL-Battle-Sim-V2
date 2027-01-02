@@ -1,7 +1,7 @@
 ## 2 January 2027 — Sprite rendering clarity
 - Set sprite artwork to pixelated image interpolation at display sizes, preserving crisp pixel-art edges rather than browser-smoothing tiny source sprites.
 - The screenshot-derived crop enhancement work uses pixel-preserving enlargement; it does not invent new sprite details.
-- UI deployment status: pending verification.
+- UI deployment: LIVE on Render, service `srv-dcsaqle8bjmc738441d0`, deploy `dep-dcsd2e6k1f9s73c57ns0` (commit `83183eb79a9436630725775724475fb6fc8b7360`).
 
 ## 2 January 2027 — Expanded individual-page sprite discovery
 - Extended the wiki collector to inspect the image list on every Loomian's own wiki page after checking known Base/Alpha/Gamma/Halloween filename conventions.
