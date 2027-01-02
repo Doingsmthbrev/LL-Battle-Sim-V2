@@ -1,9 +1,9 @@
 ## 2 January 2027 — Clean Incognito cloud-backup API rebuild
-- Prepared the existing Node.js backup API for a fresh Render service under the transferred repository owner.
+- Created a separate Render Node.js web service, `ll-battle-sim-backup-api-v2`, from the canonical repository on `main` in Singapore, with `/healthz` health checks.
 - Isolated the new cloud backup at `backups/incognito-cloud-v1.json`; the previous backup file is not read, imported, overwritten or deleted.
-- Updated the API's default CORS origin to the newly created Render static-site URL. Render service creation and secret configuration are still pending.
-- Storage remains the existing private GitHub-backed backup repository for this first API rebuild; no old saved data is migrated. A database-backed per-user save system would be a separate upgrade.
-- Validation: source inspected; deployment not yet created or verified.
+- Updated the frontend to use the new API URL and changed cloud-backup status text to describe cloud storage rather than the legacy GitHub endpoint.
+- The API uses the existing private GitHub-backed storage pattern for this first rebuild; no old saved data is migrated. It requires fresh `APP_PASSWORD`, `SESSION_SECRET`, and a GitHub token with Contents read/write access to the backup repository.
+- Deployment and authenticated save/restore test: pending.
 
 ## 2 January 2027 — Dream Team decoder research started
 - Added an attributed public sample corpus covering 166 unique individual-set codes, three full-team codes from Kilson videos, and one additional individual-set code.
