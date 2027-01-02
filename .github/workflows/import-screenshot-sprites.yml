@@ -8,6 +8,7 @@ on:
       - "scripts/import_screenshot_sprites.py"
       - "loomian_sprites_090-265.zip"
       - "loomian_sprites_266-398_enhanced.zip"
+      - "ll_type_sprites.zip"
   workflow_dispatch:
 
 permissions:
@@ -30,7 +31,7 @@ jobs:
           python scripts/import_screenshot_sprites.py
       - name: Remove uploaded archives from source root
         run: |
-          rm -f loomian_sprites_090-265.zip loomian_sprites_266-398_enhanced.zip
+          rm -f loomian_sprites_090-265.zip loomian_sprites_266-398_enhanced.zip ll_type_sprites.zip
       - name: Record import in changelog
         run: |
           cat >> CHANGELOG.md <<'EOF'
@@ -44,7 +45,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add sprites/ CHANGELOG.md loomian_sprites_090-265.zip loomian_sprites_266-398_enhanced.zip
+          git add sprites/ types/ CHANGELOG.md loomian_sprites_090-265.zip loomian_sprites_266-398_enhanced.zip ll_type_sprites.zip
           git commit -m "Import screenshot-derived Loomian sprites"
           git pull --rebase origin main
           git push
