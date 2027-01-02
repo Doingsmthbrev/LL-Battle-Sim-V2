@@ -183,3 +183,14 @@ All dates are 2 January 2027 (project-local development date).
 - JavaScript syntax validation passed for all inline scripts in both `index.html` and `damage-calculator/index.html`.
 - GitHub commits: `bc5d2769f2733e607202fcde6a27bef6d0f7c7a0`, `35811ec30c9d1f1aa49b37bd8f15159e16436237`, `86e612261b61157660af703a5cc79b910c7b71d7`, `f5cf2067a87183be0e8c6b3c5cad2fd1332e5d29`.
 - Render frontend deployment `dep-dcsdv2h3iqcc7387fpe0` — LIVE.
+
+
+## 2 January 2027 — Damage Calculator alignment and Player Profile sprite coverage
+- Shifted the Damage Calculator page and its main wrapper to the left edge, with no left page margin; renamed the adjacent sprite action to **View Sprite**.
+- Applied the All Loomians pale-blue gradient sprite tile treatment to the team preview and Player Profile team cards.
+- Added clickable Base sprite previews to each Player Profile team member. The shared picker changes the profile member's appearance among Base, Alpha, Gamma and Halloween; successful selections are stored on the profile and flow into saved teams and training battles.
+- Added Base sprite previews to named saved teams and Training Arena team previews.
+- Improved move selection cards, input contrast, focus states, touch target sizing and Details buttons in the main simulator and Player Profile loadouts.
+- JavaScript syntax validation passed: 2 inline blocks in `index.html`, 10 inline blocks in `damage-calculator/index.html`.
+- GitHub commits: `3724aa41cbeb3952bf1b7d230088cf0609414edc`, `bb2763c66b1523067cb7fece1f965a743bf5404e`, `37a13fb40d502c30267a70cbd01889a991aecebe`, `bcb0b48cafb5fa9a1c1269d46d89d6492804cd43`.
+- Render deployment: pending verification.
