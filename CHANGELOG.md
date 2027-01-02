@@ -1,3 +1,10 @@
+## 2 January 2027 — Loomian sprite assets collected and appearance selector integrated
+- Successfully committed 507 original wiki sprite files for the 398-entry roster: 167 Base, 164 Alpha, 164 Gamma and 12 Halloween forms. 231 roster entries currently have no matching Base file under the collector's title patterns; these remain explicitly missing, not replaced with unrelated artwork.
+- `sprites/manifest.json` records each collected form, individual Loomian wiki page, source file title and original image URL. Original WebP format is preserved.
+- Updated the frontend sprite renderer to use the bundled `-base.webp` assets by default and select Alpha, Gamma or Halloween assets from the appearance setting, falling back to Base when a special form is unavailable.
+- GitHub Actions run `53279033421` — SUCCESS. Asset commit: see current `main` history. Earlier upload race was resolved by committing generated files before rebasing and pushing.
+- Frontend changes committed in `b2a38b9` and `22937ba`. Render deployment: pending verification.
+
 ## 2 January 2027 — Sprite asset retrieval and push recovery
 - The corrected collector successfully retrieved 441 original wiki assets across the permitted forms: 145 Base, 142 Alpha, 142 Gamma and 12 Halloween variants. The wiki currently exposes matching assets for only part of the 398-entry roster; no missing forms are fabricated.
 - The first asset commit was rejected because concurrent changelog commits advanced `main` while the collection job was running. Updated the workflow to rebase on the latest `main` before pushing, then triggered a fresh collection run.
