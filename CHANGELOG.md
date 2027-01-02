@@ -349,8 +349,8 @@ All dates are 2 January 2027 (project-local development date).
 - Validated both inline script blocks and ran mocked-DOM smoke tests for Team Preview search, add/remove, and card rendering. Interactive browser testing was not available in this environment.
 - GitHub implementation commit: `3e4e29a`; documentation commit: `cd363c9`. Render implementation deployment: LIVE (`dep-dcsfo0c0916s73cmoff0`); changelog deployment: LIVE (`dep-dcsfo17iq4ic73eugcf0`).
 
-## 2 January 2027 — Team Preview add confirmation and roster visibility
-- Search results now keep already-added Loomians visible and label them “Already in YOUR roster” instead of dropping them and reporting zero matches.
-- Adding a Loomian now gives an explicit confirmation naming it and its roster position count, scrolls the newly added roster card into view, and briefly highlights that card.
-- Corrected stale “Your selected five” search wording to distinguish the seven-member roster from the five battle picks. Added a clear full-roster message.
-- Validation: pending local JavaScript and DOM smoke tests; Render deployment: pending.
+## 2 January 2027 — Team Preview roster add/remove interaction repair
+- Replaced the fragile inline `onclick="toggle(...)"` controls with one delegated click handler using explicit `data-roster-action` and Loomian ID attributes. This prevents the Add button from silently failing to update the player roster.
+- Added a single, explicit add/remove path that updates the chosen roster, battle picks, lead, roster cards and search-result state together; added Loomian cards are highlighted and scrolled into view.
+- Kept added Loomians visible in search results with a disabled “Already in YOUR roster” state, and added an accessible live status message for confirmations and full-roster feedback.
+- JavaScript syntax and targeted add/remove state tests: pending; Render deployment: pending.
