@@ -211,3 +211,9 @@ All dates are 2 January 2027 (project-local development date).
 - Added responsive single-column behaviour for mobile and compact tablet layouts; retained existing calculator IDs and event handlers.
 - Moved zoom controls to the upper-right on desktop and kept them clear of the title on mobile.
 - GitHub implementation commit: 70f103655814079dfb4e36e6386176d7032608d3; Render deployment: pending verification.
+
+## 2 January 2027 — Team Preview side subtabs
+- Split Team Preview into dedicated **My Team** and **Opponent Team** subtabs, each with its own roster management and selection interface.
+- Moved opponent roster controls, profile loading, randomisation, loadout editing and weakness audit into Opponent Team; player's roster, Loomian search and loadout editing remain in My Team.
+- Added responsive tab styling and accessible tab selection state. Existing roster data and battle-selection logic are preserved.
+- GitHub implementation commit: b10775f71975a00dc38b660b2d997201d8878356; Render deployment: pending verification.
