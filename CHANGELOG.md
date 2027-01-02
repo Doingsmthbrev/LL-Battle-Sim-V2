@@ -3,7 +3,7 @@
 - The screenshot set does not provide reliable triads for #360–366. #372 and #384 are unlisted roster slots; #385 Cosmiore shows multiple special states without a clear Base/Alpha/Gamma mapping. These are explicitly excluded rather than guessed.
 - Enhanced archive created: `loomian_sprites_266-398_enhanced.zip`. It is ready for repository import, but has not been merged into the live `sprites/` folder because the current GitHub file tools cannot transfer the local binary archive directly.
 - The expanded wiki workflow completed successfully but found no new unique assets beyond the existing collection. The previous 507 original wiki assets were preserved; the manifest still reports 231 missing Base sprites.
-- Live UI remains deployed on Render. Latest verified deploy before this changelog update: `dep-dcsd5se7bikc73fkocjg` (LIVE).
+- Live UI remains deployed on Render. Latest Render deploy after the changelog update: `dep-dcsda80473hc73fqqdv0` (LIVE, commit `f6a84b8d11a0d489590271beb3c3e2be6630235b`).
 
 ## 2 January 2027 — Sprite index fallback and manifest preservation
 - The wiki collector now checks both the individual Loomian page and the community-maintained Loomian Menu Sprites index pages for Base, Alpha, Gamma and Halloween image titles.
