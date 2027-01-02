@@ -230,6 +230,11 @@ nav::-webkit-scrollbar-thumb { background: #c8b15f; border-radius: 8px; }
 #team .team-mon-collapsed{min-height:0}
 #team .team-mon-collapsed .team-mon-details{display:none!important}
 #team .team-mon-details[hidden]{display:none!important}
+
+/* Compact full-personality controls in Team Preview loadouts */
+.personality-editor{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:9px;margin:10px 0;padding:10px;border:1px solid var(--line);border-radius:9px;background:#fafafa}
+.personality-editor label{display:grid;gap:5px;font-weight:650;font-size:13px}
+.personality-editor small{grid-column:1/-1;line-height:1.45}
 </style>
 <style id="tp-up-regulator-style">
 .loadout-grid .tp-control{display:grid;grid-template-columns:minmax(0,1fr) 64px;align-items:center;gap:8px;margin-top:5px}
