@@ -352,4 +352,4 @@ All dates are 2 January 2027 (project-local development date).
 ## 2 January 2027 — Team Preview button action binding hardened
 - The previous delegated click handler did not resolve the reported live interaction failure. Replaced it with an explicit, namespaced `window.llBattleSimRosterAction` entry point invoked directly by each Add and Remove button, avoiding reliance on event bubbling or the generic `toggle` name.
 - Both actions continue through one state-update function that synchronizes the chosen roster, battle picks, lead, visible cards and status feedback.
-- Validation: pending syntax and click-path tests; Render deployment: pending.
+- Validation: both inline JavaScript blocks pass syntax checks; targeted action-path tests confirm Falkyrie is added (1/7), removed, and status text updates. A full live browser click-through could not be run from this environment. Render implementation deploy `dep-dcsfvl8jo6nc73cc0a30` is live; changelog deploy pending.
