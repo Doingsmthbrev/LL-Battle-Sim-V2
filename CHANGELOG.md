@@ -227,4 +227,4 @@ All dates are 2 January 2027 (project-local development date).
 - Replaced number-only Training Point (TP) and Unique Point (UP) inputs in both My Team and Opponent Team loadouts with paired range sliders and editable numeric boxes.
 - Dragging a slider or typing a number synchronises the adjacent control immediately. TP remains bounded to 0–200; UP remains bounded to 0–40.
 - Preserved the existing loadout data structure and saved-team/profile compatibility.
-- Frontend implementation commit: `b2fdeafca4630a00ea5b19dc9f931a18a93687cc`; Render deployment: pending verification.
+- Frontend implementation commit: `b2fdeafca4630a00ea5b19dc9f931a18a93687cc`; Render deployment `dep-dcsebdp3iqcc7387niqg` — LIVE. Changelog documentation commit: pending deployment verification.
