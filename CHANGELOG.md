@@ -166,3 +166,11 @@ All dates are 2 January 2027 (project-local development date).
 - Imported the supplied Base, Alpha and Gamma sprite PNGs for the roster ranges #090–265 and #266–398 into the bundled `sprites/` directory, preserving existing wiki-sourced assets and their provenance in `sprites/manifest.json`.
 - The importer skips any ID/variant already represented in the manifest and does not guess missing or ambiguous forms. Uploaded ZIP archives are removed after successful extraction to avoid keeping duplicate binary payloads in the repository.
 - GitHub Actions performs the import; Render deployment status is recorded after the frontend deploy is verified.
+
+
+## 2 January 2027 — Type and Loomian sprite import deployed
+- Fixed the sprite-import workflow: it now stages imported files and removed source archives together, avoiding the previous Git pathspec and unstaged-deletion failures.
+- Confirmed all 17 type PNGs exist under `types/`; the existing Loomian screenshot imports remain preserved in `sprites/`.
+- Updated the in-game type-pill renderer to display the type icons with text fallbacks.
+- GitHub import commit: `0661b7212a7e2cf687c4843609e2fa53524b0900`; interface/status commit: `fd5954656f5a513b60356df4546a75642689ee0b`.
+- Render frontend deployment: `dep-dcsdr9mc6qcc73b71ph0` — LIVE.
