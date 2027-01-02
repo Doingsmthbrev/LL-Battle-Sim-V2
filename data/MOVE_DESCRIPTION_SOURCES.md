@@ -1,0 +1,517 @@
+# Move Description Sources and Data Audit
+
+Updated: 2 January 2027
+
+## Coverage
+
+- Simulator move records reviewed: 466.
+- Descriptions added: 352.
+- Exact-name-and-type descriptions from Swoldex 2.0: 252.
+- Additional descriptions from the LoomBase community dataset: 100.
+- Support moves: 121 total; 101 now have individual descriptions; 20 remain unverified.
+- Other moves: 345 total; 251 now have descriptions; 94 remain unverified.
+- Ability descriptions: 292/292 populated.
+- Item effects: 57/57 populated.
+
+## Source attribution
+
+Every move with a newly populated description carries a `descriptionSource` field in `index.html`.
+
+### Swoldex 2.0
+
+Repository: https://github.com/LiquidSamurott/Swoldex-2.0
+Move data: `dex/data/moveData.js`
+
+Moves used:
+- Accelerate
+- Aggravate
+- Aim
+- Air Blade
+- Air Shot
+- Air Whip
+- Ancient Roar
+- Apparition
+- Aqua Jaws
+- Armor Down
+- Augment
+- Baffle
+- Bag of Tricks
+- Bait
+- Bamboozle
+- Banana Split
+- Bane of Haste
+- Baneful Bash
+- Barbs
+- Barter
+- Bash
+- Battering Ram
+- Battle Chime
+- Battle Horn
+- Beast's Slumber
+- Bequeath
+- Blaze Chomp
+- Blaze Punch
+- Blindspot Batter
+- Blood Drain
+- Bludgeon
+- Body Crash
+- Body Slam
+- Boiling Press
+- Boom Bash
+- Boulder Blast
+- Brace
+- Brain Exercise
+- Brain Freeze
+- Brainwash
+- Brawn Boost
+- Briar Block
+- Buck Up
+- Bug Bite
+- Bulk Up
+- Burn Up
+- Burrow
+- Bush Whack
+- Canister Burst
+- Carnivorous Snap
+- Cerebral Slash
+- Charade
+- Chilly Chomp
+- Chomp
+- Chop
+- Clamp
+- Clamp Claw
+- Clawber
+- Clay Slap
+- Clean Up
+- Climate Cannon
+- Coconut Bomb
+- Complete Demolition
+- Conclusion
+- Confound
+- Corrode
+- Cosmic Chime
+- Counter Stance
+- Cyclone Slam
+- Dark Surge
+- Dart Burst
+- Dawdle
+- Daydream
+- Dazzling Barrage
+- Deep Freeze
+- Dino Claws
+- Discordance
+- Disperse
+- Dissipate
+- Dissonant Chord
+- Dive Bomb
+- Dodge
+- Double Beat
+- Double Sting
+- Double Whack
+- Douse
+- Downpour
+- Draco Beam
+- Driving Force
+- Drudge
+- Ear Slap
+- Earthquake
+- Eerie Stare
+- Electroburst
+- Elemental Burst
+- Energize
+- Energy Surge
+- Examine
+- Final Ruse
+- Fire Breath
+- Fire Slam
+- Flabbergast
+- Flaming Kick
+- Flash 'n Flee
+- Flash Pulse
+- Flurry
+- Foul Chant
+- Frost Beam
+- Frost Punch
+- Gain Drain
+- Gamma Pulse
+- Geyser
+- Ghostly Howl
+- Gloom Fangs
+- Gloominous Roar
+- Gnaw
+- Gobble Goop
+- Graffiti
+- Growl
+- Gust
+- Harmonious Chord
+- Headbutt
+- Health Gift
+- Heavy Bash
+- Holy Slash
+- Hop Kick
+- Hydro Slash
+- Hypnotize
+- Icicle Trap
+- Ill Will
+- Impersonate
+- Jump Start
+- Junglejutsu
+- Lava Slash
+- Leaf Barrage
+- Life Drain
+- Light Dash
+- Luminous Roar
+- Luster Loot
+- Magma Block
+- Magma Burst
+- Maroon
+- Mega Chomp
+- Mega Punch
+- Memorize
+- Metal Blast
+- Metal Shriek
+- Metal Swipes
+- Mind's Eye
+- Molt
+- Muck Blast
+- Muck Buck
+- Mud Spatter
+- Mystic Breeze
+- Nature's Force
+- Nature's Rage
+- Nosedive
+- Oil Leak
+- Oppress
+- Paint Shower
+- Parasitize
+- Peace of Mind
+- Peck
+- Perch
+- Pester
+- Pestilence
+- Petal Pummel
+- Phantom Slash
+- Pheroblast
+- Photosynthesis
+- Pilfer
+- Pine Shot
+- Poison
+- Poison Barbs
+- Pounce
+- Power Focus
+- Precision Bolt
+- Primal Slash
+- Provoke
+- Punch
+- Quick Pounce
+- Quick Punch
+- Quicksand
+- Radiant Forecast
+- Raging Flame
+- Raging Howl
+- Raging Tackle
+- Rainbow Blast
+- Rant
+- Rapid Fire
+- Reflection Burst
+- Rejuvenate
+- Repeating Tune
+- Resonate
+- Return to Sender
+- Revival
+- Rough Up
+- Sap Plant
+- Savage Greed
+- Scapegoat
+- Scavenge
+- Searing Steel
+- Second Wind
+- Shadow Sprint
+- Sharpen
+- Shine
+- Singe
+- Slap Down
+- Slash
+- Sleet Shot
+- Slime
+- Snore Spores
+- Snowdozer
+- Soft Water
+- Spare
+- Spectral Burst
+- Spray
+- Squawk
+- Stare
+- Startle
+- Static Shock
+- Static Spores
+- Steel Crusher
+- Steel Trap
+- Sting
+- Storm Summon
+- Stretch
+- Strike
+- Stupefy
+- Submerge
+- Swipe
+- Tail Slap
+- Take Root
+- Tase
+- Tease
+- Telekinetic Sweep
+- Thunder Chomp
+- Thunder Crash
+- Thunder Slam
+- Thunderstrike
+- Tone Barrier
+- Toxic Spores
+- Toxic Tail
+- Trip Root
+- Tune-up
+- Venom Chomp
+- Water Bomb
+- Web Shot
+- Wing Slap
+- Winter's Fury
+- Wonder Herb
+- Yeti's Wrath
+
+### LoomBase community dataset
+
+Repository: https://github.com/SrivatsanViswanathan/react-LoomBase
+Move data: `public/moves.json`
+
+Additional moves used:
+- Adaptive Assault
+- Airstrike
+- Chase Down
+- Egg Lob
+- Egg Storm
+- Electro Blast
+- Electro-Punch
+- Empathize
+- Emulate
+- Enamor
+- Eruption
+- Fade Away
+- Far Enchantment
+- Fiery Fondant
+- Flash
+- Flora Blast
+- Frightful Surprise
+- Fungus Curse
+- Gale Force
+- Give Up
+- Gnarly Gash
+- Harrow
+- Harvest
+- Hazy Shroud
+- Heart Break
+- Heat Wave
+- Hellstorm
+- High-Pitch Screech
+- Horn-Dashi
+- Hyper Sting
+- Ice Hammer
+- Jet Stream
+- Jolt
+- Kindled Rage
+- Landslide
+- Lightspeed Ray
+- Magnify
+- Marsh Wave
+- Mega Kick
+- Meteor Crash
+- Meteor Smash
+- Mudslide
+- Nab
+- Near Enchantment
+- Nova Blast
+- Out of Order
+- Outburst
+- Pep Jab
+- Peppermint Breath
+- Phoenix Flame
+- Piercing Drive
+- Plunge
+- Power Draw
+- Power Siphon
+- Psychal Slap
+- Psycho Blast
+- Pyrokinesis
+- Radiant Rush
+- Razor Slash
+- Recycle
+- Rogue Assault
+- Shadow Lurk
+- Shatter
+- Shell Bash
+- Shell Shrapnel
+- Shrewd Blast
+- Sinister Shackles
+- Slumber
+- Snot Shot
+- Solar Punch
+- Soul Drain
+- Soul Harvest
+- Soul Storm
+- Spit
+- Spit Out
+- Splitting Headache
+- Square One
+- Stampede
+- Stratagem
+- Summon
+- Swat
+- Talent Trade
+- Tamp
+- Teamwork
+- Tear Down
+- Tempest
+- Thistle Slash
+- Thorn Slam
+- Thunder Clap
+- Timber Thrash
+- Torrential Slash
+- Toxiblast
+- Tribute
+- Tricky Tactics
+- Tsunami
+- Twirly Whirl
+- Vice Jaws
+- Vicious Snap
+- Wave Wrecker
+- Zip-Zap
+
+## Remaining Support move descriptions
+
+- Bane of Wielding
+- Barb Trap
+- Binding Oath
+- Bitter Cold
+- Déjà Vu
+- Discipline
+- Goop Spout
+- Hasten
+- Herbal Remedy
+- Hoodwink
+- Insist
+- Parasomnia
+- Recharge
+- Ruffled Feathers
+- Safeguard
+- Serene Gift
+- Shadowbox
+- Stun
+- Swiften
+- Thunderstorm
+
+## Remaining non-Support move descriptions
+
+- All or Nothing
+- Aura Burst
+- Banana Slam
+- Baneful Gnash
+- Blaze of Glory
+- Blaze Rush
+- Bloodmeal
+- Bluster Burst
+- Bone Crunch
+- Burn True
+- Calamitous Crash
+- Capriole
+- Charred Claws
+- Counter Assault
+- Counter Poise
+- Cyclone Vortex
+- Double Swipe
+- Dragon Horn
+- Druidic Cleanse
+- Dual Frostblade
+- Egg Onslaught
+- Energy Break
+- Expert Onslaught
+- Explosion
+- Flare
+- Flare Blast
+- Focus Beam
+- Forged Claws
+- Fountain Beam
+- Frigid Frenzy
+- Frost Blast
+- Frost Breath
+- Frostspine Surge
+- Fulgur Fangs
+- Fusion Barrage
+- Gloominous Fangs
+- Glow Beam
+- Grapple Grip
+- Gulp
+- Heedless Rush
+- Hook Wave
+- Hullabaloo
+- Hydro Blast
+- Hyper Blitz
+- Icicle Fangs
+- Icicle Tremor
+- Incinerate
+- Judgement
+- Lash Out
+- Last Laugh
+- Lunge
+- Mandible Crusher
+- Mass Impact
+- Meltdown
+- Mind Drain
+- Miracle Beam
+- Overconsume
+- Pebble Toss
+- Pepper Burst
+- Phantom Blast
+- Pile Bunker
+- Power Surge
+- Preemptive Strike
+- Psychal Chomp
+- Rancorous Rollout
+- Reservoir Deluge
+- Revolution
+- Rock Slide
+- Rocket Jab
+- Ruthless Feast
+- Savage Horn
+- Sea Song
+- Shadow Pulse
+- Shard Storm
+- Shriek
+- Skilled Swipe
+- Skulk
+- Spike Rush
+- Spite
+- Spring-Loaded Smash
+- Stalk
+- Stealth Assault
+- Steel Grit
+- Steelspine Surge
+- Strategic Surge
+- Thunder Blast
+- Timber Sweep
+- Trick Shot
+- Typhoon
+- Undermine
+- Venom Slash
+- Vine Lash
+- Vital Jab
+- Vital Surge
+
+## Data fields needing review
+
+- `Trip Root`, `Tempest`, and `Return to Sender` have variable/dynamic strength represented as 0 in the Swoldex/LoomBase references; the simulator's missing power values should be reviewed before calculation logic is changed.
+- `Spite` has conflicting type/category information: the simulator currently lists Spirit/Ranged while LoomBase lists Dark/Support. Left unchanged pending official Wiki verification.
+- `Mass Impact`, `Steel Grit`, `Skulk`, and `Counter Assault` have missing power values with no matching strength record in the references used here.
+
+## Verification notes
+
+- The official Loomian Legacy Wiki was selected as the primary reference, but automated page access was blocked during this pass.
+- Swoldex 2.0 and LoomBase are community-maintained references, not official sources. Their descriptions are attributed individually in the simulator.
+- No unverified description or disputed move statistic was silently invented or overwritten.
+- JavaScript syntax validation: pending. GitHub commit: pending. Render deployment: pending.
