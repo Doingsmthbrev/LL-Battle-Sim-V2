@@ -3,7 +3,8 @@
 - Added an offline Node.js probe for character-set checks, standard Base64 structural validity, decoded byte lengths, and common compression signatures.
 - Initial finding: short individual-set samples and longer full-team samples appear to require separate format analysis. A 29-character sample is not valid standard Base64; one 199-character full-team sample is valid Base64 and yields 149 bytes, but no plaintext schema or compression format has been established.
 - No team is guessed or labelled decoded. Further paired samples and controlled field-difference analysis are required before implementing the production decoder.
-- Validation: probe harness and corpus added; no interactive simulator decoder UI yet.
+- Validation: probe harness syntax checked and sample corpus JSON parsed; no interactive simulator decoder UI yet.
+- Render deployment: pending/unverified. The currently connected Render workspace lists no LL Battle Sim service, so the new repository commits have not been confirmed live.
 
 ## 2 January 2027 — Move descriptions and data completeness audit
 - Added 352 move descriptions: 252 matched by exact move name and type from Swoldex 2.0, plus 100 additional matches from the LoomBase community dataset.
