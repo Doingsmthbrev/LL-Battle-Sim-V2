@@ -6,7 +6,7 @@
 - Battle stat generation now applies the selected personality modifiers to the corresponding calculated stats for both teams. Existing saved Speed-nature-only configurations migrate to compatible single regular traits.
 - Validation: inline JavaScript syntax checks passed; isolated runtime tests confirmed the legal mode lists, default trait uniqueness, stat modifiers and legacy migration.
 - GitHub commits: `ec900b3`, `52299e6`, `24b4458`, `465b4c2`, `bd1efd2`, `0461004`, `8ec28bc`.
-- Render deployment: pending verification.
+- Render frontend deployment: `dep-dcsen53hi61s73aghlb0` — LIVE.
 
 ## 2 January 2027 — Team Preview usability and team persistence
 - Moved **Find a Loomian to Add** above the player's roster so the search and add workflow is immediately accessible.
