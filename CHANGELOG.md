@@ -1,3 +1,9 @@
+## 2 January 2027 — Sprite collection format and variant correction
+- Replaced the PNG-only collector with support for original PNG, WebP and GIF image payloads; the previous run returned 0 assets because the wiki served WebP despite the `.png` file-title suffix.
+- Restricted collection targets to Base, Alpha, Gamma and Halloween variants only. The manifest records each available form, individual Loomian wiki page, source file title and original image URL; unavailable forms are reported rather than fabricated.
+- The user supplied a 38 MB ZIP containing 82 screenshots of the sprite catalogue. These screenshots are being treated as a visual reference for allowed variant labels; no screenshot-derived sprite crops are represented as integrated yet.
+- GitHub collector fix commit: `375d789917adbfd5569a3488f10a94205d875dad`. Collection workflow: triggered by this change; asset count and Render deployment remain pending verification.
+
 ## 2 January 2027 — Loomian Legacy Wiki sprite collection pipeline
 - Confirmed the current repository had no dedicated Loomian sprite directory or prior standalone sprite files; there was therefore no previous sprite collection to delete.
 - Added a GitHub Actions workflow that queries the Loomian Legacy Fandom MediaWiki API for each roster entry's `File:<Loomian>-menu.png` asset, downloads available PNGs, and writes a manifest with each wiki page and source image URL.
