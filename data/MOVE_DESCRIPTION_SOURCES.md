@@ -514,4 +514,4 @@ Additional moves used:
 - The official Loomian Legacy Wiki was selected as the primary reference, but automated page access was blocked during this pass.
 - Swoldex 2.0 and LoomBase are community-maintained references, not official sources. Their descriptions are attributed individually in the simulator.
 - No unverified description or disputed move statistic was silently invented or overwritten.
-- JavaScript syntax validation: pending. GitHub commit: pending. Render deployment: pending.
+- JavaScript syntax validation passed for both application script blocks (syntax-only; no interactive browser test). Implementation commit `d8f433cb423a061b5ab792bda5281b3c9e0c7fa3` is LIVE on Render (`dep-dcs6jbqfngtc73evu8d0`). Audit file commit `4a7b2a7c04ee64b330d3911c24808f183fcf6a66` is LIVE (`dep-dcs6jccaqiuc73an6evg`).
