@@ -319,7 +319,7 @@ nav::-webkit-scrollbar-thumb { background: #c8b15f; border-radius: 8px; }
 
 
  <div class="card team-preview-card"><div class="row"><div><h3>Your seven-Loomian roster</h3><div class="muted" id="leadHint">Add seven Loomians, then mark five to bring into battle.</div></div><div class="team-actions"><b id="teamStatus">Battle picks: 0 / 5</b><button type="button" class="primary" id="saveCurrentTeam">Save team</button></div></div><div class="teamgrid" id="teamSlots"></div><p class="muted">Your seven roster members stay pinned here. Mark exactly five for battle, then customize their loadouts.</p></div>
- <div class="card selection-card"><h3>Find a Loomian to add</h3><div class="controls"><input id="search" placeholder="Search YOUR team Loomians…" autocomplete="off" style="flex:1;min-width:180px"><select id="typeFilter"><option value="">All types</option></select><select id="difficulty"><option value="easy">Easy AI</option><option value="medium" selected>Medium AI</option><option value="hard">Hard AI (competitive heuristic)</option></select><button class="primary" id="start">Start 7v7 battle →</button></div><div class="muted" id="selectionHint">Search below to add Loomians. Your selected roster is shown above this search area.</div><div class="grid" id="roster"></div></div>
+ <div class="card selection-card"><h3>Find a Loomian to add</h3><div class="controls"><input id="search" placeholder="Search YOUR team Loomians…" autocomplete="off" style="flex:1;min-width:180px"><select id="typeFilter"><option value="">All types</option></select><select id="difficulty"><option value="easy">Easy AI</option><option value="medium" selected>Medium AI</option><option value="hard">Hard AI (competitive heuristic)</option></select><button class="primary" id="start">Start 7v7 battle →</button></div><div class="muted" id="selectionHint" aria-live="polite" role="status">Search below to add Loomians. Your seven-member roster is shown above this search area.</div><div class="grid" id="roster"></div></div>
  <datalist id="moveOptions"></datalist><div id="moveInfoPanel" class="move-info-panel hidden" aria-live="polite"></div>
  
 </section>
@@ -685,7 +685,7 @@ function spriteHTML(x,cls="loomian-sprite"){const id=String(x.id).padStart(3,"0"
 function renderRoster(){
  const q=$("search").value.trim().toLowerCase(),t=$("typeFilter").value;
  const rows=roster.filter(x=>!x.isEmpty&&(x.name.toLowerCase().includes(q)||String(x.id).includes(q))&&(!t||x.types.includes(t))&&!foeTeam.some(f=>f.id===x.id)).slice(0,24);
- $("roster").innerHTML=q?rows.map(x=>{const added=chosen.includes(x.id);return `<div class="card search-result ${added?"already-added":""}"><div class="sprite-row">${spriteHTML(x)}<div><div class="row"><b>#${String(x.id).padStart(3,"0")} ${x.name}</b><span class="tag">${x.verified?"":"UNVERIFIED"}</span></div><div>${typePills(x)}</div><div class="muted">Abilities: ${x.abilities.join(", ")||"not listed"} · Secret: ${x.secretAbilities.join(", ")||"not listed"}</div></div></div><button class="${added?"":"primary"}" ${added?"disabled":""} onclick="toggle(${x.id})">${added?"✓ Already in YOUR roster":"Add to YOUR roster"}</button></div>`}).join(""):'<div class="muted">Start typing a name or Loomian number to see matching results.</div>';
+ $("roster").innerHTML=q?rows.map(x=>{const added=chosen.includes(x.id);return `<div class="card search-result ${added?"already-added":""}"><div class="sprite-row">${spriteHTML(x)}<div><div class="row"><b>#${String(x.id).padStart(3,"0")} ${x.name}</b><span class="tag">${x.verified?"":"UNVERIFIED"}</span></div><div>${typePills(x)}</div><div class="muted">Abilities: ${x.abilities.join(", ")||"not listed"} · Secret: ${x.secretAbilities.join(", ")||"not listed"}</div></div></div><button type="button" class="${added?"":"primary"}" ${added?"disabled":""} data-roster-action="add" data-loomian-id="${x.id}">${added?"✓ Already in YOUR roster":"Add to YOUR roster"}</button></div>`}).join(""):'<div class="muted">Start typing a name or Loomian number to see matching results.</div>';
  const addedMatch=q?rows.find(x=>chosen.includes(x.id)):null;
  $("selectionHint").textContent=addedMatch?`✓ ${addedMatch.name} is in Your seven-Loomian roster above. You can keep searching for another Loomian.`:q?`${rows.length} matching Loomians shown. Added Loomians remain visible and are marked as already in your roster.`:"Search by Loomian name or number. Your seven-member roster appears above.";
 }
@@ -698,7 +698,7 @@ function renderTeam(){
  $("leadHint").textContent=chosen.length?"Choose five roster members for battle and set a lead.":"Add seven Loomians, then choose five for battle.";
  $("teamSlots").innerHTML=chosen.map(id=>{let x=roster[id-1],picked=battlePicks.includes(id),collapsed=collapsedTeamMonIds.has(id);return `<article data-team-mon-id="${id}" class="mon team-mon builder-mon-row ${lead===id?"selected":""} ${picked?"battle-picked":""}">
  <div class="builder-mon-identity"><div class="sprite-row"><button type="button" class="team-sprite-trigger" onclick="openTeamSprite(${id})" aria-label="Change ${escapeAttr(x.name)} appearance">${spriteHTML({...x,variant:ensureLoadout(id).variant||"Normal"})}<span>Change sprite</span></button><div><strong>#${String(id).padStart(3,"0")} ${x.name}</strong>${typePills(x)}<small>${picked?"✓ SELECTED FOR BATTLE":lead===id?"★ LEAD":"Roster member"}</small></div></div>
- <div class="team-actions"><button class="${picked?"primary":""}" onclick="toggleBattlePick(${id})">${picked?"Remove from five":"Select for battle"}</button><button onclick="setLead(${id})">Set lead</button><button class="danger" onclick="toggle(${id})">Remove</button></div>
+ <div class="team-actions"><button class="${picked?"primary":""}" onclick="toggleBattlePick(${id})">${picked?"Remove from five":"Select for battle"}</button><button onclick="setLead(${id})">Set lead</button><button type="button" class="danger" data-roster-action="remove" data-loomian-id="${id}">Remove</button></div>
  <div class="builder-mon-loadout">${renderLoadout(id)}</div></article>`}).join("")||'<div class="muted">Your seven roster members will appear here.</div>';
 }
 function foeConfig(m){const src=roster[m.id-1],cfg={moves:(m.moves||[]).map(x=>typeof x==="string"?x:x.name).filter(Boolean),ability:m.ability||"",item:m.item||"",speedNature:m.speedNature||"Nothing",personalities:Array.isArray(m.personalities)?m.personalities.slice():[],personalityMode:m.personalityMode||"",ups:m.ups||40,tps:m.tps||0,variant:m.variant||"Normal"};cfg.personalities=normalizedPersonalities(src,cfg);cfg.personalityMode=personalityModes(src).some(x=>x[0]===cfg.personalityMode)?cfg.personalityMode:inferPersonalityMode(src,cfg);return cfg}
@@ -720,17 +720,26 @@ function renderFoePreview(){
 function addFoeMon(){let n=$("foeSearch").value.trim().toLowerCase(),x=roster.find(a=>!a.isEmpty&&(a.name.toLowerCase()===n||String(a.id)===n));if(!x||foeTeam.length>=7||chosen.includes(x.id))return;{const cfg=aiLoadout(x,$("difficulty").value);foeConfigs[x.id]=cfg;foeTeam.push(makeMon(x.id,"foe",cfg));}$("foeSearch").value="";renderFoePreview();renderRoster()}
 function removeFoeMon(id){foeTeam=foeTeam.filter(x=>x.id!==id);foeBattlePicks=foeBattlePicks.filter(x=>x!==id);renderFoePreview();renderRoster()}
 function toggleFoeBattlePick(id){if(foeBattlePicks.includes(id))foeBattlePicks=foeBattlePicks.filter(x=>x!==id);else if(foeBattlePicks.length<5)foeBattlePicks.push(id);renderFoePreview()}
-function toggle(id){
- let added=false;
- if(chosen.includes(id)){chosen=chosen.filter(x=>x!==id);battlePicks=battlePicks.filter(x=>x!==id);if(lead===id)lead=chosen[0]||0}
- else if(chosen.length<7&&!foeTeam.some(f=>f.id===id)){chosen.push(id);if(!lead)lead=id;added=true}
- renderTeam();renderRoster();
- if(added){
-  const mon=roster[id-1],card=$("teamSlots")?.querySelector(`[data-team-mon-id="${id}"]`);
+function toggleRosterLoomian(id,action){
+ const mon=roster.find(x=>x.id===id);
+ if(!mon)return;
+ const wasChosen=chosen.includes(id);
+ if(action==="add"){
+  if(wasChosen)return;
+  if(chosen.length>=7){$("selectionHint").textContent="Your seven-Loomian roster is full. Remove a Loomian above before adding another.";return;}
+  if(foeTeam.some(f=>f.id===id)){$("selectionHint").textContent=mon.name+" is already on the opponent roster and cannot be added here.";return;}
+  chosen.push(id);if(!lead)lead=id;
+  renderTeam();renderRoster();
+  const card=$("teamSlots")?.querySelector(`[data-team-mon-id="${id}"]`);
   $("selectionHint").textContent=`✓ ${mon.name} added to Your seven-Loomian roster above (${chosen.length}/7). Select five for battle.`;
   requestAnimationFrame(()=>{card?.scrollIntoView({behavior:"smooth",block:"center"});if(card){card.classList.add("just-added");setTimeout(()=>card.classList.remove("just-added"),2200)}});
- }else if(!chosen.includes(id)&&chosen.length>=7){
-  $("selectionHint").textContent="Your seven-Loomian roster is full. Remove a Loomian above before adding another.";
+  return;
+ }
+ if(action==="remove"){
+  if(!wasChosen)return;
+  chosen=chosen.filter(x=>x!==id);battlePicks=battlePicks.filter(x=>x!==id);if(lead===id)lead=chosen[0]||0;
+  renderTeam();renderRoster();
+  $("selectionHint").textContent=`✓ ${mon.name} removed from Your roster (${chosen.length}/7). You can add it again or search for another Loomian.`;
  }
 }
 function toggleBattlePick(id){
@@ -739,6 +748,7 @@ function toggleBattlePick(id){
  renderTeam();
 }
 function setLead(id){lead=id;renderTeam()}
+document.addEventListener("click",event=>{const action=event.target.closest("[data-roster-action]");if(!action)return;const id=Number(action.dataset.loomianId);toggleRosterLoomian(id,action.dataset.rosterAction)});
 typeList.forEach(t=>$("typeFilter").add(new Option(t,t)));
 $("search").addEventListener("input",renderRoster);$("typeFilter").addEventListener("change",renderRoster);
 $("rerollFoe").addEventListener("click",()=>{foeTeam=makeAI();foeTeam.forEach(m=>foeConfigs[m.id]=foeConfig(m));foeBattlePicks=foeTeam.slice(0,5).map(x=>x.id);renderFoePreview();renderRoster()});$("addFoeMon").onclick=addFoeMon;
