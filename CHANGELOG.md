@@ -222,3 +222,9 @@ All dates are 2 January 2027 (project-local development date).
 - Reverted the previous broad layout redesign and restored the calculator's original structure, sizing, panels, colours and responsive behaviour.
 - Kept only alignment corrections: centred the existing calculator content and title, restored balanced outer margins, and moved the zoom controls to the right. No calculator controls or calculation logic changed.
 - GitHub implementation commit: e33ac9339b2dfe5221476e31364c41b80aa8a5dd; Render deployment: pending verification.
+
+## 2 January 2027 — TP and UP regulator controls
+- Replaced number-only Training Point (TP) and Unique Point (UP) inputs in both My Team and Opponent Team loadouts with paired range sliders and editable numeric boxes.
+- Dragging a slider or typing a number synchronises the adjacent control immediately. TP remains bounded to 0–200; UP remains bounded to 0–40.
+- Preserved the existing loadout data structure and saved-team/profile compatibility.
+- Frontend implementation commit: `b2fdeafca4630a00ea5b19dc9f931a18a93687cc`; Render deployment: pending verification.
