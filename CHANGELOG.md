@@ -268,4 +268,4 @@ All dates are 2 January 2027 (project-local development date).
 - Personality effects are included in the live calculated stat summary against a neutral, untrained baseline, alongside UP/TP effects. Health remains unaffected by personality.
 - Validation prevents duplicate stat targets and traits with the wrong polarity or strength. Legacy Very Nimble/Very Sluggish speed-only values are normalised to their legal pure-trait equivalents.
 - Tests passed for all five normal formats, all three restricted formats, stat calculations, option labels, invalid combinations, duplicate-stat rejection, and JavaScript syntax.
-- GitHub implementation commits: `ab27903`, `b1e9f41`, `63b1f72`. Render deployment: pending verification.
+- GitHub implementation commits: `ab27903`, `b1e9f41`, `63b1f72`. Render frontend deployment: `dep-dcsev3i04igs73a9onb0` — LIVE.
