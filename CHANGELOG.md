@@ -1,3 +1,10 @@
+## 2 January 2027 — Unified Showdown-style team builder and Obsidrugon roster repair
+- Reworked Player Profile Loomian cards to use the same team-slot and expanded loadout layout as My Team.
+- Standardised move search and Details previews across My Team, Opponent Team and Player Profiles.
+- Hardened move-slot updates so a move selection is validated and stored without removing or rerendering the Loomian.
+- Added Obsidrugon’s verified current base stats to the roster stat map: 99 HP, 100 Energy, 100 Melee Attack, 124 Melee Defense, 72 Ranged Attack, 65 Ranged Defense and 65 Speed.
+- JavaScript syntax and browser interaction testing: pending verification. Implementation commit: pending; Render deployment: pending.
+
 ## 2 January 2027 — Loomipedia Loomian description popups
 - Changed every Loomian card's description/details action to open a centred popup instead of expanding a panel beneath the catalogue.
 - Added delayed hover and keyboard-focus previews alongside click-to-open; the popup can be dismissed with its close button or by moving the pointer away from a hover preview.
