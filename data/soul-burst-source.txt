@@ -1,680 +1,512 @@
 # Soul Burst Reference
 
-This file is a cleaned, table-formatted transcription of the supplied Soul Burst reference. Each source panel is kept in its original order; where the original screenshot/table layout merged columns, the source row is preserved rather than guessing at missing associations.
-
-## Florant
-
-| Source row | Values |
-|---|---|
-| #036 | #036 |
-| Florant | Florant |
-| Plant/Bug | Health: · 105 · Mystery Toxins / Woodsman |
-| Secret: Drainage | Secret: Drainage |
-| Floraburst | Floraburst |
-| Floraburst | Floraburst |
-
-## Florant-Flychomp
-
-| Source row | Values |
-|---|---|
-| Flychomp | Flychomp |
-| Florant | Florant |
-| Plant/Bug | Health: · 105 |
-| Power Jaw | Power Jaw |
-| Carnivorous Snap | Carnivorous Snap |
-| Energy: | 88 · Energy: · 88 |
-| M. Atk: | 55 · M. Atk: · 123 |
-| M. Def: | 105 · M. Def: · 112 |
-| R. Atk: | 82 · R. Atk: · 55 |
-| R. Def: | 105 · R. Def: · 112 |
-| Speed: | 35 · Speed: · 50 |
-| Total: | 575 · Total: · 645 |
-
-## Gastroak
-
-| Source row | Values |
-|---|---|
-| #049 | #049 |
-| Gastroak | Gastroak |
-| Plant | Health: · 120 · Mystery Toxins / Ungracious Host |
-| Secret: Slimy | Secret: Slimy |
-| Gastroburst | Gastroburst |
-| Gastroburst | Gastroburst |
-
-## Gastroak-Terraform
-
-| Source row | Values |
-|---|---|
-| Terraform | Terraform |
-| Gastroak | Gastroak |
-| Plant/Earth | Health: · 140 |
-| Insulated | Insulated |
-| Flora Blast | Flora Blast |
-| Energy: | 88 · Energy: · 88 |
-| M. Atk: | 60 · M. Atk: · 60 |
-| M. Def: | 40 · M. Def: · 45 |
-| R. Atk: | 92 · R. Atk: · 107 |
-| R. Def: | 120 · R. Def: · 140 |
-| Speed: | 55 · Speed: · 65 |
-| Total: | 575 · Total: · 645 |
-
-## Eruptidon
-
-| Source row | Values |
-|---|---|
-| #066 | #066 |
-| Eruptidon | Eruptidon |
-| Fire | Health: · 81 · Combustible / Scorching Skin |
-| Secret: Pyro | Secret: Pyro |
-| Eruptiburst | Eruptiburst |
-| Eruptiburst | Eruptiburst |
-
-## Eruptidon-Magmadire
-
-| Source row | Values |
-|---|---|
-| Magmadire | Magmadire |
-| Eruptidon | Eruptidon |
-| Fire/Earth | Health: · 81 |
-| Pyro Pro | Pyro Pro |
-| Hellstorm | Hellstorm |
-| Energy: | 90 · Energy: · 90 |
-| M. Atk: | 94 · M. Atk: · 104 |
-| M. Def: | 74 · M. Def: · 90 |
-| R. Atk: | 105 · R. Atk: · 127 |
-| R. Def: | 89 · R. Def: · 94 |
-| Speed: | 77 · Speed: · 80 |
-| Total: | 610 · Total: · 666 |
-
-## Krakaloa
-
-| Source row | Values |
-|---|---|
-| #068 | #068 |
-| Krakaloa | Krakaloa |
-| Fire | Health: · 95 · Volcanic / Scorching Skin |
-| Secret: Combustible | Secret: Combustible |
-| Krakaburst | Krakaburst |
-| Krakaburst | Krakaburst |
-
-## Krakaloa-Lavafiend
-
-| Source row | Values |
-|---|---|
-| Lavafiend | Lavafiend |
-| Krakaloa | Krakaloa |
-| Fire/Spirit | Health: · 115 |
-| Heat Summon | Heat Summon |
-| Eruption | Eruption |
-| Energy: | 125 · Energy: · 125 |
-| M. Atk: | 58 · M. Atk: · 63 |
-| M. Def: | 95 · M. Def: · 105 |
-| R. Atk: | 91 · R. Atk: · 126 |
-| R. Def: | 99 · R. Def: · 109 |
-| Speed: | 22 · Speed: · 12 |
-| Total: | 585 · Total: · 655 |
-
-## Icigool
-
-| Source row | Values |
-|---|---|
-| #078 | #078 |
-| Icigool | Icigool |
-| Spirit/Ice | Health: · 95 · Parting Gift / Expertise |
-| Secret: Power Jaw | Secret: Power Jaw |
-| Iciburst | Iciburst |
-| Iciburst | Iciburst |
-
-## Icigool-Incarnate
-
-| Source row | Values |
-|---|---|
-| Incarnate | Incarnate |
-| Icigool | Icigool |
-| Spirit/Ice | Health: · 105 |
-| Party Trick | Party Trick |
-| Frightful Surprise | Frightful Surprise |
-| Energy: | 69 · Energy: · 99 |
-| M. Atk: | 112 · M. Atk: · 132 |
-| M. Def: | 94 · M. Def: · 104 |
-| R. Atk: | 35 · R. Atk: · 44 |
-| R. Def: | 81 · R. Def: · 91 |
-| Speed: | 39 · Speed: · 50 |
-| Total: | 525 · Total: · 625 |
-
-## Stratusoar
-
-| Source row | Values |
-|---|---|
-| #084 | #084 |
-| Stratusoar | Stratusoar |
-| Metal/Air | Health: · 100 · Clutch / Frail Armor |
-| Secret: Toxic Filter | Secret: Toxic Filter |
-| Stratuburst | Stratuburst |
-| Stratuburst | Stratuburst |
-
-## Stratusoar-Jetwing
-
-| Source row | Values |
-|---|---|
-| Jetwing | Jetwing |
-| Stratusoar | Stratusoar |
-| Metal/Air | Health: · 100 |
-| Turbulent | Turbulent |
-| Airstrike | Airstrike |
-| Energy: | 80 · Energy: · 100 |
-| M. Atk: | 49 · M. Atk: · 66 |
-| M. Def: | 77 · M. Def: · 67 |
-| R. Atk: | 105 · R. Atk: · 135 |
-| R. Def: | 108 · R. Def: · 78 |
-| Speed: | 81 · Speed: · 119 |
-| Total: | 600 · Total: · 665 |
-
-## Skelic
-
-| Source row | Values |
-|---|---|
-| #100 | #100 |
-| Skelic | Skelic |
-| Ancient/Water | Health: · 89 · Combative / Bitter Touch |
-| Secret: Brute Force | Secret: Brute Force |
-| Skeliburst | Skeliburst |
-| Skeliburst | Skeliburst |
-
-## Skelic-Seascourge
-
-| Source row | Values |
-|---|---|
-| Seascourge | Seascourge |
-| Skelic | Skelic |
-| Ancient/Water | Health: · 109 |
-| Rain Rush | Rain Rush |
-| Heedless Rush | Heedless Rush |
-| Energy: | 100 · Energy: · 100 |
-| M. Atk: | 104 · M. Atk: · 134 |
-| M. Def: | 82 · M. Def: · 92 |
-| R. Atk: | 55 · R. Atk: · 65 |
-| R. Def: | 73 · R. Def: · 78 |
-| Speed: | 87 · Speed: · 77 |
-| Total: | 590 · Total: · 655 |
-
-## Joltooth
-
-| Source row | Values |
-|---|---|
-| #102 | #102 |
-| Joltooth | Joltooth |
-| Ancient/Electric | Health: · 94 · Ambush / Driven |
-| Secret: Overcharged | Secret: Overcharged |
-| Joltburst | Joltburst |
-| Joltburst | Joltburst |
-
-## Joltooth-Thunderking
-
-| Source row | Values |
-|---|---|
-| Thunderking | Thunderking |
-| Joltooth | Joltooth |
-| Ancient/Electric | Health: · 94 |
-| Royal Decree | Royal Decree |
-| Fulgur Fangs | Fulgur Fangs |
-| Energy: | 89 · Energy: · 89 |
-| M. Atk: | 126 · M. Atk: · 136 |
-| M. Def: | 87 · M. Def: · 87 |
-| R. Atk: | 56 · R. Atk: · 66 |
-| R. Def: | 84 · R. Def: · 84 |
-| Speed: | 69 · Speed: · 109 |
-| Total: | 605 · Total: · 665 |
-
-## Hoganosh
-
-| Source row | Values |
-|---|---|
-| #125 | #125 |
-| Hoganosh | Hoganosh |
-| Fire | Health: · 84 · Caddie / Madcap |
-| Secret: Sweet Touch | Secret: Sweet Touch |
-| Noshburst | Noshburst |
-| Noshburst | Noshburst |
-
-## Hoganosh-Atomic
-
-| Source row | Values |
-|---|---|
-| Atomic | Atomic |
-| Hoganosh | Hoganosh |
-| Fire | Health: · 89 |
-| Gorge | Gorge |
-| Meltdown | Meltdown |
-| Energy: | 88 · Energy: · 93 |
-| M. Atk: | 109 · M. Atk: · 129 |
-| M. Def: | 90 · M. Def: · 95 |
-| R. Atk: | 57 · R. Atk: · 67 |
-| R. Def: | 109 · R. Def: · 114 |
-| Speed: | 41 · Speed: · 61 |
-| Total: | 578 · Total: · 648 |
-
-## Bunnecki
-
-| Source row | Values |
-|---|---|
-| #192 | #192 |
-| Bunnecki | Bunnecki |
-| Plant/Earth | Health: · 77 · Adorable / Noxious Weeds |
-| Secret: Glutton | Secret: Glutton |
-| Bunburst | Bunburst |
-| Bunburst | Bunburst |
-
-## Bunnecki-Archdruid
-
-| Source row | Values |
-|---|---|
-| Archdruid | Archdruid |
-| Bunnecki | Bunnecki |
-| Plant/Earth | Health: · 87 |
-| Sharpshooter | Sharpshooter |
-| Druidic Cleanse | Druidic Cleanse |
-| Energy: | 94 · Energy: · 94 |
-| M. Atk: | 73 · M. Atk: · 73 |
-| M. Def: | 72 · M. Def: · 72 |
-| R. Atk: | 102 · R. Atk: · 132 |
-| R. Def: | 80 · R. Def: · 80 |
-| Speed: | 102 · Speed: · 122 |
-| Total: | 600 · Total: · 660 |
-
-## Imperior
-
-| Source row | Values |
-|---|---|
-| #200 | #200 |
-| Imperior | Imperior |
-| Dark | Health: · 97 · Resentful / Devious |
-| Secret: Handy | Secret: Handy |
-| Imperiburst | Imperiburst |
-| Imperiburst | Imperiburst |
-
-## Imperior-Archfiend
-
-| Source row | Values |
-|---|---|
-| Archfiend | Archfiend |
-| Imperior | Imperior |
-| Dark | Health: · 97 |
-| Ace | Ace |
-| Last Laugh | Last Laugh |
-| Energy: | 91 · Energy: · 91 |
-| M. Atk: | 93 · M. Atk: · 133 |
-| M. Def: | 62 · M. Def: · 52 |
-| R. Atk: | 115 · R. Atk: · 140 |
-| R. Def: | 57 · R. Def: · 47 |
-| Speed: | 100 · Speed: · 110 |
-| Total: | 615 · Total: · 670 |
-
-## Dreggodyne
-
-| Source row | Values |
-|---|---|
-| #207 | #207 |
-| Dreggodyne | Dreggodyne |
-| Dark/Air | Health: · 96 · Vivid Sight / Staunch |
-| Secret: Vicious | Secret: Vicious |
-| Dreggoburst | Dreggoburst |
-| Dreggoburst | Dreggoburst |
-
-## Dreggodyne-Tempereign
-
-| Source row | Values |
-|---|---|
-| Tempereign | Tempereign |
-| Dreggodyne | Dreggodyne |
-| Dark/Air | Health: · 96 |
-| Remorseless | Remorseless |
-| Egg Onslaught | Egg Onslaught |
-| Energy: | 92 · Energy: · 92 |
-| M. Atk: | 73 · M. Atk: · 93 |
-| M. Def: | 77 · M. Def: · 77 |
-| R. Atk: | 135 · R. Atk: · 145 |
-| R. Def: | 82 · R. Def: · 82 |
-| Speed: | 70 · Speed: · 95 |
-| Total: | 625 · Total: · 680 |
-
-## Kramboss
-
-| Source row | Values |
-|---|---|
-| #237 | #237 |
-| Kramboss | Kramboss |
-| Ice/Dark | Health: · 79 · Ravenous / Battle Armor |
-| Secret: Designated Chompers | Secret: Designated Chompers |
-| Kramburst | Kramburst |
-| Kramburst | Kramburst |
-
-## Kramboss-Frostshackled
-
-| Source row | Values |
-|---|---|
-| Frostshackled | Frostshackled |
-| Kramboss | Kramboss |
-| Ice/Dark | Health: · 99 |
-| Metallic | Metallic |
-| Ruthless Feast | Ruthless Feast |
-| Energy: | 98 · Energy: · 88 |
-| M. Atk: | 110 · M. Atk: · 130 |
-| M. Def: | 91 · M. Def: · 101 |
-| R. Atk: | 66 · R. Atk: · 66 |
-| R. Def: | 86 · R. Def: · 96 |
-| Speed: | 95 · Speed: · 100 |
-| Total: | 625 · Total: · 680 |
-
-## Erspring
-
-| Source row | Values |
-|---|---|
-| #281 | #281 |
-| Erspring | Erspring |
-| Simple | Health: · 85 · Aggressive / Ambush |
-| Secret: Rush Hour | Secret: Rush Hour |
-| Springburst | Springburst |
-| Springburst | Springburst |
-
-## Erspring-Springpop
-
-| Source row | Values |
-|---|---|
-| Springpop | Springpop |
-| Erspring | Erspring |
-| Simple | Health: · 115 |
-| Packed Punch | Packed Punch |
-| Spring-Loaded Smash | Spring-Loaded Smash |
-| Energy: | 89 · Energy: · 99 |
-| M. Atk: | 96 · M. Atk: · 106 |
-| M. Def: | 86 · M. Def: · 106 |
-| R. Atk: | 54 · R. Atk: · 54 |
-| R. Def: | 72 · R. Def: · 92 |
-| Speed: | 94 · Speed: · 74 |
-| Total: | 576 · Total: · 646 |
-
-## Fenreign-Metal
-
-| Source row | Values |
-|---|---|
-| #283 | #283 |
-| Fenreign (Metal) | Fenreign (Metal) |
-| Metal/Simple | Health: · 67 · Dust Devil / Finesse |
-| Secret: Combative | Secret: Combative |
-| Fenburst M | Fenburst M |
-| Fenburst M | Fenburst M |
-
-## Fenreign-Solmane
-
-| Source row | Values |
-|---|---|
-| Solmane | Solmane |
-| Fenreign | Fenreign |
-| Metal/Light | Health: · 87 |
-| Illuminate | Illuminate |
-| Steelspine Surge | Steelspine Surge |
-| Energy: | 78 · Energy: · 78 |
-| M. Atk: | 120 · M. Atk: · 130 |
-| M. Def: | 94 · M. Def: · 119 |
-| R. Atk: | 54 · R. Atk: · 54 |
-| R. Def: | 64 · R. Def: · 64 |
-| Speed: | 102 · Speed: · 117 |
-| Total: | 579 · Total: · 649 |
-
-## Fenreign-Ice
-
-| Source row | Values |
-|---|---|
-| #283 | #283 |
-| Fenreign (Ice) | Fenreign (Ice) |
-| Ice/Simple | Health: · 67 · Arctic / Finesse |
-| Secret: Combative | Secret: Combative |
-| Fenburst I | Fenburst I |
-| Fenburst I | Fenburst I |
-
-## Fenreign-Lunamane
-
-| Source row | Values |
-|---|---|
-| Lunamane | Lunamane |
-| Fenreign | Fenreign |
-| Ice/Dark | Health: · 87 |
-| Overshadow | Overshadow |
-| Frostspine Surge | Frostspine Surge |
-| Energy: | 78 · Energy: · 78 |
-| M. Atk: | 120 · M. Atk: · 130 |
-| M. Def: | 94 · M. Def: · 119 |
-| R. Atk: | 54 · R. Atk: · 54 |
-| R. Def: | 64 · R. Def: · 64 |
-| Speed: | 102 · Speed: · 117 |
-| Total: | 579 · Total: · 649 |
-
-## Glintera
-
-| Source row | Values |
-|---|---|
-| #316 | #316 |
-| Glintera (Fire) | Glintera (Fire) |
-| Earth/Fire | Health: · 50 · Clutch / Tank |
-| Secret: Combative | Secret: Combative |
-| Glintburst | Glintburst |
-| Glintburst | Glintburst |
-
-## Glintera-Geoknight
-
-| Source row | Values |
-|---|---|
-| Geoknight | Geoknight |
-| Glintera | Glintera |
-| Earth/Fire | Health: · 111 |
-| Merge | Merge |
-| Fusion Barrage | Fusion Barrage |
-| Energy: | 75 · Energy: · 0 |
-| M. Atk: | 111 · M. Atk: · 111 |
-| M. Def: | 96 · M. Def: · 111 |
-| R. Atk: | 60 · R. Atk: · 111 |
-| R. Def: | 93 · R. Def: · 111 |
-| Speed: | 40 · Speed: · 70 |
-| Total: | 525 · Total: · 625 |
-
-## Glintera-Water
-
-| Source row | Values |
-|---|---|
-| #316 | #316 |
-| Glintera (Water) | Glintera (Water) |
-| Earth/Water | Health: · 111 · Clutch / Cavernous |
-| Secret: Sponge | Secret: Sponge |
-| Glintburst | Glintburst |
-| Glintburst | Glintburst |
-
-## Glintera-Geoknight-Water
-
-| Source row | Values |
-|---|---|
-| Geoknight | Geoknight |
-| Glintera | Glintera |
-| Earth/Water | Health: · 111 |
-| Merge | Merge |
-| Fusion Barrage | Fusion Barrage |
-| Energy: | 75 · Energy: · 0 |
-| M. Atk: | 50 · M. Atk: · 111 |
-| M. Def: | 60 · M. Def: · 111 |
-| R. Atk: | 93 · R. Atk: · 111 |
-| R. Def: | 96 · R. Def: · 111 |
-| Speed: | 40 · Speed: · 70 |
-| Total: | 525 · Total: · 625 |
-
-## Glintera-Electric
-
-| Source row | Values |
-|---|---|
-| #316 | #316 |
-| Glintera (Electric) | Glintera (Electric) |
-| Earth/Electric | Health: · 60 · Clutch / Electrify |
-| Secret: Analyze | Secret: Analyze |
-| Glintburst | Glintburst |
-| Glintburst | Glintburst |
-
-## Glintera-Geoknight-Electric
-
-| Source row | Values |
-|---|---|
-| Geoknight | Geoknight |
-| Glintera | Glintera |
-| Earth/Electric | Health: · 111 |
-| Merge | Merge |
-| Fusion Barrage | Fusion Barrage |
-| Energy: | 75 · Energy: · 0 |
-| M. Atk: | 96 · M. Atk: · 111 |
-| M. Def: | 93 · M. Def: · 111 |
-| R. Atk: | 111 · R. Atk: · 111 |
-| R. Def: | 50 · R. Def: · 111 |
-| Speed: | 40 · Speed: · 70 |
-| Total: | 525 · Total: · 625 |
-
-## Glintera-Light
-
-| Source row | Values |
-|---|---|
-| #316 | #316 |
-| Glintera (Light) | Glintera (Light) |
-| Earth/Light | Health: · 93 · Clutch / Mysterious Cloak |
-| Secret: Seize | Secret: Seize |
-| Glintburst | Glintburst |
-| Glintburst | Glintburst |
-
-## Glintera-Geoknight-Light
-
-| Source row | Values |
-|---|---|
-| Geoknight | Geoknight |
-| Glintera | Glintera |
-| Earth/Light | Health: · 111 |
-| Merge | Merge |
-| Fusion Barrage | Fusion Barrage |
-| Energy: | 75 · Energy: · 0 |
-| M. Atk: | 60 · M. Atk: · 111 |
-| M. Def: | 50 · M. Def: · 111 |
-| R. Atk: | 96 · R. Atk: · 111 |
-| R. Def: | 111 · R. Def: · 111 |
-| Speed: | 40 · Speed: · 70 |
-| Total: | 525 · Total: · 625 |
-
-## Glintera-Dark
-
-| Source row | Values |
-|---|---|
-| #316 | #316 |
-| Glintera (Dark) | Glintera (Dark) |
-| Earth/Dark | Health: · 96 · Clutch / Bitter Touch |
-| Secret: Ignorant | Secret: Ignorant |
-| Glintburst | Glintburst |
-| Glintburst | Glintburst |
-
-## Glintera-Geoknight-Dark
-
-| Source row | Values |
-|---|---|
-| Geoknight | Geoknight |
-| Glintera | Glintera |
-| Earth/Dark | Health: · 111 |
-| Merge | Merge |
-| Fusion Barrage | Fusion Barrage |
-| Energy: | 75 · Energy: · 0 |
-| M. Atk: | 93 · M. Atk: · 111 |
-| M. Def: | 111 · M. Def: · 111 |
-| R. Atk: | 50 · R. Atk: · 111 |
-| R. Def: | 60 · R. Def: · 111 |
-| Speed: | 40 · Speed: · 70 |
-| Total: | 525 · Total: · 625 |
-
-## Dakuda
-
-| Source row | Values |
-|---|---|
-| #370 | #370 |
-| Dakuda | Dakuda |
-| Water | Health: · 99 · Brute Force |
-| Secret: Hydrate | Secret: Hydrate |
-| Dakuburst | Dakuburst |
-| Dakuburst | Dakuburst |
-
-## Dakuda-Overcharged
-
-| Source row | Values |
-|---|---|
-| Overcharged | Overcharged |
-| Dakuda | Dakuda |
-| Water/Electric | Health: · 119 |
-| Railgun | Railgun |
-| Electro Blast | Electro Blast |
-| Energy: | 119 · Energy: · 119 |
-| M. Atk: | 127 · M. Atk: · 95 |
-| M. Def: | 86 · M. Def: · 96 |
-| R. Atk: | 95 · R. Atk: · 157 |
-| R. Def: | 77 · R. Def: · 87 |
-| Speed: | 97 · Speed: · 77 |
-| Total: | 700 · Total: · 750 |
-
-## Metronette
-
-| Source row | Values |
-|---|---|
-| #389 | #389 |
-| Metronette | Metronette |
-| Dark/Mind | Health: · 83 · Mysterious Cloak |
-| Secret: Applied Frustration | Secret: Applied Frustration |
-| Metroburst | Metroburst |
-| Metroburst | Metroburst |
-
-## Metronette-Willbound
-
-| Source row | Values |
-|---|---|
-| Willbound | Willbound |
-| Metronette | Metronette |
-| Dark/Mind | Health: · 83 |
-| Demanding | Demanding |
-| Sinister Shackles | Sinister Shackles |
-| Energy: | 128 · Energy: · 98 |
-| M. Atk: | 84 · M. Atk: · 134 |
-| M. Def: | 69 · M. Def: · 69 |
-| R. Atk: | 127 · R. Atk: · 147 |
-| R. Def: | 79 · R. Def: · 79 |
-| Speed: | 105 · Speed: · 115 |
-| Total: | 675 · Total: · 725 |
-
-## Celesting
-
-| Source row | Values |
-|---|---|
-| #396 | #396 |
-| Celesting | Celesting |
-| Metal/Light | Health: · 125 · Reverberate |
-| Secret: Mystic Tone | Secret: Mystic Tone |
-| Celeburst | Celeburst |
-| Celeburst | Celeburst |
-
-## Celesting-Stellarchime
-
-| Source row | Values |
-|---|---|
-| Stellarchime | Stellarchime |
-| Celesting | Celesting |
-| Metal/Light | Health: · 150 |
-| Effulgent | Effulgent |
-| Miracle Beam | Miracle Beam |
-| Energy: | 125 · Energy: · 111 |
-| M. Atk: | 63 · M. Atk: · 82 |
-| M. Def: | 79 · M. Def: · 19 |
-| R. Atk: | 108 · R. Atk: · 128 |
-| R. Def: | 84 · R. Def: · 114 |
-| Speed: | 91 · Speed: · 121 |
-| Total: | 675 · Total: · 725 |
+A structured transcription of the supplied Soul Burst data. Each entry compares the regular Loomian with its Soul Burst form. Source values are retained; formatting does not independently verify or alter game data.
+
+## Florant #036
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Florant | Flychomp |
+| Type | Plant/Bug | Plant/Bug |
+| Ability | Plant/Bug · Health: · 105 · Mystery Toxins / Woodsman | Power Jaw |
+| Secret ability | Secret: Drainage | — |
+| Soul Move | — | Carnivorous Snap |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 105 | 105 |
+| Energy | 88 | 88 |
+| M. Atk | 55 | 123 |
+| M. Def | 105 | 112 |
+| R. Atk | 82 | 55 |
+| R. Def | 105 | 112 |
+| Speed | 35 | 50 |
+| Total | 575 | 645 |
+
+## Gastroak #049
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Gastroak | Terraform |
+| Type | Plant | Plant/Earth |
+| Ability | Plant · Health: · 120 · Mystery Toxins / Ungracious Host | Insulated |
+| Secret ability | Secret: Slimy | — |
+| Soul Move | — | Flora Blast |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 120 | 140 |
+| Energy | 88 | 88 |
+| M. Atk | 60 | 60 |
+| M. Def | 40 | 45 |
+| R. Atk | 92 | 107 |
+| R. Def | 120 | 140 |
+| Speed | 55 | 65 |
+| Total | 575 | 645 |
+
+## Eruptidon #066
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Eruptidon | Magmadire |
+| Type | Fire | Fire/Earth |
+| Ability | Fire · Health: · 81 · Combustible / Scorching Skin | Pyro Pro |
+| Secret ability | Secret: Pyro | — |
+| Soul Move | — | Hellstorm |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 81 | 81 |
+| Energy | 90 | 90 |
+| M. Atk | 94 | 104 |
+| M. Def | 74 | 90 |
+| R. Atk | 105 | 127 |
+| R. Def | 89 | 94 |
+| Speed | 77 | 80 |
+| Total | 610 | 666 |
+
+## Krakaloa #068
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Krakaloa | Lavafiend |
+| Type | Fire | Fire/Spirit |
+| Ability | Fire · Health: · 95 · Volcanic / Scorching Skin | Heat Summon |
+| Secret ability | Secret: Combustible | — |
+| Soul Move | — | Eruption |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 95 | 115 |
+| Energy | 125 | 125 |
+| M. Atk | 58 | 63 |
+| M. Def | 95 | 105 |
+| R. Atk | 91 | 126 |
+| R. Def | 99 | 109 |
+| Speed | 22 | 12 |
+| Total | 585 | 655 |
+
+## Icigool #078
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Icigool | Incarnate |
+| Type | Spirit/Ice | Spirit/Ice |
+| Ability | Spirit/Ice · Health: · 95 · Parting Gift / Expertise | Party Trick |
+| Secret ability | Secret: Power Jaw | — |
+| Soul Move | — | Frightful Surprise |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 95 | 105 |
+| Energy | 69 | 99 |
+| M. Atk | 112 | 132 |
+| M. Def | 94 | 104 |
+| R. Atk | 35 | 44 |
+| R. Def | 81 | 91 |
+| Speed | 39 | 50 |
+| Total | 525 | 625 |
+
+## Stratusoar #084
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Stratusoar | Jetwing |
+| Type | Metal/Air | Metal/Air |
+| Ability | Metal/Air · Health: · 100 · Clutch / Frail Armor | Turbulent |
+| Secret ability | Secret: Toxic Filter | — |
+| Soul Move | — | Airstrike |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 100 | 100 |
+| Energy | 80 | 100 |
+| M. Atk | 49 | 66 |
+| M. Def | 77 | 67 |
+| R. Atk | 105 | 135 |
+| R. Def | 108 | 78 |
+| Speed | 81 | 119 |
+| Total | 600 | 665 |
+
+## Skelic #100
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Skelic | Seascourge |
+| Type | Ancient/Water | Ancient/Water |
+| Ability | Ancient/Water · Health: · 89 · Combative / Bitter Touch | Rain Rush |
+| Secret ability | Secret: Brute Force | — |
+| Soul Move | — | Heedless Rush |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 89 | 109 |
+| Energy | 100 | 100 |
+| M. Atk | 104 | 134 |
+| M. Def | 82 | 92 |
+| R. Atk | 55 | 65 |
+| R. Def | 73 | 78 |
+| Speed | 87 | 77 |
+| Total | 590 | 655 |
+
+## Joltooth #102
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Joltooth | Thunderking |
+| Type | Ancient/Electric | Ancient/Electric |
+| Ability | Ancient/Electric · Health: · 94 · Ambush / Driven | Royal Decree |
+| Secret ability | Secret: Overcharged | — |
+| Soul Move | — | Fulgur Fangs |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 94 | 94 |
+| Energy | 89 | 89 |
+| M. Atk | 126 | 136 |
+| M. Def | 87 | 87 |
+| R. Atk | 56 | 66 |
+| R. Def | 84 | 84 |
+| Speed | 69 | 109 |
+| Total | 605 | 665 |
+
+## Hoganosh #125
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Hoganosh | Atomic |
+| Type | Fire | Fire |
+| Ability | Fire · Health: · 84 · Caddie / Madcap | Gorge |
+| Secret ability | Secret: Sweet Touch | — |
+| Soul Move | — | Meltdown |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 84 | 89 |
+| Energy | 88 | 93 |
+| M. Atk | 109 | 129 |
+| M. Def | 90 | 95 |
+| R. Atk | 57 | 67 |
+| R. Def | 109 | 114 |
+| Speed | 41 | 61 |
+| Total | 578 | 648 |
+
+## Bunnecki #192
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Bunnecki | Archdruid |
+| Type | Plant/Earth | Plant/Earth |
+| Ability | Plant/Earth · Health: · 77 · Adorable / Noxious Weeds | Sharpshooter |
+| Secret ability | Secret: Glutton | — |
+| Soul Move | — | Druidic Cleanse |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 77 | 87 |
+| Energy | 94 | 94 |
+| M. Atk | 73 | 73 |
+| M. Def | 72 | 72 |
+| R. Atk | 102 | 132 |
+| R. Def | 80 | 80 |
+| Speed | 102 | 122 |
+| Total | 600 | 660 |
+
+## Imperior #200
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Imperior | Archfiend |
+| Type | Dark | Dark |
+| Ability | Dark · Health: · 97 · Resentful / Devious | Ace |
+| Secret ability | Secret: Handy | — |
+| Soul Move | — | Last Laugh |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 97 | 97 |
+| Energy | 91 | 91 |
+| M. Atk | 93 | 133 |
+| M. Def | 62 | 52 |
+| R. Atk | 115 | 140 |
+| R. Def | 57 | 47 |
+| Speed | 100 | 110 |
+| Total | 615 | 670 |
+
+## Dreggodyne #207
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Dreggodyne | Tempereign |
+| Type | Dark/Air | Dark/Air |
+| Ability | Dark/Air · Health: · 96 · Vivid Sight / Staunch | Remorseless |
+| Secret ability | Secret: Vicious | — |
+| Soul Move | — | Egg Onslaught |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 96 | 96 |
+| Energy | 92 | 92 |
+| M. Atk | 73 | 93 |
+| M. Def | 77 | 77 |
+| R. Atk | 135 | 145 |
+| R. Def | 82 | 82 |
+| Speed | 70 | 95 |
+| Total | 625 | 680 |
+
+## Kramboss #237
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Kramboss | Frostshackled |
+| Type | Ice/Dark | Ice/Dark |
+| Ability | Ice/Dark · Health: · 79 · Ravenous / Battle Armor | Metallic |
+| Secret ability | Secret: Designated Chompers | — |
+| Soul Move | — | Ruthless Feast |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 79 | 99 |
+| Energy | 98 | 88 |
+| M. Atk | 110 | 130 |
+| M. Def | 91 | 101 |
+| R. Atk | 66 | 66 |
+| R. Def | 86 | 96 |
+| Speed | 95 | 100 |
+| Total | 625 | 680 |
+
+## Erspring #281
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Erspring | Springpop |
+| Type | Simple | Simple |
+| Ability | Simple · Health: · 85 · Aggressive / Ambush | Packed Punch |
+| Secret ability | Secret: Rush Hour | — |
+| Soul Move | — | Spring-Loaded Smash |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 85 | 115 |
+| Energy | 89 | 99 |
+| M. Atk | 96 | 106 |
+| M. Def | 86 | 106 |
+| R. Atk | 54 | 54 |
+| R. Def | 72 | 92 |
+| Speed | 94 | 74 |
+| Total | 576 | 646 |
+
+## Fenreign (Metal) #283
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Fenreign (Metal) | Solmane |
+| Type | Metal/Simple | Metal/Light |
+| Ability | Metal/Simple · Health: · 67 · Dust Devil / Finesse | Fenreign |
+| Secret ability | Secret: Combative | — |
+| Soul Move | — | Illuminate |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 67 | 87 |
+| Energy | 78 | 78 |
+| M. Atk | 120 | 130 |
+| M. Def | 94 | 119 |
+| R. Atk | 54 | 54 |
+| R. Def | 64 | 64 |
+| Speed | 102 | 117 |
+| Total | 579 | 649 |
+
+## Fenreign (Ice) #283
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Fenreign (Ice) | Lunamane |
+| Type | Ice/Simple | Ice/Dark |
+| Ability | Ice/Simple · Health: · 67 · Arctic / Finesse | Fenreign |
+| Secret ability | Secret: Combative | — |
+| Soul Move | — | Overshadow |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 67 | 87 |
+| Energy | 78 | 78 |
+| M. Atk | 120 | 130 |
+| M. Def | 94 | 119 |
+| R. Atk | 54 | 54 |
+| R. Def | 64 | 64 |
+| Speed | 102 | 117 |
+| Total | 579 | 649 |
+
+## Glintera (Fire) #316
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Glintera (Fire) | Geoknight |
+| Type | Earth/Fire | Earth/Fire |
+| Ability | Earth/Fire · Health: · 50 · Clutch / Tank | Glintera |
+| Secret ability | Secret: Combative | — |
+| Soul Move | — | Merge |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 50 | 111 |
+| Energy | 75 | 0 |
+| M. Atk | 111 | 111 |
+| M. Def | 96 | 111 |
+| R. Atk | 60 | 111 |
+| R. Def | 93 | 111 |
+| Speed | 40 | 70 |
+| Total | 525 | 625 |
+
+## Glintera (Water) #316
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Glintera (Water) | Geoknight |
+| Type | Earth/Water | Earth/Water |
+| Ability | Earth/Water · Health: · 111 · Clutch / Cavernous | Glintera |
+| Secret ability | Secret: Sponge | — |
+| Soul Move | — | Merge |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 111 | 111 |
+| Energy | 75 | 0 |
+| M. Atk | 50 | 111 |
+| M. Def | 60 | 111 |
+| R. Atk | 93 | 111 |
+| R. Def | 96 | 111 |
+| Speed | 40 | 70 |
+| Total | 525 | 625 |
+
+## Glintera (Electric) #316
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Glintera (Electric) | Geoknight |
+| Type | Earth/Electric | Earth/Electric |
+| Ability | Earth/Electric · Health: · 60 · Clutch / Electrify | Glintera |
+| Secret ability | Secret: Analyze | — |
+| Soul Move | — | Merge |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 60 | 111 |
+| Energy | 75 | 0 |
+| M. Atk | 96 | 111 |
+| M. Def | 93 | 111 |
+| R. Atk | 111 | 111 |
+| R. Def | 50 | 111 |
+| Speed | 40 | 70 |
+| Total | 525 | 625 |
+
+## Glintera (Light) #316
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Glintera (Light) | Geoknight |
+| Type | Earth/Light | Earth/Light |
+| Ability | Earth/Light · Health: · 93 · Clutch / Mysterious Cloak | Glintera |
+| Secret ability | Secret: Seize | — |
+| Soul Move | — | Merge |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 93 | 111 |
+| Energy | 75 | 0 |
+| M. Atk | 60 | 111 |
+| M. Def | 50 | 111 |
+| R. Atk | 96 | 111 |
+| R. Def | 111 | 111 |
+| Speed | 40 | 70 |
+| Total | 525 | 625 |
+
+## Glintera (Dark) #316
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Glintera (Dark) | Geoknight |
+| Type | Earth/Dark | Earth/Dark |
+| Ability | Earth/Dark · Health: · 96 · Clutch / Bitter Touch | Glintera |
+| Secret ability | Secret: Ignorant | — |
+| Soul Move | — | Merge |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 96 | 111 |
+| Energy | 75 | 0 |
+| M. Atk | 93 | 111 |
+| M. Def | 111 | 111 |
+| R. Atk | 50 | 111 |
+| R. Def | 60 | 111 |
+| Speed | 40 | 70 |
+| Total | 525 | 625 |
+
+## Dakuda #370
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Dakuda | Overcharged |
+| Type | Water | Water/Electric |
+| Ability | — | Railgun |
+| Secret ability | Secret: Hydrate | — |
+| Soul Move | — | Electro Blast |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 99 | 119 |
+| Energy | 119 | 119 |
+| M. Atk | 127 | 95 |
+| M. Def | 86 | 96 |
+| R. Atk | 95 | 157 |
+| R. Def | 77 | 87 |
+| Speed | 97 | 77 |
+| Total | 700 | 750 |
+
+## Metronette #389
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Metronette | Willbound |
+| Type | Dark/Mind | Dark/Mind |
+| Ability | Dark/Mind · Health: · 83 · Mysterious Cloak | Demanding |
+| Secret ability | Secret: Applied Frustration | — |
+| Soul Move | — | Sinister Shackles |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 83 | 83 |
+| Energy | 128 | 98 |
+| M. Atk | 84 | 134 |
+| M. Def | 69 | 69 |
+| R. Atk | 127 | 147 |
+| R. Def | 79 | 79 |
+| Speed | 105 | 115 |
+| Total | 675 | 725 |
+
+## Celesting #396
+
+| Field | Regular form | Soul Burst |
+|---|---|---|
+| Loomian | Celesting | Stellarchime |
+| Type | Metal/Light | Metal/Light |
+| Ability | Metal/Light · Health: · 125 · Reverberate | Effulgent |
+| Secret ability | Secret: Mystic Tone | — |
+| Soul Move | — | Miracle Beam |
+
+| Stat | Regular | Soul Burst |
+|---|---:|---:|
+| Health | 125 | 150 |
+| Energy | 125 | 111 |
+| M. Atk | 63 | 82 |
+| M. Def | 79 | 19 |
+| R. Atk | 108 | 128 |
+| R. Def | 84 | 114 |
+| Speed | 91 | 121 |
+| Total | 675 | 725 |
 
 
 ---
 
-**Transcription note:** This is a presentation cleanup, not a change to Soul Burst stats or mechanics. Verify any ambiguous row against the original reference before using it as authoritative battle data.
+**Source note:** Where the original source merges labels and values across columns, the extracted values are kept in the comparison table without inventing missing information.
