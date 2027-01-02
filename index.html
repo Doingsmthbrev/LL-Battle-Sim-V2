@@ -219,6 +219,10 @@ nav::-webkit-scrollbar-thumb { background: #c8b15f; border-radius: 8px; }
 #dexGrid .sprite-row{align-items:center}
 #dexGrid .catalog-row:hover{background:linear-gradient(145deg,#e0f0ff,#cfe6fb)!important;border-color:#82b9e8!important}
 
+
+/* Keep small source pixel-art sprites crisp when scaled in cards and battle panels */
+.loomian-sprite,.fighter-sprite,.dex-sprite{image-rendering:pixelated!important;}
+#dexGrid .dex-sprite{image-rendering:pixelated!important;}
 </style>
 </head>
 <body>
