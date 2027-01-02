@@ -1,3 +1,8 @@
+## 2 January 2027 — Expanded individual-page sprite discovery
+- Extended the wiki collector to inspect the image list on every Loomian's own wiki page after checking known Base/Alpha/Gamma/Halloween filename conventions.
+- Fallback matching is variant-aware and excludes holiday/event artwork from Base, avoiding unrelated form substitutions.
+- The collection workflow runs automatically from this collector update. Additional asset counts and remaining missing Base entries will be recorded after completion.
+
 ## 2 January 2027 — Damage Calculator sprite viewer and All Loomians gallery styling
 - Added a Sprite button beside both Loomian selectors in the bundled Damage Calculator. The viewer supports Base, Alpha, Gamma and Halloween, falling back to Base if a requested variant is unavailable.
 - Applied a soft blue background and coordinated sprite tile styling to the All Loomians catalogue.

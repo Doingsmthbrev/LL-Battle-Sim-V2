@@ -23,6 +23,34 @@ def image_for(title):
     info = page.get("imageinfo")
     return (info[0]["url"], page.get("title", "File:"+title)) if info else (None, page.get("title", "File:"+title))
 
+def page_images(name):
+    """Return image titles used by this Loomian's individual wiki page."""
+    title = str(name).replace(" ", "_")
+    r = S.get(API, params={"action":"query","format":"json","formatversion":2,
+        "titles":title,"prop":"images","imlimit":"max"}, timeout=20)
+    r.raise_for_status()
+    pages = r.json().get("query",{}).get("pages",[])
+    return [x.get("title","") for x in (pages[0].get("images",[]) if pages else [])]
+
+def page_fallback(name, variant, titles):
+    """Conservatively match an allowed variant among files used on the individual page."""
+    low = str(name).lower()
+    candidates = []
+    for title in titles:
+        stem = title.rsplit(":",1)[-1].lower()
+        if not stem.endswith((".png",".webp",".gif")) or low not in stem:
+            continue
+        alpha = "alpha" in stem
+        gamma = "gamma" in stem
+        halloween = any(k in stem for k in ("halloween","vampire","spooky"))
+        event = any(k in stem for k in ("holiday","festive","christmas","valentine","easter","rainbow"))
+        if variant == "alpha" and not alpha: continue
+        if variant == "gamma" and not gamma: continue
+        if variant == "halloween" and not halloween: continue
+        if variant == "base" and (alpha or gamma or halloween or event): continue
+        candidates.append(((0 if "menu" in stem else 1, len(stem)), title))
+    return sorted(candidates)[0][1] if candidates else None
+
 def save_image(url, path_without_ext):
     r = S.get(url, timeout=30); r.raise_for_status()
     data = r.content
@@ -48,16 +76,23 @@ def main():
             ("gamma",[f"{name}-Gamma-menu.png",f"{name}-Gamma.png"]),
             ("halloween",[f"{name}-Halloween-menu.png",f"{name} (Halloween)-menu.png",f"{name}-Vampire-menu.png"])
         ]
+        try:
+            listed_titles = page_images(name)
+        except requests.RequestException as e:
+            listed_titles = []
+            print(f"[{i}/{total}] {name}: page image listing failed: {e}",flush=True)
         for variant,candidates in variants:
             found=False; errors=[]
-            for title in candidates:
+            fallback = page_fallback(name, variant, listed_titles)
+            ordered = list(candidates) + ([fallback] if fallback and fallback not in candidates else [])
+            for title in ordered:
                 try:
                     url,actual=image_for(title)
                     if not url: continue
                     path,ext=save_image(url,OUT/f"{i:03d}-{slug(name)}-{variant}")
                     saved.append({"id":i,"name":name,"variant":variant,"file":str(path.relative_to(ROOT)),
                         "wikiPage":page,"sourceFileTitle":actual,"sourceImageUrl":url})
-                    print(f"[{i}/{total}] {name} {variant}: saved",flush=True)
+                    print(f"[{i}/{total}] {name} {variant}: saved ({actual})",flush=True)
                     found=True; break
                 except requests.RequestException as e:
                     errors.append(str(e))
@@ -65,7 +100,7 @@ def main():
                     errors.append(str(e))
             if not found and variant=="base":
                 missing.append({"id":i,"name":name,"variant":variant,
-                    "reason":"No matching base image title found","wikiPage":page})
+                    "reason":"No matching base image title found on individual page or standard file names","wikiPage":page})
         time.sleep(.12)
     report={"sourceWiki":"https://loomian-legacy.fandom.com/","retrievalMethod":"Public MediaWiki Action API; PNG, WebP and GIF payloads retained in original format",
         "allowedVariants":["base","alpha","gamma","halloween"],"totalRosterEntries":total,
