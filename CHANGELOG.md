@@ -16,7 +16,7 @@
 - Removed the automatic battle-end duplicate save. The prepared player roster remains in Team Preview, and the full seven-member opponent preview roster is restored when returning from a finished battle (including when loading a saved team first).
 - Validation: both inline JavaScript blocks passed syntax compilation. Interactive browser battle/save/load testing remains to be completed after deployment.
 - GitHub implementation commits: `116e51e1c3bc6b99c078647ba00152c44f254fcd`, `9f22478008689bc050571ba6ddb3be5a284cddb9`, `8c5a91193369a281fa2c5dc7d80f793d9d3836c7`.
-- Render deployment: pending verification.
+- Render frontend deployment: `dep-dcsf0lnhf2fs73ftupm0` — LIVE.
 
 ## 2 January 2027 — Screenshot sprite extraction through #398
 - Processed the supplied screenshot catalogue for Loomians #266–398 and produced 369 Base/Alpha/Gamma crops covering 123 listed Loomians. The crops were enlarged 2x with nearest-neighbour resampling and a restrained unsharp mask to keep pixel-art edges crisp; no generative detail was invented.
