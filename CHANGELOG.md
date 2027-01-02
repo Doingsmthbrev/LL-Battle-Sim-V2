@@ -217,3 +217,8 @@ All dates are 2 January 2027 (project-local development date).
 - Moved opponent roster controls, profile loading, randomisation, loadout editing and weakness audit into Opponent Team; player's roster, Loomian search and loadout editing remain in My Team.
 - Added responsive tab styling and accessible tab selection state. Existing roster data and battle-selection logic are preserved.
 - GitHub implementation commit: b10775f71975a00dc38b660b2d997201d8878356; Render deployment: pending verification.
+
+## 2 January 2027 — Damage Calculator alignment correction
+- Reverted the previous broad layout redesign and restored the calculator's original structure, sizing, panels, colours and responsive behaviour.
+- Kept only alignment corrections: centred the existing calculator content and title, restored balanced outer margins, and moved the zoom controls to the right. No calculator controls or calculation logic changed.
+- GitHub implementation commit: e33ac9339b2dfe5221476e31364c41b80aa8a5dd; Render deployment: pending verification.
