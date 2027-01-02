@@ -3,7 +3,7 @@
 - Added a GitHub Actions workflow that queries the Loomian Legacy Fandom MediaWiki API for each roster entry's `File:<Loomian>-menu.png` asset, downloads available PNGs, and writes a manifest with each wiki page and source image URL.
 - Added local sprite rendering to search results, team and opponent previews, the All Loomians dex, and battle cards. The UI hides missing images rather than substituting unrelated artwork.
 - Roster source: `data/loomians.json`; collection covers all current entries (398 at time of implementation).
-- GitHub: pending commit. GitHub Actions collection: pending. Render: pending.
+- GitHub: pipeline/frontend integration committed in `b68a881fe1c46b39a6edfaebaa38ac6033f6a000`; Render deployment `dep-dcsbcsu7bikc73fiparg` is live. First GitHub Actions collection attempt failed before producing assets; the collector has been hardened to query each individual Loomian page alongside its menu file and always commit a diagnostic manifest. Retry pending.
 
 ## 2 January 2027 — Frontend startup repair
 - Fixed a stale event-handler binding to the removed `useProfile` control in `index.html`.
