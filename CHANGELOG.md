@@ -269,3 +269,11 @@ All dates are 2 January 2027 (project-local development date).
 - Validation prevents duplicate stat targets and traits with the wrong polarity or strength. Legacy Very Nimble/Very Sluggish speed-only values are normalised to their legal pure-trait equivalents.
 - Tests passed for all five normal formats, all three restricted formats, stat calculations, option labels, invalid combinations, duplicate-stat rejection, and JavaScript syntax.
 - GitHub implementation commits: `ab27903`, `b1e9f41`, `63b1f72`. Render frontend deployment: `dep-dcsev3i04igs73a9onb0` — LIVE.
+
+## 2 January 2027 — Personality builder correction
+- Replaced generic format labels with the actual Loomian Legacy setups: Scowling Totem (one Very positive + two regular negatives), Smiling Totem (two regular positives + one Very negative), Standard (one positive + one negative), Pure (one regular trait), and Indifferent.
+- Roamers/fossils are restricted to Standard, Pure, and Indifferent; Totem arrangements are not offered for them.
+- Fixed a slot-indexing bug: blank trait slots are now preserved, so selecting the second or third trait first no longer shifts it into a different slot.
+- Fixed legacy Opponent Team mode migration and filtered unselected slots out of battle calculations.
+- Kept the actual trait-to-stat mapping and ±10%/±20% modifiers in the battle-stat calculation. Runtime tests verified all six stat pairings, both Totem layouts, restricted-species options, slot preservation, and mode inference; inline JavaScript syntax passed.
+- GitHub correction commits: `00e066f`, `b430d97`, `5fdf315`. Render deployment: pending verification.
