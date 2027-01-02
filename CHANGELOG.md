@@ -204,3 +204,10 @@ All dates are 2 January 2027 (project-local development date).
 - JavaScript syntax validation passed for both updated pages.
 - Commits: `2e6be771c770a1849934ffc555c0d25965217f6c`, `efb7922f4a34a27cd530144089aa6697619759ef`.
 - Render deployment status: pending verification.
+
+## 2 January 2027 — Damage Calculator visual alignment redesign
+- Replaced the legacy floated, left-anchored layout with a balanced responsive grid: mirrored Loomian panels, paired result summaries, a full-width damage report and a centred Field section.
+- Refined the visual hierarchy with consistent card surfaces, borders, spacing, typography, control heights and stat-table alignment.
+- Added responsive single-column behaviour for mobile and compact tablet layouts; retained existing calculator IDs and event handlers.
+- Moved zoom controls to the upper-right on desktop and kept them clear of the title on mobile.
+- GitHub implementation commit: 70f103655814079dfb4e36e6386176d7032608d3; Render deployment: pending verification.
