@@ -314,8 +314,8 @@ nav::-webkit-scrollbar-thumb { background: #c8b15f; border-radius: 8px; }
 </div>
 
 
- <div class="card selection-card"><h3>Find a Loomian to add</h3><div class="controls"><input id="search" placeholder="Search YOUR team Loomians…" autocomplete="off" style="flex:1;min-width:180px"><select id="typeFilter"><option value="">All types</option></select><select id="difficulty"><option value="easy">Easy AI</option><option value="medium" selected>Medium AI</option><option value="hard">Hard AI (competitive heuristic)</option></select><button class="primary" id="start">Start 7v7 battle →</button></div><div class="muted" id="selectionHint">Search to build your seven-Loomian roster. The full roster is in the separate All Loomians tab.</div><div class="grid" id="roster"></div></div>
  <div class="card team-preview-card"><div class="row"><div><h3>Your seven-Loomian roster</h3><div class="muted" id="leadHint">Add seven Loomians, then mark five to bring into battle.</div></div><div class="team-actions"><b id="teamStatus">Battle picks: 0 / 5</b><button type="button" class="primary" id="saveCurrentTeam">Save team</button></div></div><div class="teamgrid" id="teamSlots"></div><p class="muted">Your seven roster members stay pinned here. Mark exactly five for battle, then customize their loadouts.</p></div>
+ <div class="card selection-card"><h3>Find a Loomian to add</h3><div class="controls"><input id="search" placeholder="Search YOUR team Loomians…" autocomplete="off" style="flex:1;min-width:180px"><select id="typeFilter"><option value="">All types</option></select><select id="difficulty"><option value="easy">Easy AI</option><option value="medium" selected>Medium AI</option><option value="hard">Hard AI (competitive heuristic)</option></select><button class="primary" id="start">Start 7v7 battle →</button></div><div class="muted" id="selectionHint">Search below to add Loomians. Your selected roster is shown above this search area.</div><div class="grid" id="roster"></div></div>
  <datalist id="moveOptions"></datalist><div id="moveInfoPanel" class="move-info-panel hidden" aria-live="polite"></div>
  
 </section>
@@ -715,9 +715,11 @@ function addFoeMon(){let n=$("foeSearch").value.trim().toLowerCase(),x=roster.fi
 function removeFoeMon(id){foeTeam=foeTeam.filter(x=>x.id!==id);foeBattlePicks=foeBattlePicks.filter(x=>x!==id);renderFoePreview();renderRoster()}
 function toggleFoeBattlePick(id){if(foeBattlePicks.includes(id))foeBattlePicks=foeBattlePicks.filter(x=>x!==id);else if(foeBattlePicks.length<5)foeBattlePicks.push(id);renderFoePreview()}
 function toggle(id){
+ let added=false;
  if(chosen.includes(id)){chosen=chosen.filter(x=>x!==id);battlePicks=battlePicks.filter(x=>x!==id);if(lead===id)lead=chosen[0]||0}
- else if(chosen.length<7&&!foeTeam.some(f=>f.id===id)){chosen.push(id);if(!lead)lead=id}
+ else if(chosen.length<7&&!foeTeam.some(f=>f.id===id)){chosen.push(id);if(!lead)lead=id;added=true}
  renderRoster();renderTeam();
+ if(added)requestAnimationFrame(()=>$("teamSlots")?.closest(".team-preview-card")?.scrollIntoView({behavior:"smooth",block:"start"}));
 }
 function toggleBattlePick(id){
  if(battlePicks.includes(id))battlePicks=battlePicks.filter(x=>x!==id);
