@@ -341,4 +341,4 @@ All dates are 2 January 2027 (project-local development date).
 - Fixed malformed escaping in the Loomian information popup that caused the main inline JavaScript to fail parsing and prevented all simulator initialisation, including Loomian search.
 - Corrected an extra closing tag in My Team Loomian cards so each loadout remains inside its Loomian card.
 - Validated both inline script blocks and ran mocked-DOM smoke tests for Team Preview search, add/remove, and card rendering. Interactive browser testing was not available in this environment.
-- GitHub implementation commit: pending. Render deployment: pending.
+- GitHub implementation commit: `3e4e29a`; documentation commit: `cd363c9`. Render implementation deployment: LIVE (`dep-dcsfo0c0916s73cmoff0`); changelog deployment: LIVE (`dep-dcsfo17iq4ic73eugcf0`).
