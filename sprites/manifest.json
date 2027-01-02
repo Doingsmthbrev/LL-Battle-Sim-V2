@@ -8,8 +8,8 @@
     "halloween"
   ],
   "totalRosterEntries": 398,
-  "downloaded": 507,
-  "missingBase": 231,
+  "downloaded": 396,
+  "missingBase": 268,
   "sprites": [
     {
       "id": 1,
@@ -3574,2623 +3574,1883 @@
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Odasho",
       "sourceFileTitle": "File:Odasho-Gamma-menu.png",
       "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/5/50/Odasho-Gamma-menu.png/revision/latest?cb=20210311133047"
-    },
-    {
-      "id": 131,
-      "name": "Spreezy",
-      "variant": "base",
-      "file": "sprites/131-spreezy-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Spreezy",
-      "sourceFileTitle": "File:Spreezy-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/5/55/Spreezy-menu.png/revision/latest?cb=20210225050057"
-    },
-    {
-      "id": 131,
-      "name": "Spreezy",
-      "variant": "alpha",
-      "file": "sprites/131-spreezy-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Spreezy",
-      "sourceFileTitle": "File:Spreezy-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/6/6c/Spreezy-Alpha-menu.png/revision/latest?cb=20210311133118"
-    },
-    {
-      "id": 131,
-      "name": "Spreezy",
-      "variant": "gamma",
-      "file": "sprites/131-spreezy-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Spreezy",
-      "sourceFileTitle": "File:Spreezy-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/8/88/Spreezy-Gamma-menu.png/revision/latest?cb=20210311133133"
-    },
-    {
-      "id": 132,
-      "name": "Pipsee",
-      "variant": "base",
-      "file": "sprites/132-pipsee-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pipsee",
-      "sourceFileTitle": "File:Pipsee-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/0/02/Pipsee-menu.png/revision/latest?cb=20210317213525"
-    },
-    {
-      "id": 132,
-      "name": "Pipsee",
-      "variant": "alpha",
-      "file": "sprites/132-pipsee-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pipsee",
-      "sourceFileTitle": "File:Pipsee-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/4/44/Pipsee-Alpha-menu.png/revision/latest?cb=20210427225640"
-    },
-    {
-      "id": 132,
-      "name": "Pipsee",
-      "variant": "gamma",
-      "file": "sprites/132-pipsee-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pipsee",
-      "sourceFileTitle": "File:Pipsee-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/b/b5/Pipsee-Gamma-menu.png/revision/latest?cb=20210522184826"
-    },
-    {
-      "id": 133,
-      "name": "Dandylil",
-      "variant": "base",
-      "file": "sprites/133-dandylil-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dandylil",
-      "sourceFileTitle": "File:Dandylil-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/9/9e/Dandylil-menu.png/revision/latest?cb=20210317215726"
-    },
-    {
-      "id": 133,
-      "name": "Dandylil",
-      "variant": "alpha",
-      "file": "sprites/133-dandylil-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dandylil",
-      "sourceFileTitle": "File:Dandylil-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/a/a9/Dandylil-Alpha-menu.png/revision/latest?cb=20210428173535"
-    },
-    {
-      "id": 133,
-      "name": "Dandylil",
-      "variant": "gamma",
-      "file": "sprites/133-dandylil-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dandylil",
-      "sourceFileTitle": "File:Dandylil-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/1/1d/Dandylil-Gamma-menu.png/revision/latest?cb=20210522184833"
-    },
-    {
-      "id": 134,
-      "name": "Whippledriff",
-      "variant": "base",
-      "file": "sprites/134-whippledriff-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Whippledriff",
-      "sourceFileTitle": "File:Whippledriff-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/a/a7/Whippledriff-menu.png/revision/latest?cb=20210317224050"
-    },
-    {
-      "id": 134,
-      "name": "Whippledriff",
-      "variant": "alpha",
-      "file": "sprites/134-whippledriff-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Whippledriff",
-      "sourceFileTitle": "File:Whippledriff-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/2/28/Whippledriff-Alpha-menu.png/revision/latest?cb=20210430161606"
-    },
-    {
-      "id": 134,
-      "name": "Whippledriff",
-      "variant": "gamma",
-      "file": "sprites/134-whippledriff-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Whippledriff",
-      "sourceFileTitle": "File:Whippledriff-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/8/84/Whippledriff-Gamma-menu.png/revision/latest?cb=20210522184842"
-    },
-    {
-      "id": 135,
-      "name": "Vari",
-      "variant": "base",
-      "file": "sprites/135-vari-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Vari",
-      "sourceFileTitle": "File:Vari-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/6/6d/Vari-menu.png/revision/latest?cb=20210522174419"
-    },
-    {
-      "id": 135,
-      "name": "Vari",
-      "variant": "alpha",
-      "file": "sprites/135-vari-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Vari",
-      "sourceFileTitle": "File:Vari-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/3/3d/Vari-Alpha-menu.png/revision/latest?cb=20211009181916"
-    },
-    {
-      "id": 135,
-      "name": "Vari",
-      "variant": "gamma",
-      "file": "sprites/135-vari-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Vari",
-      "sourceFileTitle": "File:Vari-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/b/bd/Vari-Gamma-menu.png/revision/latest?cb=20211009182014"
-    },
-    {
-      "id": 136,
-      "name": "Cervolen",
-      "variant": "base",
-      "file": "sprites/136-cervolen-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cervolen",
-      "sourceFileTitle": "File:Cervolen-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/6/60/Cervolen-menu.png/revision/latest?cb=20210522175343"
-    },
-    {
-      "id": 136,
-      "name": "Cervolen",
-      "variant": "alpha",
-      "file": "sprites/136-cervolen-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cervolen",
-      "sourceFileTitle": "File:Cervolen-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/e/ee/Cervolen-Alpha-menu.png/revision/latest?cb=20211009182046"
-    },
-    {
-      "id": 136,
-      "name": "Cervolen",
-      "variant": "gamma",
-      "file": "sprites/136-cervolen-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cervolen",
-      "sourceFileTitle": "File:Cervolen-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/d/de/Cervolen-Gamma-menu.png/revision/latest?cb=20211009182059"
-    },
-    {
-      "id": 137,
-      "name": "Wendolen",
-      "variant": "base",
-      "file": "sprites/137-wendolen-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wendolen",
-      "sourceFileTitle": "File:Wendolen-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/4/44/Wendolen-menu.png/revision/latest?cb=20210522182741"
-    },
-    {
-      "id": 137,
-      "name": "Wendolen",
-      "variant": "alpha",
-      "file": "sprites/137-wendolen-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wendolen",
-      "sourceFileTitle": "File:Wendolen-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/f/f5/Wendolen-Alpha-menu.png/revision/latest?cb=20211009182111"
-    },
-    {
-      "id": 137,
-      "name": "Wendolen",
-      "variant": "gamma",
-      "file": "sprites/137-wendolen-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wendolen",
-      "sourceFileTitle": "File:Wendolen-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/1/12/Wendolen-Gamma-menu.png/revision/latest?cb=20211009182120"
-    },
-    {
-      "id": 138,
-      "name": "Kirolen",
-      "variant": "base",
-      "file": "sprites/138-kirolen-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kirolen",
-      "sourceFileTitle": "File:Kirolen-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/3/3e/Kirolen-menu.png/revision/latest?cb=20210528170921"
-    },
-    {
-      "id": 138,
-      "name": "Kirolen",
-      "variant": "alpha",
-      "file": "sprites/138-kirolen-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kirolen",
-      "sourceFileTitle": "File:Kirolen-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/5/56/Kirolen-Alpha-menu.png/revision/latest?cb=20210609175932"
-    },
-    {
-      "id": 138,
-      "name": "Kirolen",
-      "variant": "gamma",
-      "file": "sprites/138-kirolen-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kirolen",
-      "sourceFileTitle": "File:Kirolen-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/b/b4/Kirolen-Gamma-menu.png/revision/latest?cb=20211009182144"
-    },
-    {
-      "id": 139,
-      "name": "Zepholen",
-      "variant": "base",
-      "file": "sprites/139-zepholen-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Zepholen",
-      "sourceFileTitle": "File:Zepholen-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/4/45/Zepholen-menu.png/revision/latest?cb=20210606204445"
-    },
-    {
-      "id": 139,
-      "name": "Zepholen",
-      "variant": "alpha",
-      "file": "sprites/139-zepholen-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Zepholen",
-      "sourceFileTitle": "File:Zepholen-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/3/3b/Zepholen-Alpha-menu.png/revision/latest?cb=20211009182232"
-    },
-    {
-      "id": 139,
-      "name": "Zepholen",
-      "variant": "gamma",
-      "file": "sprites/139-zepholen-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Zepholen",
-      "sourceFileTitle": "File:Zepholen-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/9/99/Zepholen-Gamma-menu.png/revision/latest?cb=20211026021013"
-    },
-    {
-      "id": 140,
-      "name": "Venolen",
-      "variant": "base",
-      "file": "sprites/140-venolen-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Venolen",
-      "sourceFileTitle": "File:Venolen-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/1/10/Venolen-menu.png/revision/latest?cb=20210611194253"
-    },
-    {
-      "id": 140,
-      "name": "Venolen",
-      "variant": "alpha",
-      "file": "sprites/140-venolen-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Venolen",
-      "sourceFileTitle": "File:Venolen-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/7/7f/Venolen-Alpha-menu.png/revision/latest?cb=20211009182331"
-    },
-    {
-      "id": 140,
-      "name": "Venolen",
-      "variant": "gamma",
-      "file": "sprites/140-venolen-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Venolen",
-      "sourceFileTitle": "File:Venolen-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/b/b3/Venolen-Gamma-menu.png/revision/latest?cb=20211009182347"
-    },
-    {
-      "id": 141,
-      "name": "Wresolen",
-      "variant": "base",
-      "file": "sprites/141-wresolen-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wresolen",
-      "sourceFileTitle": "File:Wresolen-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/4/4f/Wresolen-menu.png/revision/latest?cb=20210829002436"
-    },
-    {
-      "id": 141,
-      "name": "Wresolen",
-      "variant": "alpha",
-      "file": "sprites/141-wresolen-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wresolen",
-      "sourceFileTitle": "File:Wresolen-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/a/a9/Wresolen-Alpha-menu.png/revision/latest?cb=20211009182411"
-    },
-    {
-      "id": 141,
-      "name": "Wresolen",
-      "variant": "gamma",
-      "file": "sprites/141-wresolen-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wresolen",
-      "sourceFileTitle": "File:Wresolen-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/f/f1/Wresolen-Gamma-menu.png/revision/latest?cb=20211009182431"
-    },
-    {
-      "id": 142,
-      "name": "Buzzolen",
-      "variant": "base",
-      "file": "sprites/142-buzzolen-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Buzzolen",
-      "sourceFileTitle": "File:Buzzolen-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/f/f0/Buzzolen-menu.png/revision/latest?cb=20211009183308"
-    },
-    {
-      "id": 142,
-      "name": "Buzzolen",
-      "variant": "alpha",
-      "file": "sprites/142-buzzolen-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Buzzolen",
-      "sourceFileTitle": "File:Buzzolen-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/0/0e/Buzzolen-Alpha-menu.png/revision/latest?cb=20211009183337"
-    },
-    {
-      "id": 142,
-      "name": "Buzzolen",
-      "variant": "gamma",
-      "file": "sprites/142-buzzolen-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Buzzolen",
-      "sourceFileTitle": "File:Buzzolen-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/d/d6/Buzzolen-Gamma-menu.png/revision/latest?cb=20211009183359"
-    },
-    {
-      "id": 143,
-      "name": "Tundrolen",
-      "variant": "base",
-      "file": "sprites/143-tundrolen-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Tundrolen",
-      "sourceFileTitle": "File:Tundrolen-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/6/6f/Tundrolen-menu.png/revision/latest?cb=20211229194050"
-    },
-    {
-      "id": 143,
-      "name": "Tundrolen",
-      "variant": "alpha",
-      "file": "sprites/143-tundrolen-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Tundrolen",
-      "sourceFileTitle": "File:Tundrolen-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/d/d3/Tundrolen-Alpha-menu.png/revision/latest?cb=20211231195917"
-    },
-    {
-      "id": 143,
-      "name": "Tundrolen",
-      "variant": "gamma",
-      "file": "sprites/143-tundrolen-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Tundrolen",
-      "sourceFileTitle": "File:Tundrolen-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/8/83/Tundrolen-Gamma-menu.png/revision/latest?cb=20211229213716"
-    },
-    {
-      "id": 144,
-      "name": "Pyrolen",
-      "variant": "base",
-      "file": "sprites/144-pyrolen-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pyrolen",
-      "sourceFileTitle": "File:Pyrolen-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/5/51/Pyrolen-menu.png/revision/latest?cb=20220706023929"
-    },
-    {
-      "id": 144,
-      "name": "Pyrolen",
-      "variant": "alpha",
-      "file": "sprites/144-pyrolen-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pyrolen",
-      "sourceFileTitle": "File:Pyrolen-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/7/70/Pyrolen-Alpha-menu.png/revision/latest?cb=20220717185724"
-    },
-    {
-      "id": 144,
-      "name": "Pyrolen",
-      "variant": "gamma",
-      "file": "sprites/144-pyrolen-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pyrolen",
-      "sourceFileTitle": "File:Pyrolen-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/5/51/Pyrolen-Gamma-menu.png/revision/latest?cb=20220717185739"
-    },
-    {
-      "id": 145,
-      "name": "Hydrolen",
-      "variant": "base",
-      "file": "sprites/145-hydrolen-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Hydrolen",
-      "sourceFileTitle": "File:Hydrolen-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/6/64/Hydrolen-menu.png/revision/latest?cb=20231229025656"
-    },
-    {
-      "id": 145,
-      "name": "Hydrolen",
-      "variant": "alpha",
-      "file": "sprites/145-hydrolen-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Hydrolen",
-      "sourceFileTitle": "File:Hydrolen-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/5/5d/Hydrolen-Alpha-menu.png/revision/latest?cb=20231124233725"
-    },
-    {
-      "id": 145,
-      "name": "Hydrolen",
-      "variant": "gamma",
-      "file": "sprites/145-hydrolen-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Hydrolen",
-      "sourceFileTitle": "File:Hydrolen-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/c/c2/Hydrolen-Gamma-menu.png/revision/latest?cb=20231124233730"
-    },
-    {
-      "id": 153,
-      "name": "Copling",
-      "variant": "base",
-      "file": "sprites/153-copling-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Copling",
-      "sourceFileTitle": "File:Copling-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/8/8e/Copling-menu.png/revision/latest?cb=20210824034315"
-    },
-    {
-      "id": 153,
-      "name": "Copling",
-      "variant": "alpha",
-      "file": "sprites/153-copling-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Copling",
-      "sourceFileTitle": "File:Copling-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/8/86/Copling-Alpha-menu.png/revision/latest?cb=20211008015720"
-    },
-    {
-      "id": 153,
-      "name": "Copling",
-      "variant": "gamma",
-      "file": "sprites/153-copling-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Copling",
-      "sourceFileTitle": "File:Copling-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/4/46/Copling-Gamma-menu.png/revision/latest?cb=20211008015737"
-    },
-    {
-      "id": 154,
-      "name": "Copperage",
-      "variant": "base",
-      "file": "sprites/154-copperage-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Copperage",
-      "sourceFileTitle": "File:Copperage-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/d/d7/Copperage-menu.png/revision/latest?cb=20210824041558"
-    },
-    {
-      "id": 154,
-      "name": "Copperage",
-      "variant": "alpha",
-      "file": "sprites/154-copperage-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Copperage",
-      "sourceFileTitle": "File:Copperage-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/c/c7/Copperage-Alpha-menu.png/revision/latest?cb=20211008015748"
-    },
-    {
-      "id": 154,
-      "name": "Copperage",
-      "variant": "gamma",
-      "file": "sprites/154-copperage-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Copperage",
-      "sourceFileTitle": "File:Copperage-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/2/22/Copperage-Gamma-menu.png/revision/latest?cb=20211008015804"
-    },
-    {
-      "id": 155,
-      "name": "Oxidrake",
-      "variant": "base",
-      "file": "sprites/155-oxidrake-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Oxidrake",
-      "sourceFileTitle": "File:Oxidrake-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/8/8c/Oxidrake-menu.png/revision/latest?cb=20240116061714"
-    },
-    {
-      "id": 155,
-      "name": "Oxidrake",
-      "variant": "alpha",
-      "file": "sprites/155-oxidrake-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Oxidrake",
-      "sourceFileTitle": "File:Oxidrake-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/c/cd/Oxidrake-Alpha-menu.png/revision/latest?cb=20210824041611"
-    },
-    {
-      "id": 155,
-      "name": "Oxidrake",
-      "variant": "gamma",
-      "file": "sprites/155-oxidrake-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Oxidrake",
-      "sourceFileTitle": "File:Oxidrake-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/3/33/Oxidrake-Gamma-menu.png/revision/latest?cb=20211008015851"
-    },
-    {
-      "id": 156,
-      "name": "Spirivii",
-      "variant": "base",
-      "file": "sprites/156-spirivii-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Spirivii",
-      "sourceFileTitle": "File:Spirivii-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/a/a8/Spirivii-menu.png/revision/latest?cb=20211113023925"
-    },
-    {
-      "id": 156,
-      "name": "Spirivii",
-      "variant": "alpha",
-      "file": "sprites/156-spirivii-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Spirivii",
-      "sourceFileTitle": "File:Spirivii-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/b/bb/Spirivii-Alpha-menu.png/revision/latest?cb=20211113030707"
-    },
-    {
-      "id": 156,
-      "name": "Spirivii",
-      "variant": "gamma",
-      "file": "sprites/156-spirivii-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Spirivii",
-      "sourceFileTitle": "File:Spirivii-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/1/18/Spirivii-Gamma-menu.png/revision/latest?cb=20211113030708"
-    },
-    {
-      "id": 157,
-      "name": "Eidohusk",
-      "variant": "base",
-      "file": "sprites/157-eidohusk-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Eidohusk",
-      "sourceFileTitle": "File:Eidohusk-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/2/2b/Eidohusk-menu.png/revision/latest?cb=20211113023956"
-    },
-    {
-      "id": 157,
-      "name": "Eidohusk",
-      "variant": "alpha",
-      "file": "sprites/157-eidohusk-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Eidohusk",
-      "sourceFileTitle": "File:Eidohusk-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/2/26/Eidohusk-Alpha-menu.png/revision/latest?cb=20211113030708"
-    },
-    {
-      "id": 157,
-      "name": "Eidohusk",
-      "variant": "gamma",
-      "file": "sprites/157-eidohusk-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Eidohusk",
-      "sourceFileTitle": "File:Eidohusk-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/1/11/Eidohusk-Gamma-menu.png/revision/latest?cb=20211113030708"
-    },
-    {
-      "id": 158,
-      "name": "Harvesect",
-      "variant": "base",
-      "file": "sprites/158-harvesect-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Harvesect",
-      "sourceFileTitle": "File:Harvesect-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/6/6d/Harvesect-menu.png/revision/latest?cb=20211113024017"
-    },
-    {
-      "id": 158,
-      "name": "Harvesect",
-      "variant": "alpha",
-      "file": "sprites/158-harvesect-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Harvesect",
-      "sourceFileTitle": "File:Harvesect-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/7/78/Harvesect-Alpha-menu.png/revision/latest?cb=20211113030708"
-    },
-    {
-      "id": 158,
-      "name": "Harvesect",
-      "variant": "gamma",
-      "file": "sprites/158-harvesect-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Harvesect",
-      "sourceFileTitle": "File:Harvesect-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/b/b6/Harvesect-Gamma-menu.png/revision/latest?cb=20211113030708"
-    },
-    {
-      "id": 159,
-      "name": "Snowl",
-      "variant": "base",
-      "file": "sprites/159-snowl-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snowl",
-      "sourceFileTitle": "File:Snowl-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/d/d7/Snowl-menu.png/revision/latest?cb=20211218175521"
-    },
-    {
-      "id": 159,
-      "name": "Snowl",
-      "variant": "alpha",
-      "file": "sprites/159-snowl-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snowl",
-      "sourceFileTitle": "File:Snowl-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/f/fc/Snowl-Alpha-menu.png/revision/latest?cb=20211219224609"
-    },
-    {
-      "id": 159,
-      "name": "Snowl",
-      "variant": "gamma",
-      "file": "sprites/159-snowl-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snowl",
-      "sourceFileTitle": "File:Snowl-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/8/8b/Snowl-Gamma-menu.png/revision/latest?cb=20211219224609"
-    },
-    {
-      "id": 160,
-      "name": "Stricicle",
-      "variant": "base",
-      "file": "sprites/160-stricicle-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Stricicle",
-      "sourceFileTitle": "File:Stricicle-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/4/48/Stricicle-menu.png/revision/latest?cb=20211219224642"
-    },
-    {
-      "id": 160,
-      "name": "Stricicle",
-      "variant": "alpha",
-      "file": "sprites/160-stricicle-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Stricicle",
-      "sourceFileTitle": "File:Stricicle-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/e/ef/Stricicle-Alpha-menu.png/revision/latest?cb=20211219224609"
-    },
-    {
-      "id": 160,
-      "name": "Stricicle",
-      "variant": "gamma",
-      "file": "sprites/160-stricicle-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Stricicle",
-      "sourceFileTitle": "File:Stricicle-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/e/eb/Stricicle-Gamma-menu.png/revision/latest?cb=20211219224609"
-    },
-    {
-      "id": 161,
-      "name": "Wintrix",
-      "variant": "base",
-      "file": "sprites/161-wintrix-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wintrix",
-      "sourceFileTitle": "File:Wintrix-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/5/55/Wintrix-menu.png/revision/latest?cb=20211219224653"
-    },
-    {
-      "id": 161,
-      "name": "Wintrix",
-      "variant": "alpha",
-      "file": "sprites/161-wintrix-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wintrix",
-      "sourceFileTitle": "File:Wintrix-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/b/b4/Wintrix-Alpha-menu.png/revision/latest?cb=20211220004339"
-    },
-    {
-      "id": 161,
-      "name": "Wintrix",
-      "variant": "gamma",
-      "file": "sprites/161-wintrix-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wintrix",
-      "sourceFileTitle": "File:Wintrix-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/1/13/Wintrix-Gamma-menu.png/revision/latest?cb=20211220004352"
-    },
-    {
-      "id": 162,
-      "name": "Snagull",
-      "variant": "base",
-      "file": "sprites/162-snagull-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snagull",
-      "sourceFileTitle": "File:Snagull-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/6/6e/Snagull-menu.png/revision/latest?cb=20220326195534"
-    },
-    {
-      "id": 162,
-      "name": "Snagull",
-      "variant": "alpha",
-      "file": "sprites/162-snagull-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snagull",
-      "sourceFileTitle": "File:Snagull-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/3/32/Snagull-Alpha-menu.png/revision/latest?cb=20220404062558"
-    },
-    {
-      "id": 162,
-      "name": "Snagull",
-      "variant": "gamma",
-      "file": "sprites/162-snagull-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snagull",
-      "sourceFileTitle": "File:Snagull-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/4/4d/Snagull-Gamma-menu.png/revision/latest?cb=20220404062559"
-    },
-    {
-      "id": 163,
-      "name": "Snagulp",
-      "variant": "base",
-      "file": "sprites/163-snagulp-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snagulp",
-      "sourceFileTitle": "File:Snagulp-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/b/bf/Snagulp-menu.png/revision/latest?cb=20220327183211"
-    },
-    {
-      "id": 163,
-      "name": "Snagulp",
-      "variant": "alpha",
-      "file": "sprites/163-snagulp-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snagulp",
-      "sourceFileTitle": "File:Snagulp-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/9/98/Snagulp-Alpha-menu.png/revision/latest?cb=20220404062559"
-    },
-    {
-      "id": 163,
-      "name": "Snagulp",
-      "variant": "gamma",
-      "file": "sprites/163-snagulp-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snagulp",
-      "sourceFileTitle": "File:Snagulp-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/8/8a/Snagulp-Gamma-menu.png/revision/latest?cb=20220905091626"
-    },
-    {
-      "id": 164,
-      "name": "Snagoop",
-      "variant": "base",
-      "file": "sprites/164-snagoop-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snagoop",
-      "sourceFileTitle": "File:Snagoop-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/2/2b/Snagoop-menu.png/revision/latest?cb=20220327183031"
-    },
-    {
-      "id": 164,
-      "name": "Snagoop",
-      "variant": "alpha",
-      "file": "sprites/164-snagoop-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snagoop",
-      "sourceFileTitle": "File:Snagoop-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/f/fe/Snagoop-Alpha-menu.png/revision/latest?cb=20220728034107"
-    },
-    {
-      "id": 164,
-      "name": "Snagoop",
-      "variant": "gamma",
-      "file": "sprites/164-snagoop-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snagoop",
-      "sourceFileTitle": "File:Snagoop-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/5/5f/Snagoop-Gamma-menu.png/revision/latest?cb=20220728034107"
-    },
-    {
-      "id": 165,
-      "name": "Makame",
-      "variant": "base",
-      "file": "sprites/165-makame-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Makame",
-      "sourceFileTitle": "File:Makame-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/3/30/Makame-menu.png/revision/latest?cb=20220326213049"
-    },
-    {
-      "id": 165,
-      "name": "Makame",
-      "variant": "alpha",
-      "file": "sprites/165-makame-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Makame",
-      "sourceFileTitle": "File:Makame-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/3/32/Makame-Alpha-menu.png/revision/latest?cb=20220905093259"
-    },
-    {
-      "id": 165,
-      "name": "Makame",
-      "variant": "gamma",
-      "file": "sprites/165-makame-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Makame",
-      "sourceFileTitle": "File:Makame-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/1/19/Makame-Gamma-menu.png/revision/latest?cb=20220905093311"
-    },
-    {
-      "id": 166,
-      "name": "Makoro",
-      "variant": "base",
-      "file": "sprites/166-makoro-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Makoro",
-      "sourceFileTitle": "File:Makoro-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/0/05/Makoro-menu.png/revision/latest?cb=20220327183053"
-    },
-    {
-      "id": 166,
-      "name": "Makoro",
-      "variant": "alpha",
-      "file": "sprites/166-makoro-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Makoro",
-      "sourceFileTitle": "File:Makoro-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/4/4a/Makoro-Alpha-menu.png/revision/latest?cb=20220728034106"
-    },
-    {
-      "id": 166,
-      "name": "Makoro",
-      "variant": "gamma",
-      "file": "sprites/166-makoro-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Makoro",
-      "sourceFileTitle": "File:Makoro-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/c/cb/Makoro-Gamma-menu.png/revision/latest?cb=20220728034107"
-    },
-    {
-      "id": 167,
-      "name": "Tsukame",
-      "variant": "base",
-      "file": "sprites/167-tsukame-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Tsukame",
-      "sourceFileTitle": "File:Tsukame-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/2/28/Tsukame-menu.png/revision/latest?cb=20220327190229"
-    },
-    {
-      "id": 167,
-      "name": "Tsukame",
-      "variant": "alpha",
-      "file": "sprites/167-tsukame-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Tsukame",
-      "sourceFileTitle": "File:Tsukame-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/a/a9/Tsukame-Alpha-menu.png/revision/latest?cb=20220327193751"
-    },
-    {
-      "id": 167,
-      "name": "Tsukame",
-      "variant": "gamma",
-      "file": "sprites/167-tsukame-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Tsukame",
-      "sourceFileTitle": "File:Tsukame-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/9/98/Tsukame-Gamma-menu.png/revision/latest?cb=20220327193809"
-    },
-    {
-      "id": 168,
-      "name": "Cavenish",
-      "variant": "base",
-      "file": "sprites/168-cavenish-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cavenish",
-      "sourceFileTitle": "File:Cavenish-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/7/7d/Cavenish-menu.png/revision/latest?cb=20220326195249"
-    },
-    {
-      "id": 168,
-      "name": "Cavenish",
-      "variant": "alpha",
-      "file": "sprites/168-cavenish-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cavenish",
-      "sourceFileTitle": "File:Cavenish-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/a/a8/Cavenish-Alpha-menu.png/revision/latest?cb=20220728142303"
-    },
-    {
-      "id": 168,
-      "name": "Cavenish",
-      "variant": "gamma",
-      "file": "sprites/168-cavenish-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cavenish",
-      "sourceFileTitle": "File:Cavenish-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/b/b0/Cavenish-Gamma-menu.png/revision/latest?cb=20220728142304"
-    },
-    {
-      "id": 169,
-      "name": "Banfino",
-      "variant": "base",
-      "file": "sprites/169-banfino-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Banfino",
-      "sourceFileTitle": "File:Banfino-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/f/fa/Banfino-menu.png/revision/latest?cb=20220327183954"
-    },
-    {
-      "id": 169,
-      "name": "Banfino",
-      "variant": "alpha",
-      "file": "sprites/169-banfino-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Banfino",
-      "sourceFileTitle": "File:Banfino-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/6/6f/Banfino-Alpha-menu.png/revision/latest?cb=20220728034107"
-    },
-    {
-      "id": 169,
-      "name": "Banfino",
-      "variant": "gamma",
-      "file": "sprites/169-banfino-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Banfino",
-      "sourceFileTitle": "File:Banfino-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/4/4c/Banfino-Gamma-menu.png/revision/latest?cb=20220728034107"
-    },
-    {
-      "id": 170,
-      "name": "Kanki",
-      "variant": "base",
-      "file": "sprites/170-kanki-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kanki",
-      "sourceFileTitle": "File:Kanki-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/8/8b/Kanki-menu.png/revision/latest?cb=20220326195351"
-    },
-    {
-      "id": 170,
-      "name": "Kanki",
-      "variant": "alpha",
-      "file": "sprites/170-kanki-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kanki",
-      "sourceFileTitle": "File:Kanki-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/f/fb/Kanki-Alpha-menu.png/revision/latest?cb=20220728141230"
-    },
-    {
-      "id": 170,
-      "name": "Kanki",
-      "variant": "gamma",
-      "file": "sprites/170-kanki-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kanki",
-      "sourceFileTitle": "File:Kanki-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/3/39/Kanki-Gamma-menu.png/revision/latest?cb=20220728141230"
-    },
-    {
-      "id": 171,
-      "name": "Kanibo",
-      "variant": "base",
-      "file": "sprites/171-kanibo-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kanibo",
-      "sourceFileTitle": "File:Kanibo-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/1/17/Kanibo-menu.png/revision/latest?cb=20220327183127"
-    },
-    {
-      "id": 171,
-      "name": "Kanibo",
-      "variant": "alpha",
-      "file": "sprites/171-kanibo-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kanibo",
-      "sourceFileTitle": "File:Kanibo-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/4/4a/Kanibo-Alpha-menu.png/revision/latest?cb=20220728141229"
-    },
-    {
-      "id": 171,
-      "name": "Kanibo",
-      "variant": "gamma",
-      "file": "sprites/171-kanibo-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kanibo",
-      "sourceFileTitle": "File:Kanibo-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/1/1b/Kanibo-Gamma-menu.png/revision/latest?cb=20220728141230"
-    },
-    {
-      "id": 172,
-      "name": "Sharpod",
-      "variant": "base",
-      "file": "sprites/172-sharpod-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sharpod",
-      "sourceFileTitle": "File:Sharpod-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/1/14/Sharpod-menu.png/revision/latest?cb=20220326204912"
-    },
-    {
-      "id": 172,
-      "name": "Sharpod",
-      "variant": "alpha",
-      "file": "sprites/172-sharpod-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sharpod",
-      "sourceFileTitle": "File:Sharpod-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/4/41/Sharpod-Alpha-menu.png/revision/latest?cb=20220412063041"
-    },
-    {
-      "id": 172,
-      "name": "Sharpod",
-      "variant": "gamma",
-      "file": "sprites/172-sharpod-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sharpod",
-      "sourceFileTitle": "File:Sharpod-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/f/fa/Sharpod-Gamma-menu.png/revision/latest?cb=20220412063042"
-    },
-    {
-      "id": 173,
-      "name": "Samarine",
-      "variant": "base",
-      "file": "sprites/173-samarine-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Samarine",
-      "sourceFileTitle": "File:Samarine-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/4/40/Samarine-menu.png/revision/latest?cb=20220326195414"
-    },
-    {
-      "id": 173,
-      "name": "Samarine",
-      "variant": "alpha",
-      "file": "sprites/173-samarine-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Samarine",
-      "sourceFileTitle": "File:Samarine-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/e/e3/Samarine-Alpha-menu.png/revision/latest?cb=20220412063043"
-    },
-    {
-      "id": 173,
-      "name": "Samarine",
-      "variant": "gamma",
-      "file": "sprites/173-samarine-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Samarine",
-      "sourceFileTitle": "File:Samarine-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/a/ab/Samarine-Gamma-menu.png/revision/latest?cb=20220412063043"
-    },
-    {
-      "id": 174,
-      "name": "Lumica",
-      "variant": "base",
-      "file": "sprites/174-lumica-base.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lumica",
-      "sourceFileTitle": "File:Lumica-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/c/c9/Lumica-menu.png/revision/latest?cb=20220326195806"
-    },
-    {
-      "id": 174,
-      "name": "Lumica",
-      "variant": "alpha",
-      "file": "sprites/174-lumica-alpha.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lumica",
-      "sourceFileTitle": "File:Lumica-Alpha-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/a/a5/Lumica-Alpha-menu.png/revision/latest?cb=20220412232203"
-    },
-    {
-      "id": 174,
-      "name": "Lumica",
-      "variant": "gamma",
-      "file": "sprites/174-lumica-gamma.webp",
-      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lumica",
-      "sourceFileTitle": "File:Lumica-Gamma-menu.png",
-      "sourceImageUrl": "https://static.wikia.nocookie.net/loomian-legacy/images/6/65/Lumica-Gamma-menu.png/revision/latest?cb=20220412232204"
     }
   ],
   "missingEntries": [
     {
+      "id": 131,
+      "name": "Spreezy",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Spreezy"
+    },
+    {
+      "id": 132,
+      "name": "Pipsee",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pipsee"
+    },
+    {
+      "id": 133,
+      "name": "Dandylil",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dandylil"
+    },
+    {
+      "id": 134,
+      "name": "Whippledriff",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Whippledriff"
+    },
+    {
+      "id": 135,
+      "name": "Vari",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Vari"
+    },
+    {
+      "id": 136,
+      "name": "Cervolen",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cervolen"
+    },
+    {
+      "id": 137,
+      "name": "Wendolen",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wendolen"
+    },
+    {
+      "id": 138,
+      "name": "Kirolen",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kirolen"
+    },
+    {
+      "id": 139,
+      "name": "Zepholen",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Zepholen"
+    },
+    {
+      "id": 140,
+      "name": "Venolen",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Venolen"
+    },
+    {
+      "id": 141,
+      "name": "Wresolen",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wresolen"
+    },
+    {
+      "id": 142,
+      "name": "Buzzolen",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Buzzolen"
+    },
+    {
+      "id": 143,
+      "name": "Tundrolen",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Tundrolen"
+    },
+    {
+      "id": 144,
+      "name": "Pyrolen",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pyrolen"
+    },
+    {
+      "id": 145,
+      "name": "Hydrolen",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Hydrolen"
+    },
+    {
       "id": 146,
       "name": "UNLISTED #146",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23146"
     },
     {
       "id": 147,
       "name": "UNLISTED #147",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23147"
     },
     {
       "id": 148,
       "name": "UNLISTED #148",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23148"
     },
     {
       "id": 149,
       "name": "UNLISTED #149",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23149"
     },
     {
       "id": 150,
       "name": "UNLISTED #150",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23150"
     },
     {
       "id": 151,
       "name": "UNLISTED #151",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23151"
     },
     {
       "id": 152,
       "name": "UNLISTED #152",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23152"
+    },
+    {
+      "id": 153,
+      "name": "Copling",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Copling"
+    },
+    {
+      "id": 154,
+      "name": "Copperage",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Copperage"
+    },
+    {
+      "id": 155,
+      "name": "Oxidrake",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Oxidrake"
+    },
+    {
+      "id": 156,
+      "name": "Spirivii",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Spirivii"
+    },
+    {
+      "id": 157,
+      "name": "Eidohusk",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Eidohusk"
+    },
+    {
+      "id": 158,
+      "name": "Harvesect",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Harvesect"
+    },
+    {
+      "id": 159,
+      "name": "Snowl",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snowl"
+    },
+    {
+      "id": 160,
+      "name": "Stricicle",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Stricicle"
+    },
+    {
+      "id": 161,
+      "name": "Wintrix",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wintrix"
+    },
+    {
+      "id": 162,
+      "name": "Snagull",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snagull"
+    },
+    {
+      "id": 163,
+      "name": "Snagulp",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snagulp"
+    },
+    {
+      "id": 164,
+      "name": "Snagoop",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snagoop"
+    },
+    {
+      "id": 165,
+      "name": "Makame",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Makame"
+    },
+    {
+      "id": 166,
+      "name": "Makoro",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Makoro"
+    },
+    {
+      "id": 167,
+      "name": "Tsukame",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Tsukame"
+    },
+    {
+      "id": 168,
+      "name": "Cavenish",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cavenish"
+    },
+    {
+      "id": 169,
+      "name": "Banfino",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Banfino"
+    },
+    {
+      "id": 170,
+      "name": "Kanki",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kanki"
+    },
+    {
+      "id": 171,
+      "name": "Kanibo",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kanibo"
+    },
+    {
+      "id": 172,
+      "name": "Sharpod",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sharpod"
+    },
+    {
+      "id": 173,
+      "name": "Samarine",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Samarine"
+    },
+    {
+      "id": 174,
+      "name": "Lumica",
+      "variant": "base",
+      "reason": "No matching base image title found on individual page or standard file names",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lumica"
     },
     {
       "id": 175,
       "name": "Lumello",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lumello"
     },
     {
       "id": 176,
       "name": "Polypi",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Polypi"
     },
     {
       "id": 177,
       "name": "Laphyra",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Laphyra"
     },
     {
       "id": 178,
       "name": "Jellusa",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Jellusa"
     },
     {
       "id": 179,
       "name": "Taoshi",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Taoshi"
     },
     {
       "id": 180,
       "name": "Taoshinu",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Taoshinu"
     },
     {
       "id": 181,
       "name": "Kittone",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kittone"
     },
     {
       "id": 182,
       "name": "Lyricat",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lyricat"
     },
     {
       "id": 183,
       "name": "Boonary",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Boonary"
     },
     {
       "id": 184,
       "name": "Somata",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Somata"
     },
     {
       "id": 185,
       "name": "Clionae",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Clionae"
     },
     {
       "id": 186,
       "name": "Cinnaboo",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cinnaboo"
     },
     {
       "id": 187,
       "name": "Cinnogre",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cinnogre"
     },
     {
       "id": 188,
       "name": "Swirelle",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Swirelle"
     },
     {
       "id": 189,
       "name": "Swishy",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Swishy"
     },
     {
       "id": 190,
       "name": "Fiscarna",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Fiscarna"
     },
     {
       "id": 191,
       "name": "Bunpuff",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Bunpuff"
     },
     {
       "id": 192,
       "name": "Bunnecki",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Bunnecki"
     },
     {
       "id": 193,
       "name": "Dractus",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dractus"
     },
     {
       "id": 194,
       "name": "Frutress",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Frutress"
     },
     {
       "id": 195,
       "name": "Seedrake",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Seedrake"
     },
     {
       "id": 196,
       "name": "Volpup",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Volpup"
     },
     {
       "id": 197,
       "name": "Halvantic",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Halvantic"
     },
     {
       "id": 198,
       "name": "Impkin",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Impkin"
     },
     {
       "id": 199,
       "name": "Grimmick",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Grimmick"
     },
     {
       "id": 200,
       "name": "Imperior",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Imperior"
     },
     {
       "id": 201,
       "name": "Mistlebud",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Mistlebud"
     },
     {
       "id": 202,
       "name": "Hollibunch",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Hollibunch"
     },
     {
       "id": 203,
       "name": "Cryocub",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cryocub"
     },
     {
       "id": 204,
       "name": "Barbadger",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Barbadger"
     },
     {
       "id": 205,
       "name": "Kyeggo",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kyeggo"
     },
     {
       "id": 206,
       "name": "Doreggo",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Doreggo"
     },
     {
       "id": 207,
       "name": "Dreggodyne",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dreggodyne"
     },
     {
       "id": 208,
       "name": "Wispur",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wispur"
     },
     {
       "id": 209,
       "name": "Lampurge",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lampurge"
     },
     {
       "id": 210,
       "name": "Charonyx",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Charonyx"
     },
     {
       "id": 211,
       "name": "Smoal",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Smoal"
     },
     {
       "id": 212,
       "name": "Charkiln",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Charkiln"
     },
     {
       "id": 213,
       "name": "Billoforge",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Billoforge"
     },
     {
       "id": 214,
       "name": "Sherbot",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sherbot"
     },
     {
       "id": 215,
       "name": "Llamba",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Llamba"
     },
     {
       "id": 216,
       "name": "Choochew",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Choochew"
     },
     {
       "id": 217,
       "name": "Loomala",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Loomala"
     },
     {
       "id": 218,
       "name": "Fentern",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Fentern"
     },
     {
       "id": 219,
       "name": "Weaselin",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Weaselin"
     },
     {
       "id": 220,
       "name": "Singeel",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Singeel"
     },
     {
       "id": 221,
       "name": "Moreel",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Moreel"
     },
     {
       "id": 222,
       "name": "Crabushi",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Crabushi"
     },
     {
       "id": 223,
       "name": "Crabtana",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Crabtana"
     },
     {
       "id": 224,
       "name": "Teripod",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Teripod"
     },
     {
       "id": 225,
       "name": "Teridescent",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Teridescent"
     },
     {
       "id": 226,
       "name": "Skampi",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Skampi"
     },
     {
       "id": 227,
       "name": "Prawnsu",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Prawnsu"
     },
     {
       "id": 228,
       "name": "Shrimposte",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Shrimposte"
     },
     {
       "id": 229,
       "name": "Dokan",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dokan"
     },
     {
       "id": 230,
       "name": "Dokumori",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dokumori"
     },
     {
       "id": 231,
       "name": "Mirrami",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Mirrami"
     },
     {
       "id": 232,
       "name": "Mirraith",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Mirraith"
     },
     {
       "id": 233,
       "name": "Thawmin",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Thawmin"
     },
     {
       "id": 234,
       "name": "Leshent",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Leshent"
     },
     {
       "id": 235,
       "name": "Kayute",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kayute"
     },
     {
       "id": 236,
       "name": "Kayappa",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kayappa"
     },
     {
       "id": 237,
       "name": "Kramboss",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kramboss"
     },
     {
       "id": 238,
       "name": "Leopaw",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Leopaw"
     },
     {
       "id": 239,
       "name": "Chienta",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Chienta"
     },
     {
       "id": 240,
       "name": "Eyebrella",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Eyebrella"
     },
     {
       "id": 241,
       "name": "Parasoul",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Parasoul"
     },
     {
       "id": 242,
       "name": "Lissen",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lissen"
     },
     {
       "id": 243,
       "name": "Biwarned",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Biwarned"
     },
     {
       "id": 244,
       "name": "Lantot",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lantot"
     },
     {
       "id": 245,
       "name": "Lantorch",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lantorch"
     },
     {
       "id": 246,
       "name": "Milgoo",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Milgoo"
     },
     {
       "id": 247,
       "name": "Rancidor",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Rancidor"
     },
     {
       "id": 248,
       "name": "Nautling",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nautling"
     },
     {
       "id": 249,
       "name": "Nautillect",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nautillect"
     },
     {
       "id": 250,
       "name": "Naukout",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Naukout"
     },
     {
       "id": 251,
       "name": "Yutiny",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Yutiny"
     },
     {
       "id": 252,
       "name": "Yuteen",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Yuteen"
     },
     {
       "id": 253,
       "name": "Yutyphoon",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Yutyphoon"
     },
     {
       "id": 254,
       "name": "Venile",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Venile"
     },
     {
       "id": 255,
       "name": "Verinox",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Verinox"
     },
     {
       "id": 256,
       "name": "Verinosaur",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Verinosaur"
     },
     {
       "id": 257,
       "name": "Nymvolt",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nymvolt"
     },
     {
       "id": 258,
       "name": "Ohmbolt",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ohmbolt"
     },
     {
       "id": 259,
       "name": "Plasmoth",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Plasmoth"
     },
     {
       "id": 260,
       "name": "Cicalute",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cicalute"
     },
     {
       "id": 261,
       "name": "Violana",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Violana"
     },
     {
       "id": 262,
       "name": "Goswing",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Goswing"
     },
     {
       "id": 263,
       "name": "Ganderveil",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ganderveil"
     },
     {
       "id": 264,
       "name": "Banooh",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Banooh"
     },
     {
       "id": 265,
       "name": "Banokey",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Banokey"
     },
     {
       "id": 266,
       "name": "Spirwix",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Spirwix"
     },
     {
       "id": 267,
       "name": "Malevowax",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Malevowax"
     },
     {
       "id": 268,
       "name": "Grievestone",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Grievestone"
     },
     {
       "id": 269,
       "name": "Obelost",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Obelost"
     },
     {
       "id": 270,
       "name": "Jimby",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Jimby"
     },
     {
       "id": 271,
       "name": "Piccolio",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Piccolio"
     },
     {
       "id": 272,
       "name": "Wassel",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wassel"
     },
     {
       "id": 273,
       "name": "Borealisk",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Borealisk"
     },
     {
       "id": 274,
       "name": "Snicle",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snicle"
     },
     {
       "id": 275,
       "name": "Slivyce",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Slivyce"
     },
     {
       "id": 276,
       "name": "Nukichi",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nukichi"
     },
     {
       "id": 277,
       "name": "Dainuki",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dainuki"
     },
     {
       "id": 278,
       "name": "Terracolt",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Terracolt"
     },
     {
       "id": 279,
       "name": "Broncotta",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Broncotta"
     },
     {
       "id": 280,
       "name": "Minink",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Minink"
     },
     {
       "id": 281,
       "name": "Erspring",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Erspring"
     },
     {
       "id": 282,
       "name": "Wolkin",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wolkin"
     },
     {
       "id": 283,
       "name": "Fenreign",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Fenreign"
     },
     {
       "id": 284,
       "name": "Vermador",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Vermador"
     },
     {
       "id": 285,
       "name": "Puppear",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Puppear"
     },
     {
       "id": 286,
       "name": "Pubble",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pubble"
     },
     {
       "id": 287,
       "name": "Pompamol",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pompamol"
     },
     {
       "id": 288,
       "name": "Cubscoot",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cubscoot"
     },
     {
       "id": 289,
       "name": "Grizzol",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Grizzol"
     },
     {
       "id": 290,
       "name": "Grizurus",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Grizurus"
     },
     {
       "id": 291,
       "name": "Larvoll",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Larvoll"
     },
     {
       "id": 292,
       "name": "Helmant",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Helmant"
     },
     {
       "id": 293,
       "name": "Regaliant",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Regaliant"
     },
     {
       "id": 294,
       "name": "Spinette",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Spinette"
     },
     {
       "id": 295,
       "name": "Spinder",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Spinder"
     },
     {
       "id": 296,
       "name": "Silegant",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Silegant"
     },
     {
       "id": 297,
       "name": "Trilobit",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Trilobit"
     },
     {
       "id": 298,
       "name": "Skirmapod",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Skirmapod"
     },
     {
       "id": 299,
       "name": "Curccul",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Curccul"
     },
     {
       "id": 300,
       "name": "Culstrum",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Culstrum"
     },
     {
       "id": 301,
       "name": "Culiosaur",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Culiosaur"
     },
     {
       "id": 302,
       "name": "Esperae",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Esperae"
     },
     {
       "id": 303,
       "name": "Infaella",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Infaella"
     },
     {
       "id": 304,
       "name": "Ponite",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ponite"
     },
     {
       "id": 305,
       "name": "Krystallion",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Krystallion"
     },
     {
       "id": 306,
       "name": "Sylphairi",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sylphairi"
     },
     {
       "id": 307,
       "name": "Sylphae",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sylphae"
     },
     {
       "id": 308,
       "name": "Sylphyr",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sylphyr"
     },
     {
       "id": 309,
       "name": "Humby",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Humby"
     },
     {
       "id": 310,
       "name": "Kolipeep",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kolipeep"
     },
     {
       "id": 311,
       "name": "Cubali",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cubali"
     },
     {
       "id": 312,
       "name": "Psygris",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Psygris"
     },
     {
       "id": 313,
       "name": "Arketta",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Arketta"
     },
     {
       "id": 314,
       "name": "Brawfin",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Brawfin"
     },
     {
       "id": 315,
       "name": "Gajahra",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Gajahra"
     },
     {
       "id": 316,
       "name": "Glintera",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Glintera"
     },
     {
       "id": 317,
       "name": "Noctulite",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Noctulite"
     },
     {
       "id": 318,
       "name": "Bismyotis",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Bismyotis"
     },
     {
       "id": 319,
       "name": "Pikbug",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pikbug"
     },
     {
       "id": 320,
       "name": "Crawlley",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Crawlley"
     },
     {
       "id": 321,
       "name": "Carapede",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Carapede"
     },
     {
       "id": 322,
       "name": "Kumiro",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kumiro"
     },
     {
       "id": 323,
       "name": "Vixumi",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Vixumi"
     },
     {
       "id": 324,
       "name": "Vollops",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Vollops"
     },
     {
       "id": 325,
       "name": "Snifflin",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snifflin"
     },
     {
       "id": 326,
       "name": "Nostroll",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nostroll"
     },
     {
       "id": 327,
       "name": "Svelpup",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Svelpup"
     },
     {
       "id": 328,
       "name": "Sigleo",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sigleo"
     },
     {
       "id": 329,
       "name": "Berserus",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Berserus"
     },
     {
       "id": 330,
       "name": "Tadplode",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Tadplode"
     },
     {
       "id": 331,
       "name": "Nitroad",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nitroad"
     },
     {
       "id": 332,
       "name": "Snugguin",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snugguin"
     },
     {
       "id": 333,
       "name": "Penguard",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Penguard"
     },
     {
       "id": 334,
       "name": "Frigicrest",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Frigicrest"
     },
     {
       "id": 335,
       "name": "Plasmite",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Plasmite"
     },
     {
       "id": 336,
       "name": "Coagulex",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Coagulex"
     },
     {
       "id": 337,
       "name": "Embryx",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Embryx"
     },
     {
       "id": 338,
       "name": "Cocoonyx",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cocoonyx"
     },
     {
       "id": 339,
       "name": "Archanox",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Archanox"
     },
     {
       "id": 340,
       "name": "Koz-Moh",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Koz-Moh"
     },
     {
       "id": 341,
       "name": "Ohni-On",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ohni-On"
     },
     {
       "id": 342,
       "name": "Koz-Mech",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Koz-Mech"
     },
     {
       "id": 343,
       "name": "Navilite",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Navilite"
     },
     {
       "id": 344,
       "name": "Xenark",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Xenark"
     },
     {
       "id": 345,
       "name": "Radiarc",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Radiarc"
     },
     {
       "id": 346,
       "name": "Eagrim",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Eagrim"
     },
     {
       "id": 347,
       "name": "Fowlgur",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Fowlgur"
     },
     {
       "id": 348,
       "name": "Fulgurath",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Fulgurath"
     },
     {
       "id": 349,
       "name": "Sprigna",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sprigna"
     },
     {
       "id": 350,
       "name": "Kelpos",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kelpos"
     },
     {
       "id": 351,
       "name": "Slugoona",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Slugoona"
     },
     {
       "id": 352,
       "name": "Ignigrub",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ignigrub"
     },
     {
       "id": 353,
       "name": "Caranade",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Caranade"
     },
     {
       "id": 354,
       "name": "Stagnite",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Stagnite"
     },
     {
       "id": 355,
       "name": "Mudmelo",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Mudmelo"
     },
     {
       "id": 356,
       "name": "Chocolotl",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Chocolotl"
     },
     {
       "id": 357,
       "name": "Smorasaur",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Smorasaur"
     },
     {
       "id": 358,
       "name": "Steekey",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Steekey"
     },
     {
       "id": 359,
       "name": "Clerimel",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Clerimel"
     },
     {
       "id": 360,
       "name": "Coagulex",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Coagulex"
     },
     {
       "id": 361,
       "name": "Embryx",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Embryx"
     },
     {
       "id": 362,
       "name": "Cocoonyx",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cocoonyx"
     },
     {
       "id": 363,
       "name": "Archanox",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Archanox"
     },
     {
       "id": 364,
       "name": "Koz-Moh",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Koz-Moh"
     },
     {
       "id": 365,
       "name": "Ohni-On",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ohni-On"
     },
     {
       "id": 366,
       "name": "Koz-Mech",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Koz-Mech"
     },
     {
       "id": 367,
       "name": "Duskit",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Duskit"
     },
     {
       "id": 368,
       "name": "Ikazune",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ikazune"
     },
     {
       "id": 369,
       "name": "Protogon",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Protogon"
     },
     {
       "id": 370,
       "name": "Dakuda",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dakuda"
     },
     {
       "id": 371,
       "name": "Yamashkigal",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Yamashkigal"
     },
     {
       "id": 372,
       "name": "UNLISTED #372",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23372"
     },
     {
       "id": 373,
       "name": "Cosmeleon",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cosmeleon"
     },
     {
       "id": 374,
       "name": "Mutagon",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Mutagon"
     },
     {
       "id": 375,
       "name": "Cephalops",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cephalops"
     },
     {
       "id": 376,
       "name": "Elephage",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Elephage"
     },
     {
       "id": 377,
       "name": "Phagenaut",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Phagenaut"
     },
     {
       "id": 378,
       "name": "Glacadia",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Glacadia"
     },
     {
       "id": 379,
       "name": "Arceros",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Arceros"
     },
     {
       "id": 380,
       "name": "Novadeaus",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Novadeaus"
     },
     {
       "id": 381,
       "name": "Morphezu",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Morphezu"
     },
     {
       "id": 382,
       "name": "Behemoroth",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Behemoroth"
     },
     {
       "id": 383,
       "name": "Leviatross",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Leviatross"
     },
     {
       "id": 384,
       "name": "UNLISTED #384",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23384"
     },
     {
       "id": 385,
       "name": "Cosmiore",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cosmiore"
     },
     {
       "id": 386,
       "name": "Solnecta",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Solnecta"
     },
     {
       "id": 387,
       "name": "Nymaurae",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nymaurae"
     },
     {
       "id": 388,
       "name": "Nymesis",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nymesis"
     },
     {
       "id": 389,
       "name": "Metronette",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Metronette"
     },
     {
       "id": 390,
       "name": "Nevermare",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nevermare"
     },
     {
       "id": 391,
       "name": "Gargolem",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Gargolem"
     },
     {
       "id": 392,
       "name": "Odoyaga",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Odoyaga"
     },
     {
       "id": 393,
       "name": "Gorgamat",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Gorgamat"
     },
     {
       "id": 394,
       "name": "Wabalisc",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wabalisc"
     },
     {
       "id": 395,
       "name": "Akhalos",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Akhalos"
     },
     {
       "id": 396,
       "name": "Celesting",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Celesting"
     },
     {
       "id": 397,
       "name": "Mimask",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Mimask"
     },
     {
       "id": 398,
       "name": "Grimyuline",
       "variant": "base",
-      "reason": "No matching base image title found",
+      "reason": "No matching base image title found on individual page or standard file names",
       "wikiPage": "https://loomian-legacy.fandom.com/wiki/Grimyuline"
     }
   ]
