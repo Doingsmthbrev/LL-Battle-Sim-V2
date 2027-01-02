@@ -509,7 +509,7 @@ function renderLoadout(id){
 }
 const $=id=>document.getElementById(id);
 function typePills(x){return x.types.map(t=>`<span class="pill type-pill type-${String(t).toLowerCase()}">${t}</span>`).join("")}
-function spriteHTML(x,cls="loomian-sprite"){const id=String(x.id).padStart(3,"0"),slug=String(x.name).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");return `<img class="${cls}" src="sprites/${id}-${slug}.png" alt="${escapeAttr(x.name)}" loading="lazy" onerror="this.hidden=true">`}
+function spriteHTML(x,cls="loomian-sprite"){const id=String(x.id).padStart(3,"0"),slug=String(x.name).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,""),raw=String(x.variant||"base").toLowerCase(),variant=raw.includes("gamma")?"gamma":raw.includes("alpha")?"alpha":raw.includes("halloween")?"halloween":"base",base=`sprites/${id}-${slug}-base.webp`,src=`sprites/${id}-${slug}-${variant}.webp`;return `<img class="${cls}" src="${src}" data-base-src="${base}" alt="${escapeAttr(x.name)}" loading="lazy" onerror="if(this.src!==this.dataset.baseSrc){this.src=this.dataset.baseSrc}else{this.hidden=true}">`}
 function renderRoster(){
  let q=$("search").value.trim().toLowerCase(),t=$("typeFilter").value;
  let rows=roster.filter(x=>!x.isEmpty&&(x.name.toLowerCase().includes(q)||String(x.id).includes(q))&&(!t||x.types.includes(t))&&!chosen.includes(x.id)&&!foeTeam.some(f=>f.id===x.id)).slice(0,24);
