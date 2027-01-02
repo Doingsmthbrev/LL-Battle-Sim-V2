@@ -1,3 +1,10 @@
+## 2 January 2027 — Move descriptions and data completeness audit
+- Added 352 move descriptions: 252 matched by exact move name and type from Swoldex 2.0, plus 100 additional matches from the LoomBase community dataset.
+- Added per-move `descriptionSource` attribution and display in move details. Unverified moves are explicitly labelled instead of showing an inaccurate generic effect.
+- 101/121 Support moves now have descriptions. The remaining 20 Support and 94 non-Support descriptions are itemised in `data/MOVE_DESCRIPTION_SOURCES.md` for follow-up verification.
+- Audited other reference fields: 292/292 ability descriptions and 57/57 item effects are populated. Flagged disputed/missing move strength data without guessing.
+- Official Wiki access was blocked during this pass; community-source descriptions are attributed and are not represented as official Wiki text.
+- JavaScript syntax validation: pending. GitHub commit: pending. Render deployment: pending.
 ## 2 January 2027 — Training Arena repair and named Player Profile teams
 - Fixed Training Arena navigation lifecycle: leaving the Training Arena now cleanly ends the active training view, returns the battle panel to its normal mount, clears pending half-turn choices and preserves all completed training records.
 - Added an explicit **End Training** control with confirmation; completed training data remains saved in the selected Player Profile.
