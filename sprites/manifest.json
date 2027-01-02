@@ -1,0 +1,2407 @@
+{
+  "sourceWiki": "https://loomian-legacy.fandom.com/",
+  "retrievalMethod": "Public MediaWiki Action API; individual Loomian page and matching menu sprite queried together",
+  "totalRosterEntries": 398,
+  "downloaded": 0,
+  "missing": 398,
+  "sprites": [],
+  "missingEntries": [
+    {
+      "id": 1,
+      "name": "Embit",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Embit"
+    },
+    {
+      "id": 2,
+      "name": "Rabburn",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Rabburn"
+    },
+    {
+      "id": 3,
+      "name": "Searknight",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Searknight"
+    },
+    {
+      "id": 4,
+      "name": "Dripple",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dripple"
+    },
+    {
+      "id": 5,
+      "name": "Reptide",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Reptide"
+    },
+    {
+      "id": 6,
+      "name": "Luminami",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Luminami"
+    },
+    {
+      "id": 7,
+      "name": "Fevine",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Fevine"
+    },
+    {
+      "id": 8,
+      "name": "Felver",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Felver"
+    },
+    {
+      "id": 9,
+      "name": "Tahtab",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Tahtab"
+    },
+    {
+      "id": 10,
+      "name": "Eaglit",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Eaglit"
+    },
+    {
+      "id": 11,
+      "name": "Torprey",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Torprey"
+    },
+    {
+      "id": 12,
+      "name": "Falkyrie",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Falkyrie"
+    },
+    {
+      "id": 13,
+      "name": "Vambat",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Vambat"
+    },
+    {
+      "id": 14,
+      "name": "Dimpire",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dimpire"
+    },
+    {
+      "id": 15,
+      "name": "Vesperatu",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Vesperatu"
+    },
+    {
+      "id": 16,
+      "name": "Snocub",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snocub"
+    },
+    {
+      "id": 17,
+      "name": "Snowki",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snowki"
+    },
+    {
+      "id": 18,
+      "name": "Himbrr",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Himbrr"
+    },
+    {
+      "id": 19,
+      "name": "Weevolt",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Weevolt"
+    },
+    {
+      "id": 20,
+      "name": "Stozap",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Stozap"
+    },
+    {
+      "id": 21,
+      "name": "Zuelong",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Zuelong"
+    },
+    {
+      "id": 22,
+      "name": "Twilat",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Twilat"
+    },
+    {
+      "id": 23,
+      "name": "Umbrat",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Umbrat"
+    },
+    {
+      "id": 24,
+      "name": "Luxoar",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Luxoar"
+    },
+    {
+      "id": 25,
+      "name": "Tiklipse",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Tiklipse"
+    },
+    {
+      "id": 26,
+      "name": "Cathorn",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cathorn"
+    },
+    {
+      "id": 27,
+      "name": "Propae",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Propae"
+    },
+    {
+      "id": 28,
+      "name": "Cynamoth",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cynamoth"
+    },
+    {
+      "id": 29,
+      "name": "Sumobito",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sumobito"
+    },
+    {
+      "id": 30,
+      "name": "Twittle",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Twittle"
+    },
+    {
+      "id": 31,
+      "name": "Paratweet",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Paratweet"
+    },
+    {
+      "id": 32,
+      "name": "Avitross",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Avitross"
+    },
+    {
+      "id": 33,
+      "name": "Pyder",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pyder"
+    },
+    {
+      "id": 34,
+      "name": "Swolder",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Swolder"
+    },
+    {
+      "id": 35,
+      "name": "Antsee",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Antsee"
+    },
+    {
+      "id": 36,
+      "name": "Florant",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Florant"
+    },
+    {
+      "id": 37,
+      "name": "Grubby",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Grubby"
+    },
+    {
+      "id": 38,
+      "name": "Coonucopia",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Coonucopia"
+    },
+    {
+      "id": 39,
+      "name": "Terrafly",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Terrafly"
+    },
+    {
+      "id": 40,
+      "name": "Terraclaw",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Terraclaw"
+    },
+    {
+      "id": 41,
+      "name": "Kleptyke",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kleptyke"
+    },
+    {
+      "id": 42,
+      "name": "Ragoon",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ragoon"
+    },
+    {
+      "id": 43,
+      "name": "Babore",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Babore"
+    },
+    {
+      "id": 44,
+      "name": "Boarrok",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Boarrok"
+    },
+    {
+      "id": 45,
+      "name": "Geklow",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Geklow"
+    },
+    {
+      "id": 46,
+      "name": "Eleguana",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Eleguana"
+    },
+    {
+      "id": 47,
+      "name": "Slugling",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Slugling"
+    },
+    {
+      "id": 48,
+      "name": "Escargrow",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Escargrow"
+    },
+    {
+      "id": 49,
+      "name": "Gastroak",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Gastroak"
+    },
+    {
+      "id": 50,
+      "name": "Kabunga",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kabunga"
+    },
+    {
+      "id": 51,
+      "name": "Wiki-Wiki",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wiki-Wiki"
+    },
+    {
+      "id": 52,
+      "name": "Chartiki",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Chartiki"
+    },
+    {
+      "id": 53,
+      "name": "Waka-Laka",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Waka-Laka"
+    },
+    {
+      "id": 54,
+      "name": "Shawchi",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Shawchi"
+    },
+    {
+      "id": 55,
+      "name": "Rakrawla",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Rakrawla"
+    },
+    {
+      "id": 56,
+      "name": "Sedimars",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sedimars"
+    },
+    {
+      "id": 57,
+      "name": "Gumpod",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Gumpod"
+    },
+    {
+      "id": 58,
+      "name": "Ventacean",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ventacean"
+    },
+    {
+      "id": 59,
+      "name": "Phancub",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Phancub"
+    },
+    {
+      "id": 60,
+      "name": "Ursoul",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ursoul"
+    },
+    {
+      "id": 61,
+      "name": "Ursnac",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ursnac"
+    },
+    {
+      "id": 62,
+      "name": "Whispup",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Whispup"
+    },
+    {
+      "id": 63,
+      "name": "Revenine",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Revenine"
+    },
+    {
+      "id": 64,
+      "name": "Skilava",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Skilava"
+    },
+    {
+      "id": 65,
+      "name": "Geksplode",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Geksplode"
+    },
+    {
+      "id": 66,
+      "name": "Eruptidon",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Eruptidon"
+    },
+    {
+      "id": 67,
+      "name": "Craytal",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Craytal"
+    },
+    {
+      "id": 68,
+      "name": "Krakaloa",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Krakaloa"
+    },
+    {
+      "id": 69,
+      "name": "Volkaloa",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Volkaloa"
+    },
+    {
+      "id": 70,
+      "name": "Festifir",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Festifir"
+    },
+    {
+      "id": 71,
+      "name": "Igneol",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Igneol"
+    },
+    {
+      "id": 72,
+      "name": "Chrysite",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Chrysite"
+    },
+    {
+      "id": 73,
+      "name": "Obsidrugon",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Obsidrugon"
+    },
+    {
+      "id": 74,
+      "name": "Cafnote",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cafnote"
+    },
+    {
+      "id": 75,
+      "name": "Trumbull",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Trumbull"
+    },
+    {
+      "id": 76,
+      "name": "Mootune",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Mootune"
+    },
+    {
+      "id": 77,
+      "name": "Gobbidemic",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Gobbidemic"
+    },
+    {
+      "id": 78,
+      "name": "Icigool",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Icigool"
+    },
+    {
+      "id": 79,
+      "name": "Pyramind",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pyramind"
+    },
+    {
+      "id": 80,
+      "name": "Pharoglyph",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pharoglyph"
+    },
+    {
+      "id": 81,
+      "name": "Burroach",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Burroach"
+    },
+    {
+      "id": 82,
+      "name": "Garbantis",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Garbantis"
+    },
+    {
+      "id": 83,
+      "name": "Whimpor",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Whimpor"
+    },
+    {
+      "id": 84,
+      "name": "Stratusoar",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Stratusoar"
+    },
+    {
+      "id": 85,
+      "name": "Territi",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Territi"
+    },
+    {
+      "id": 86,
+      "name": "Dyeborg",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dyeborg"
+    },
+    {
+      "id": 87,
+      "name": "Operaptor",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Operaptor"
+    },
+    {
+      "id": 88,
+      "name": "Concredon",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Concredon"
+    },
+    {
+      "id": 89,
+      "name": "Tyrecks",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Tyrecks"
+    },
+    {
+      "id": 90,
+      "name": "Chompactor",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Chompactor"
+    },
+    {
+      "id": 91,
+      "name": "Munchweel",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Munchweel"
+    },
+    {
+      "id": 92,
+      "name": "Scorb",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Scorb"
+    },
+    {
+      "id": 93,
+      "name": "Veylens",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Veylens"
+    },
+    {
+      "id": 94,
+      "name": "Gardrone",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Gardrone"
+    },
+    {
+      "id": 95,
+      "name": "Poochrol",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Poochrol"
+    },
+    {
+      "id": 96,
+      "name": "Hunder",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Hunder"
+    },
+    {
+      "id": 97,
+      "name": "Goppie",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Goppie"
+    },
+    {
+      "id": 98,
+      "name": "Arapaigo",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Arapaigo"
+    },
+    {
+      "id": 99,
+      "name": "Pyke",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pyke"
+    },
+    {
+      "id": 100,
+      "name": "Skelic",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Skelic"
+    },
+    {
+      "id": 101,
+      "name": "Zaleo",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Zaleo"
+    },
+    {
+      "id": 102,
+      "name": "Joltooth",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Joltooth"
+    },
+    {
+      "id": 103,
+      "name": "Dobo",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dobo"
+    },
+    {
+      "id": 104,
+      "name": "Infernix",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Infernix"
+    },
+    {
+      "id": 105,
+      "name": "Kyogo",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kyogo"
+    },
+    {
+      "id": 106,
+      "name": "Dorogo",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dorogo"
+    },
+    {
+      "id": 107,
+      "name": "Wiledile",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wiledile"
+    },
+    {
+      "id": 108,
+      "name": "Mawamurk",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Mawamurk"
+    },
+    {
+      "id": 109,
+      "name": "Ampole",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ampole"
+    },
+    {
+      "id": 110,
+      "name": "Amphiton",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Amphiton"
+    },
+    {
+      "id": 111,
+      "name": "Meditoad",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Meditoad"
+    },
+    {
+      "id": 112,
+      "name": "Pwuff",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pwuff"
+    },
+    {
+      "id": 113,
+      "name": "Bloatox",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Bloatox"
+    },
+    {
+      "id": 114,
+      "name": "Barblast",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Barblast"
+    },
+    {
+      "id": 115,
+      "name": "Swimp",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Swimp"
+    },
+    {
+      "id": 116,
+      "name": "Snapr",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snapr"
+    },
+    {
+      "id": 117,
+      "name": "Garlash",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Garlash"
+    },
+    {
+      "id": 118,
+      "name": "Hydrini",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Hydrini"
+    },
+    {
+      "id": 119,
+      "name": "Bezeldew",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Bezeldew"
+    },
+    {
+      "id": 120,
+      "name": "Deludrix",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Deludrix"
+    },
+    {
+      "id": 121,
+      "name": "Ceratot",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ceratot"
+    },
+    {
+      "id": 122,
+      "name": "Trepodon",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Trepodon"
+    },
+    {
+      "id": 123,
+      "name": "Colossotrops",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Colossotrops"
+    },
+    {
+      "id": 124,
+      "name": "Cupoink",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cupoink"
+    },
+    {
+      "id": 125,
+      "name": "Hoganosh",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Hoganosh"
+    },
+    {
+      "id": 126,
+      "name": "Mochibi",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Mochibi"
+    },
+    {
+      "id": 127,
+      "name": "Totemochi",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Totemochi"
+    },
+    {
+      "id": 128,
+      "name": "Mocho",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Mocho"
+    },
+    {
+      "id": 129,
+      "name": "Gwurm",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Gwurm"
+    },
+    {
+      "id": 130,
+      "name": "Odasho",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Odasho"
+    },
+    {
+      "id": 131,
+      "name": "Spreezy",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Spreezy"
+    },
+    {
+      "id": 132,
+      "name": "Pipsee",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pipsee"
+    },
+    {
+      "id": 133,
+      "name": "Dandylil",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dandylil"
+    },
+    {
+      "id": 134,
+      "name": "Whippledriff",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Whippledriff"
+    },
+    {
+      "id": 135,
+      "name": "Vari",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Vari"
+    },
+    {
+      "id": 136,
+      "name": "Cervolen",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cervolen"
+    },
+    {
+      "id": 137,
+      "name": "Wendolen",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wendolen"
+    },
+    {
+      "id": 138,
+      "name": "Kirolen",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kirolen"
+    },
+    {
+      "id": 139,
+      "name": "Zepholen",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Zepholen"
+    },
+    {
+      "id": 140,
+      "name": "Venolen",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Venolen"
+    },
+    {
+      "id": 141,
+      "name": "Wresolen",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wresolen"
+    },
+    {
+      "id": 142,
+      "name": "Buzzolen",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Buzzolen"
+    },
+    {
+      "id": 143,
+      "name": "Tundrolen",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Tundrolen"
+    },
+    {
+      "id": 144,
+      "name": "Pyrolen",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pyrolen"
+    },
+    {
+      "id": 145,
+      "name": "Hydrolen",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Hydrolen"
+    },
+    {
+      "id": 146,
+      "name": "UNLISTED #146",
+      "reason": "Individual Loomian page not found",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23146",
+      "sourceFileTitle": "File:UNLISTED #146-menu.png"
+    },
+    {
+      "id": 147,
+      "name": "UNLISTED #147",
+      "reason": "Individual Loomian page not found",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23147",
+      "sourceFileTitle": "File:UNLISTED #147-menu.png"
+    },
+    {
+      "id": 148,
+      "name": "UNLISTED #148",
+      "reason": "Individual Loomian page not found",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23148",
+      "sourceFileTitle": "File:UNLISTED #148-menu.png"
+    },
+    {
+      "id": 149,
+      "name": "UNLISTED #149",
+      "reason": "Individual Loomian page not found",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23149",
+      "sourceFileTitle": "File:UNLISTED #149-menu.png"
+    },
+    {
+      "id": 150,
+      "name": "UNLISTED #150",
+      "reason": "Individual Loomian page not found",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23150",
+      "sourceFileTitle": "File:UNLISTED #150-menu.png"
+    },
+    {
+      "id": 151,
+      "name": "UNLISTED #151",
+      "reason": "Individual Loomian page not found",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23151",
+      "sourceFileTitle": "File:UNLISTED #151-menu.png"
+    },
+    {
+      "id": 152,
+      "name": "UNLISTED #152",
+      "reason": "Individual Loomian page not found",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23152",
+      "sourceFileTitle": "File:UNLISTED #152-menu.png"
+    },
+    {
+      "id": 153,
+      "name": "Copling",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Copling"
+    },
+    {
+      "id": 154,
+      "name": "Copperage",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Copperage"
+    },
+    {
+      "id": 155,
+      "name": "Oxidrake",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Oxidrake"
+    },
+    {
+      "id": 156,
+      "name": "Spirivii",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Spirivii"
+    },
+    {
+      "id": 157,
+      "name": "Eidohusk",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Eidohusk"
+    },
+    {
+      "id": 158,
+      "name": "Harvesect",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Harvesect"
+    },
+    {
+      "id": 159,
+      "name": "Snowl",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snowl"
+    },
+    {
+      "id": 160,
+      "name": "Stricicle",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Stricicle"
+    },
+    {
+      "id": 161,
+      "name": "Wintrix",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wintrix"
+    },
+    {
+      "id": 162,
+      "name": "Snagull",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snagull"
+    },
+    {
+      "id": 163,
+      "name": "Snagulp",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snagulp"
+    },
+    {
+      "id": 164,
+      "name": "Snagoop",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snagoop"
+    },
+    {
+      "id": 165,
+      "name": "Makame",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Makame"
+    },
+    {
+      "id": 166,
+      "name": "Makoro",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Makoro"
+    },
+    {
+      "id": 167,
+      "name": "Tsukame",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Tsukame"
+    },
+    {
+      "id": 168,
+      "name": "Cavenish",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cavenish"
+    },
+    {
+      "id": 169,
+      "name": "Banfino",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Banfino"
+    },
+    {
+      "id": 170,
+      "name": "Kanki",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kanki"
+    },
+    {
+      "id": 171,
+      "name": "Kanibo",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kanibo"
+    },
+    {
+      "id": 172,
+      "name": "Sharpod",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sharpod"
+    },
+    {
+      "id": 173,
+      "name": "Samarine",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Samarine"
+    },
+    {
+      "id": 174,
+      "name": "Lumica",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lumica"
+    },
+    {
+      "id": 175,
+      "name": "Lumello",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lumello"
+    },
+    {
+      "id": 176,
+      "name": "Polypi",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Polypi"
+    },
+    {
+      "id": 177,
+      "name": "Laphyra",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Laphyra"
+    },
+    {
+      "id": 178,
+      "name": "Jellusa",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Jellusa"
+    },
+    {
+      "id": 179,
+      "name": "Taoshi",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Taoshi"
+    },
+    {
+      "id": 180,
+      "name": "Taoshinu",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Taoshinu"
+    },
+    {
+      "id": 181,
+      "name": "Kittone",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kittone"
+    },
+    {
+      "id": 182,
+      "name": "Lyricat",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lyricat"
+    },
+    {
+      "id": 183,
+      "name": "Boonary",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Boonary"
+    },
+    {
+      "id": 184,
+      "name": "Somata",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Somata"
+    },
+    {
+      "id": 185,
+      "name": "Clionae",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Clionae"
+    },
+    {
+      "id": 186,
+      "name": "Cinnaboo",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cinnaboo"
+    },
+    {
+      "id": 187,
+      "name": "Cinnogre",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cinnogre"
+    },
+    {
+      "id": 188,
+      "name": "Swirelle",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Swirelle"
+    },
+    {
+      "id": 189,
+      "name": "Swishy",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Swishy"
+    },
+    {
+      "id": 190,
+      "name": "Fiscarna",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Fiscarna"
+    },
+    {
+      "id": 191,
+      "name": "Bunpuff",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Bunpuff"
+    },
+    {
+      "id": 192,
+      "name": "Bunnecki",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Bunnecki"
+    },
+    {
+      "id": 193,
+      "name": "Dractus",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dractus"
+    },
+    {
+      "id": 194,
+      "name": "Frutress",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Frutress"
+    },
+    {
+      "id": 195,
+      "name": "Seedrake",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Seedrake"
+    },
+    {
+      "id": 196,
+      "name": "Volpup",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Volpup"
+    },
+    {
+      "id": 197,
+      "name": "Halvantic",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Halvantic"
+    },
+    {
+      "id": 198,
+      "name": "Impkin",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Impkin"
+    },
+    {
+      "id": 199,
+      "name": "Grimmick",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Grimmick"
+    },
+    {
+      "id": 200,
+      "name": "Imperior",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Imperior"
+    },
+    {
+      "id": 201,
+      "name": "Mistlebud",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Mistlebud"
+    },
+    {
+      "id": 202,
+      "name": "Hollibunch",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Hollibunch"
+    },
+    {
+      "id": 203,
+      "name": "Cryocub",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cryocub"
+    },
+    {
+      "id": 204,
+      "name": "Barbadger",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Barbadger"
+    },
+    {
+      "id": 205,
+      "name": "Kyeggo",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kyeggo"
+    },
+    {
+      "id": 206,
+      "name": "Doreggo",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Doreggo"
+    },
+    {
+      "id": 207,
+      "name": "Dreggodyne",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dreggodyne"
+    },
+    {
+      "id": 208,
+      "name": "Wispur",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wispur"
+    },
+    {
+      "id": 209,
+      "name": "Lampurge",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lampurge"
+    },
+    {
+      "id": 210,
+      "name": "Charonyx",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Charonyx"
+    },
+    {
+      "id": 211,
+      "name": "Smoal",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Smoal"
+    },
+    {
+      "id": 212,
+      "name": "Charkiln",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Charkiln"
+    },
+    {
+      "id": 213,
+      "name": "Billoforge",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Billoforge"
+    },
+    {
+      "id": 214,
+      "name": "Sherbot",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sherbot"
+    },
+    {
+      "id": 215,
+      "name": "Llamba",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Llamba"
+    },
+    {
+      "id": 216,
+      "name": "Choochew",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Choochew"
+    },
+    {
+      "id": 217,
+      "name": "Loomala",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Loomala"
+    },
+    {
+      "id": 218,
+      "name": "Fentern",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Fentern"
+    },
+    {
+      "id": 219,
+      "name": "Weaselin",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Weaselin"
+    },
+    {
+      "id": 220,
+      "name": "Singeel",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Singeel"
+    },
+    {
+      "id": 221,
+      "name": "Moreel",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Moreel"
+    },
+    {
+      "id": 222,
+      "name": "Crabushi",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Crabushi"
+    },
+    {
+      "id": 223,
+      "name": "Crabtana",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Crabtana"
+    },
+    {
+      "id": 224,
+      "name": "Teripod",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Teripod"
+    },
+    {
+      "id": 225,
+      "name": "Teridescent",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Teridescent"
+    },
+    {
+      "id": 226,
+      "name": "Skampi",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Skampi"
+    },
+    {
+      "id": 227,
+      "name": "Prawnsu",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Prawnsu"
+    },
+    {
+      "id": 228,
+      "name": "Shrimposte",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Shrimposte"
+    },
+    {
+      "id": 229,
+      "name": "Dokan",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dokan"
+    },
+    {
+      "id": 230,
+      "name": "Dokumori",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dokumori"
+    },
+    {
+      "id": 231,
+      "name": "Mirrami",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Mirrami"
+    },
+    {
+      "id": 232,
+      "name": "Mirraith",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Mirraith"
+    },
+    {
+      "id": 233,
+      "name": "Thawmin",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Thawmin"
+    },
+    {
+      "id": 234,
+      "name": "Leshent",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Leshent"
+    },
+    {
+      "id": 235,
+      "name": "Kayute",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kayute"
+    },
+    {
+      "id": 236,
+      "name": "Kayappa",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kayappa"
+    },
+    {
+      "id": 237,
+      "name": "Kramboss",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kramboss"
+    },
+    {
+      "id": 238,
+      "name": "Leopaw",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Leopaw"
+    },
+    {
+      "id": 239,
+      "name": "Chienta",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Chienta"
+    },
+    {
+      "id": 240,
+      "name": "Eyebrella",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Eyebrella"
+    },
+    {
+      "id": 241,
+      "name": "Parasoul",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Parasoul"
+    },
+    {
+      "id": 242,
+      "name": "Lissen",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lissen"
+    },
+    {
+      "id": 243,
+      "name": "Biwarned",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Biwarned"
+    },
+    {
+      "id": 244,
+      "name": "Lantot",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lantot"
+    },
+    {
+      "id": 245,
+      "name": "Lantorch",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Lantorch"
+    },
+    {
+      "id": 246,
+      "name": "Milgoo",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Milgoo"
+    },
+    {
+      "id": 247,
+      "name": "Rancidor",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Rancidor"
+    },
+    {
+      "id": 248,
+      "name": "Nautling",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nautling"
+    },
+    {
+      "id": 249,
+      "name": "Nautillect",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nautillect"
+    },
+    {
+      "id": 250,
+      "name": "Naukout",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Naukout"
+    },
+    {
+      "id": 251,
+      "name": "Yutiny",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Yutiny"
+    },
+    {
+      "id": 252,
+      "name": "Yuteen",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Yuteen"
+    },
+    {
+      "id": 253,
+      "name": "Yutyphoon",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Yutyphoon"
+    },
+    {
+      "id": 254,
+      "name": "Venile",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Venile"
+    },
+    {
+      "id": 255,
+      "name": "Verinox",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Verinox"
+    },
+    {
+      "id": 256,
+      "name": "Verinosaur",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Verinosaur"
+    },
+    {
+      "id": 257,
+      "name": "Nymvolt",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nymvolt"
+    },
+    {
+      "id": 258,
+      "name": "Ohmbolt",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ohmbolt"
+    },
+    {
+      "id": 259,
+      "name": "Plasmoth",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Plasmoth"
+    },
+    {
+      "id": 260,
+      "name": "Cicalute",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cicalute"
+    },
+    {
+      "id": 261,
+      "name": "Violana",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Violana"
+    },
+    {
+      "id": 262,
+      "name": "Goswing",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Goswing"
+    },
+    {
+      "id": 263,
+      "name": "Ganderveil",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ganderveil"
+    },
+    {
+      "id": 264,
+      "name": "Banooh",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Banooh"
+    },
+    {
+      "id": 265,
+      "name": "Banokey",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Banokey"
+    },
+    {
+      "id": 266,
+      "name": "Spirwix",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Spirwix"
+    },
+    {
+      "id": 267,
+      "name": "Malevowax",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Malevowax"
+    },
+    {
+      "id": 268,
+      "name": "Grievestone",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Grievestone"
+    },
+    {
+      "id": 269,
+      "name": "Obelost",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Obelost"
+    },
+    {
+      "id": 270,
+      "name": "Jimby",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Jimby"
+    },
+    {
+      "id": 271,
+      "name": "Piccolio",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Piccolio"
+    },
+    {
+      "id": 272,
+      "name": "Wassel",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wassel"
+    },
+    {
+      "id": 273,
+      "name": "Borealisk",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Borealisk"
+    },
+    {
+      "id": 274,
+      "name": "Snicle",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snicle"
+    },
+    {
+      "id": 275,
+      "name": "Slivyce",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Slivyce"
+    },
+    {
+      "id": 276,
+      "name": "Nukichi",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nukichi"
+    },
+    {
+      "id": 277,
+      "name": "Dainuki",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dainuki"
+    },
+    {
+      "id": 278,
+      "name": "Terracolt",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Terracolt"
+    },
+    {
+      "id": 279,
+      "name": "Broncotta",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Broncotta"
+    },
+    {
+      "id": 280,
+      "name": "Minink",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Minink"
+    },
+    {
+      "id": 281,
+      "name": "Erspring",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Erspring"
+    },
+    {
+      "id": 282,
+      "name": "Wolkin",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wolkin"
+    },
+    {
+      "id": 283,
+      "name": "Fenreign",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Fenreign"
+    },
+    {
+      "id": 284,
+      "name": "Vermador",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Vermador"
+    },
+    {
+      "id": 285,
+      "name": "Puppear",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Puppear"
+    },
+    {
+      "id": 286,
+      "name": "Pubble",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pubble"
+    },
+    {
+      "id": 287,
+      "name": "Pompamol",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pompamol"
+    },
+    {
+      "id": 288,
+      "name": "Cubscoot",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cubscoot"
+    },
+    {
+      "id": 289,
+      "name": "Grizzol",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Grizzol"
+    },
+    {
+      "id": 290,
+      "name": "Grizurus",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Grizurus"
+    },
+    {
+      "id": 291,
+      "name": "Larvoll",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Larvoll"
+    },
+    {
+      "id": 292,
+      "name": "Helmant",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Helmant"
+    },
+    {
+      "id": 293,
+      "name": "Regaliant",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Regaliant"
+    },
+    {
+      "id": 294,
+      "name": "Spinette",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Spinette"
+    },
+    {
+      "id": 295,
+      "name": "Spinder",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Spinder"
+    },
+    {
+      "id": 296,
+      "name": "Silegant",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Silegant"
+    },
+    {
+      "id": 297,
+      "name": "Trilobit",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Trilobit"
+    },
+    {
+      "id": 298,
+      "name": "Skirmapod",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Skirmapod"
+    },
+    {
+      "id": 299,
+      "name": "Curccul",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Curccul"
+    },
+    {
+      "id": 300,
+      "name": "Culstrum",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Culstrum"
+    },
+    {
+      "id": 301,
+      "name": "Culiosaur",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Culiosaur"
+    },
+    {
+      "id": 302,
+      "name": "Esperae",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Esperae"
+    },
+    {
+      "id": 303,
+      "name": "Infaella",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Infaella"
+    },
+    {
+      "id": 304,
+      "name": "Ponite",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ponite"
+    },
+    {
+      "id": 305,
+      "name": "Krystallion",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Krystallion"
+    },
+    {
+      "id": 306,
+      "name": "Sylphairi",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sylphairi"
+    },
+    {
+      "id": 307,
+      "name": "Sylphae",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sylphae"
+    },
+    {
+      "id": 308,
+      "name": "Sylphyr",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sylphyr"
+    },
+    {
+      "id": 309,
+      "name": "Humby",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Humby"
+    },
+    {
+      "id": 310,
+      "name": "Kolipeep",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kolipeep"
+    },
+    {
+      "id": 311,
+      "name": "Cubali",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cubali"
+    },
+    {
+      "id": 312,
+      "name": "Psygris",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Psygris"
+    },
+    {
+      "id": 313,
+      "name": "Arketta",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Arketta"
+    },
+    {
+      "id": 314,
+      "name": "Brawfin",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Brawfin"
+    },
+    {
+      "id": 315,
+      "name": "Gajahra",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Gajahra"
+    },
+    {
+      "id": 316,
+      "name": "Glintera",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Glintera"
+    },
+    {
+      "id": 317,
+      "name": "Noctulite",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Noctulite"
+    },
+    {
+      "id": 318,
+      "name": "Bismyotis",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Bismyotis"
+    },
+    {
+      "id": 319,
+      "name": "Pikbug",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Pikbug"
+    },
+    {
+      "id": 320,
+      "name": "Crawlley",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Crawlley"
+    },
+    {
+      "id": 321,
+      "name": "Carapede",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Carapede"
+    },
+    {
+      "id": 322,
+      "name": "Kumiro",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kumiro"
+    },
+    {
+      "id": 323,
+      "name": "Vixumi",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Vixumi"
+    },
+    {
+      "id": 324,
+      "name": "Vollops",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Vollops"
+    },
+    {
+      "id": 325,
+      "name": "Snifflin",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snifflin"
+    },
+    {
+      "id": 326,
+      "name": "Nostroll",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nostroll"
+    },
+    {
+      "id": 327,
+      "name": "Svelpup",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Svelpup"
+    },
+    {
+      "id": 328,
+      "name": "Sigleo",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sigleo"
+    },
+    {
+      "id": 329,
+      "name": "Berserus",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Berserus"
+    },
+    {
+      "id": 330,
+      "name": "Tadplode",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Tadplode"
+    },
+    {
+      "id": 331,
+      "name": "Nitroad",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nitroad"
+    },
+    {
+      "id": 332,
+      "name": "Snugguin",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Snugguin"
+    },
+    {
+      "id": 333,
+      "name": "Penguard",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Penguard"
+    },
+    {
+      "id": 334,
+      "name": "Frigicrest",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Frigicrest"
+    },
+    {
+      "id": 335,
+      "name": "Plasmite",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Plasmite"
+    },
+    {
+      "id": 336,
+      "name": "Coagulex",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Coagulex"
+    },
+    {
+      "id": 337,
+      "name": "Embryx",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Embryx"
+    },
+    {
+      "id": 338,
+      "name": "Cocoonyx",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cocoonyx"
+    },
+    {
+      "id": 339,
+      "name": "Archanox",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Archanox"
+    },
+    {
+      "id": 340,
+      "name": "Koz-Moh",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Koz-Moh"
+    },
+    {
+      "id": 341,
+      "name": "Ohni-On",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ohni-On"
+    },
+    {
+      "id": 342,
+      "name": "Koz-Mech",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Koz-Mech"
+    },
+    {
+      "id": 343,
+      "name": "Navilite",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Navilite"
+    },
+    {
+      "id": 344,
+      "name": "Xenark",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Xenark"
+    },
+    {
+      "id": 345,
+      "name": "Radiarc",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Radiarc"
+    },
+    {
+      "id": 346,
+      "name": "Eagrim",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Eagrim"
+    },
+    {
+      "id": 347,
+      "name": "Fowlgur",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Fowlgur"
+    },
+    {
+      "id": 348,
+      "name": "Fulgurath",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Fulgurath"
+    },
+    {
+      "id": 349,
+      "name": "Sprigna",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Sprigna"
+    },
+    {
+      "id": 350,
+      "name": "Kelpos",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Kelpos"
+    },
+    {
+      "id": 351,
+      "name": "Slugoona",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Slugoona"
+    },
+    {
+      "id": 352,
+      "name": "Ignigrub",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ignigrub"
+    },
+    {
+      "id": 353,
+      "name": "Caranade",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Caranade"
+    },
+    {
+      "id": 354,
+      "name": "Stagnite",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Stagnite"
+    },
+    {
+      "id": 355,
+      "name": "Mudmelo",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Mudmelo"
+    },
+    {
+      "id": 356,
+      "name": "Chocolotl",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Chocolotl"
+    },
+    {
+      "id": 357,
+      "name": "Smorasaur",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Smorasaur"
+    },
+    {
+      "id": 358,
+      "name": "Steekey",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Steekey"
+    },
+    {
+      "id": 359,
+      "name": "Clerimel",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Clerimel"
+    },
+    {
+      "id": 360,
+      "name": "Coagulex",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Coagulex"
+    },
+    {
+      "id": 361,
+      "name": "Embryx",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Embryx"
+    },
+    {
+      "id": 362,
+      "name": "Cocoonyx",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cocoonyx"
+    },
+    {
+      "id": 363,
+      "name": "Archanox",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Archanox"
+    },
+    {
+      "id": 364,
+      "name": "Koz-Moh",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Koz-Moh"
+    },
+    {
+      "id": 365,
+      "name": "Ohni-On",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ohni-On"
+    },
+    {
+      "id": 366,
+      "name": "Koz-Mech",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Koz-Mech"
+    },
+    {
+      "id": 367,
+      "name": "Duskit",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Duskit"
+    },
+    {
+      "id": 368,
+      "name": "Ikazune",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Ikazune"
+    },
+    {
+      "id": 369,
+      "name": "Protogon",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Protogon"
+    },
+    {
+      "id": 370,
+      "name": "Dakuda",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Dakuda"
+    },
+    {
+      "id": 371,
+      "name": "Yamashkigal",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Yamashkigal"
+    },
+    {
+      "id": 372,
+      "name": "UNLISTED #372",
+      "reason": "Individual Loomian page not found",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23372",
+      "sourceFileTitle": "File:UNLISTED #372-menu.png"
+    },
+    {
+      "id": 373,
+      "name": "Cosmeleon",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cosmeleon"
+    },
+    {
+      "id": 374,
+      "name": "Mutagon",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Mutagon"
+    },
+    {
+      "id": 375,
+      "name": "Cephalops",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cephalops"
+    },
+    {
+      "id": 376,
+      "name": "Elephage",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Elephage"
+    },
+    {
+      "id": 377,
+      "name": "Phagenaut",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Phagenaut"
+    },
+    {
+      "id": 378,
+      "name": "Glacadia",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Glacadia"
+    },
+    {
+      "id": 379,
+      "name": "Arceros",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Arceros"
+    },
+    {
+      "id": 380,
+      "name": "Novadeaus",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Novadeaus"
+    },
+    {
+      "id": 381,
+      "name": "Morphezu",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Morphezu"
+    },
+    {
+      "id": 382,
+      "name": "Behemoroth",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Behemoroth"
+    },
+    {
+      "id": 383,
+      "name": "Leviatross",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Leviatross"
+    },
+    {
+      "id": 384,
+      "name": "UNLISTED #384",
+      "reason": "Individual Loomian page not found",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/UNLISTED_%23384",
+      "sourceFileTitle": "File:UNLISTED #384-menu.png"
+    },
+    {
+      "id": 385,
+      "name": "Cosmiore",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Cosmiore"
+    },
+    {
+      "id": 386,
+      "name": "Solnecta",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Solnecta"
+    },
+    {
+      "id": 387,
+      "name": "Nymaurae",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nymaurae"
+    },
+    {
+      "id": 388,
+      "name": "Nymesis",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nymesis"
+    },
+    {
+      "id": 389,
+      "name": "Metronette",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Metronette"
+    },
+    {
+      "id": 390,
+      "name": "Nevermare",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Nevermare"
+    },
+    {
+      "id": 391,
+      "name": "Gargolem",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Gargolem"
+    },
+    {
+      "id": 392,
+      "name": "Odoyaga",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Odoyaga"
+    },
+    {
+      "id": 393,
+      "name": "Gorgamat",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Gorgamat"
+    },
+    {
+      "id": 394,
+      "name": "Wabalisc",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Wabalisc"
+    },
+    {
+      "id": 395,
+      "name": "Akhalos",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Akhalos"
+    },
+    {
+      "id": 396,
+      "name": "Celesting",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Celesting"
+    },
+    {
+      "id": 397,
+      "name": "Mimask",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Mimask"
+    },
+    {
+      "id": 398,
+      "name": "Grimyuline",
+      "reason": "Unexpected image payload: image/webp",
+      "wikiPage": "https://loomian-legacy.fandom.com/wiki/Grimyuline"
+    }
+  ]
+}
