@@ -182,4 +182,4 @@ All dates are 2 January 2027 (project-local development date).
 - Repaired the Damage Calculator sprite viewer path to `../sprites/`, with PNG-first and WebP fallback. The Sprite button is inserted beside each Loomian selector, accounting for Select2-rendered controls.
 - JavaScript syntax validation passed for all inline scripts in both `index.html` and `damage-calculator/index.html`.
 - GitHub commits: `bc5d2769f2733e607202fcde6a27bef6d0f7c7a0`, `35811ec30c9d1f1aa49b37bd8f15159e16436237`, `86e612261b61157660af703a5cc79b910c7b71d7`, `f5cf2067a87183be0e8c6b3c5cad2fd1332e5d29`.
-- Render deployment status: pending verification.
+- Render frontend deployment `dep-dcsdv2h3iqcc7387fpe0` — LIVE.
