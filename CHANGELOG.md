@@ -259,3 +259,13 @@ All dates are 2 January 2027 (project-local development date).
 - JavaScript syntax validation passed for the updated inline scripts.
 - GitHub implementation commits: `3899702`, `72590f2`, `4f4f331`, `06d6e06`, `2a704df`; Soul Burst table commits: `9be898f`, `bc245bf`.
 - Render frontend deployment: `dep-dcsen53hi61s73aghlb0` — LIVE.
+
+## 2 January 2027 — Correct Loomian personality mechanics
+- Reworked Team Preview personality selection so choosing a format creates empty, correctly constrained trait slots instead of inserting arbitrary default traits.
+- Normal rallyable Loomians support: one Very positive + two regular negative traits; two regular positive + one Very negative trait; one regular positive + one regular negative; one regular positive or negative trait; or indifferent.
+- Roamers and fossils support: one regular positive + one regular negative; one regular positive or negative trait; or indifferent. Added Dakuda to the restricted species list.
+- Every trait option now identifies its affected stat and exact modifier (for example, Very Smart — +20% Ranged Attack; Frail — −10% Melee Attack).
+- Personality effects are included in the live calculated stat summary against a neutral, untrained baseline, alongside UP/TP effects. Health remains unaffected by personality.
+- Validation prevents duplicate stat targets and traits with the wrong polarity or strength. Legacy Very Nimble/Very Sluggish speed-only values are normalised to their legal pure-trait equivalents.
+- Tests passed for all five normal formats, all three restricted formats, stat calculations, option labels, invalid combinations, duplicate-stat rejection, and JavaScript syntax.
+- GitHub implementation commits: `ab27903`, `b1e9f41`, `63b1f72`. Render deployment: pending verification.
