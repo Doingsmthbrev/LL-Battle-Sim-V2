@@ -194,3 +194,13 @@ All dates are 2 January 2027 (project-local development date).
 - JavaScript syntax validation passed: 2 inline blocks in `index.html`, 10 inline blocks in `damage-calculator/index.html`.
 - GitHub commits: `3724aa41cbeb3952bf1b7d230088cf0609414edc`, `bb2763c66b1523067cb7fece1f965a743bf5404e`, `37a13fb40d502c30267a70cbd01889a991aecebe`, `bcb0b48cafb5fa9a1c1269d46d89d6492804cd43`.
 - Render deployment: pending verification.
+
+
+## 2 January 2027 — Sprite rendering corrections
+- Applied the pale-blue sprite tile treatment globally across the simulator so sprite cards for Loomians #266+ no longer inherit the dark background.
+- Team preview now renders the selected appearance stored in the loadout (Base remains the initial default). The sprite tile opens the appearance picker; choosing a successfully loaded variant updates the loadout and team preview.
+- Removed the redundant Damage Calculator sprite action. A compact sprite preview now appears automatically beside each Loomian selector and updates when the selected Loomian changes (including Select2 changes).
+- Audit found that the current GitHub repository contains **zero sprite assets for Loomians #175–265**. The range is absent from both the sprite manifest and the tracked sprite files. No archive/PDF containing that range is currently present in the repository root. These assets cannot be restored from the current repo state; the screenshot/PDF archive must be re-uploaded or made accessible before I can import them.
+- JavaScript syntax validation passed for both updated pages.
+- Commits: `2e6be771c770a1849934ffc555c0d25965217f6c`, `efb7922f4a34a27cd530144089aa6697619759ef`.
+- Render deployment status: pending verification.
