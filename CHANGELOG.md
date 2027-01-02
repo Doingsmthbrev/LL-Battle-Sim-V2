@@ -1,3 +1,9 @@
+## 2 January 2027 — Removed Team Preview menu
+- Removed the Team Selection / Team Preview container and nested side tabs completely.
+- Promoted **My Team** and **Opponent Team** to independent top-level navigation pages.
+- Preserved existing roster, loadout, opponent profile and battle-selection controls.
+- GitHub implementation commit: pending; Render deployment: pending verification.
+
 ## 2 January 2027 — Showdown-style team builder layout
 - Reworked My Team and Opponent Team entries into compact horizontal Loomian rows inspired by Pokémon Showdown.
 - Grouped sprite, identity and battle controls on the left; arranged move, ability, personality, item and calculated-stat controls in aligned columns.
