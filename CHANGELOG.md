@@ -1,3 +1,9 @@
+## 2 January 2027 — Team Preview roster visibility correction
+- Moved “Your seven-Loomian roster” above the Loomian search area so added team members are visible without scrolling past search results.
+- After adding a Loomian, Team Preview now scrolls the selected roster into view.
+- Updated the search hint to explain where selected Loomians appear.
+- Implementation commit: `6b1b5b5980e6113358806cb53a481b0cb8e9080f`. Render deployment: pending verification.
+
 ## 2 January 2027 — Opponent move editor markup correction
 - Corrected a malformed value attribute in Opponent Team's four move inputs; the input now retains the selected move and its search/Details controls render correctly.
 - Confirmed Obsidrugon is present in the species roster and now has explicit base stats instead of generic fallback values.
