@@ -1,3 +1,8 @@
+## 2 January 2027 — Simplified team workspace
+- Removed the Team Preview heading and extra framing so the workspace presents only the **My Team** and **Opponent Team** sections.
+- Retained the existing roster management, loadout editing, profile loading, battle selection and saved-team controls.
+- GitHub implementation commit: pending; Render deployment: pending verification.
+
 ## 2 January 2027 — Complete Loomian personality support
 - Replaced the single Speed-nature control in My Team and Opponent Team loadouts with a full personality-format selector and individual trait selectors.
 - Normal Loomians support: one Very positive + two negative traits; two positive + one Very negative trait; one positive + one negative; one regular trait; or Indifferent.
