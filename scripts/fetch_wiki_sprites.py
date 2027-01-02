@@ -1,84 +1,78 @@
 #!/usr/bin/env python3
-"""Collect menu sprites from individual Loomian pages on the Loomian Legacy Wiki."""
+"""Collect permitted Loomian menu sprite variants from the public wiki API."""
 import json, re, time
 from pathlib import Path
 from urllib.parse import quote
 import requests
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "data" / "loomians.json"
-OUT = ROOT / "sprites"
+DATA, OUT = ROOT / "data/loomians.json", ROOT / "sprites"
 API = "https://loomian-legacy.fandom.com/api.php"
-SESSION = requests.Session()
-SESSION.headers.update({"User-Agent": "LL-Battle-Sim-SpriteCollector/1.1 (fan simulator asset indexing; contact via repository issues)"})
+S = requests.Session()
+S.headers["User-Agent"] = "LL-Battle-Sim-SpriteCollector/2.0 (fan simulator asset indexing)"
 OUT.mkdir(parents=True, exist_ok=True)
 
-def slugify(value):
-    return re.sub(r"[^a-z0-9]+", "-", value.lower()).strip("-")
+def slug(s):
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
-def wiki_page_and_image(name):
-    file_title = f"File:{name}-menu.png"
-    response = SESSION.get(API, params={
-        "action": "query", "format": "json", "formatversion": 2,
-        "titles": f"{name}|{file_title}",
-        "prop": "info|imageinfo", "iiprop": "url"
-    }, timeout=12)
-    response.raise_for_status()
-    pages = response.json().get("query", {}).get("pages", [])
-    page = next((p for p in pages if p.get("title", "").casefold() == name.casefold()), None)
-    file_page = next((p for p in pages if p.get("title", "").casefold() == file_title.casefold()), None)
-    if not page or page.get("missing") is not None:
-        return None, file_title, "Individual Loomian page not found"
-    if not file_page or "imageinfo" not in file_page:
-        return None, file_title, "Menu sprite file not found"
-    return file_page["imageinfo"][0]["url"], file_title, None
+def image_for(title):
+    r = S.get(API, params={"action":"query","format":"json","formatversion":2,
+        "titles":"File:"+title,"prop":"imageinfo","iiprop":"url"}, timeout=20)
+    r.raise_for_status()
+    page = r.json().get("query",{}).get("pages",[{}])[0]
+    info = page.get("imageinfo")
+    return (info[0]["url"], page.get("title", "File:"+title)) if info else (None, page.get("title", "File:"+title))
+
+def save_image(url, path_without_ext):
+    r = S.get(url, timeout=30); r.raise_for_status()
+    data = r.content
+    if data.startswith(bytes.fromhex("89504e470d0a1a0a")): ext=".png"
+    elif data.startswith(bytes.fromhex("52494646")) and data[8:12] == b"WEBP": ext=".webp"
+    elif data.startswith(bytes.fromhex("474946383761")) or data.startswith(bytes.fromhex("474946383961")): ext=".gif"
+    else: raise ValueError("Unsupported image payload: "+r.headers.get("Content-Type","unknown"))
+    path = path_without_ext.with_suffix(ext)
+    path.write_bytes(data)
+    return path, ext
 
 def main():
-    loomians = json.loads(DATA.read_text(encoding="utf-8"))
-    manifest, missing = [], []
-    consecutive_api_errors = 0
-    total = len(loomians)
-    for index, row in enumerate(loomians, start=1):
-        name = row[0] if isinstance(row, list) else row.get("name")
+    roster=json.loads(DATA.read_text(encoding="utf-8"))
+    saved=[]; missing=[]; total=len(roster)
+    for i,row in enumerate(roster,1):
+        name=row[0] if isinstance(row,list) else row.get("name")
         if not name:
-            missing.append({"id": index, "name": None, "reason": "Invalid roster row"})
-            continue
-        filename = f"{index:03d}-{slugify(name)}.png"
-        target = OUT / filename
-        wiki_page = "https://loomian-legacy.fandom.com/wiki/" + quote(str(name).replace(" ", "_"))
-        try:
-            image_url, file_title, error = wiki_page_and_image(str(name))
-            consecutive_api_errors = 0
-            if error:
-                missing.append({"id": index, "name": name, "reason": error, "wikiPage": wiki_page, "sourceFileTitle": file_title})
-                print(f"[{index}/{total}] MISSING {name}: {error}", flush=True)
-                continue
-            image = SESSION.get(image_url, timeout=20)
-            image.raise_for_status()
-            if not image.content.startswith(bytes.fromhex("89504e470d0a1a0a")):
-                raise ValueError(f"Unexpected image payload: {image.headers.get('Content-Type', 'unknown')}")
-            target.write_bytes(image.content)
-            manifest.append({"id": index, "name": name, "file": f"sprites/{filename}", "wikiPage": wiki_page, "sourceFileTitle": file_title, "sourceImageUrl": image_url})
-            print(f"[{index}/{total}] downloaded {name}", flush=True)
-        except requests.RequestException as exc:
-            consecutive_api_errors += 1
-            missing.append({"id": index, "name": name, "reason": f"Request failed: {exc}", "wikiPage": wiki_page})
-            print(f"[{index}/{total}] REQUEST ERROR {name}: {exc}", flush=True)
-            if consecutive_api_errors >= 5:
-                for rest_index, rest_row in enumerate(loomians[index:], start=index + 1):
-                    rest_name = rest_row[0] if isinstance(rest_row, list) else rest_row.get("name")
-                    missing.append({"id": rest_index, "name": rest_name, "reason": "Stopped after repeated wiki connection/API failures"})
-                break
-        except Exception as exc:
-            missing.append({"id": index, "name": name, "reason": str(exc), "wikiPage": wiki_page})
-            print(f"[{index}/{total}] ERROR {name}: {exc}", flush=True)
-        time.sleep(0.2)
+            missing.append({"id":i,"reason":"Invalid roster row"}); continue
+        page="https://loomian-legacy.fandom.com/wiki/"+quote(str(name).replace(" ","_"))
+        variants=[
+            ("base",[f"{name}-menu.png",f"{name}.png"]),
+            ("alpha",[f"{name}-Alpha-menu.png",f"{name}-Alpha.png"]),
+            ("gamma",[f"{name}-Gamma-menu.png",f"{name}-Gamma.png"]),
+            ("halloween",[f"{name}-Halloween-menu.png",f"{name} (Halloween)-menu.png",f"{name}-Vampire-menu.png"])
+        ]
+        for variant,candidates in variants:
+            found=False; errors=[]
+            for title in candidates:
+                try:
+                    url,actual=image_for(title)
+                    if not url: continue
+                    path,ext=save_image(url,OUT/f"{i:03d}-{slug(name)}-{variant}")
+                    saved.append({"id":i,"name":name,"variant":variant,"file":str(path.relative_to(ROOT)),
+                        "wikiPage":page,"sourceFileTitle":actual,"sourceImageUrl":url})
+                    print(f"[{i}/{total}] {name} {variant}: saved",flush=True)
+                    found=True; break
+                except requests.RequestException as e:
+                    errors.append(str(e))
+                except Exception as e:
+                    errors.append(str(e))
+            if not found and variant=="base":
+                missing.append({"id":i,"name":name,"variant":variant,
+                    "reason":"No matching base image title found","wikiPage":page})
+        time.sleep(.12)
+    report={"sourceWiki":"https://loomian-legacy.fandom.com/","retrievalMethod":"Public MediaWiki Action API; PNG, WebP and GIF payloads retained in original format",
+        "allowedVariants":["base","alpha","gamma","halloween"],"totalRosterEntries":total,
+        "downloaded":len(saved),"missingBase":sum(1 for x in missing if x["variant"]=="base"),
+        "sprites":saved,"missingEntries":missing}
+    (OUT/"manifest.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    (OUT/"README.md").write_text("# Loomian Legacy sprites\n\nOnly Base, Alpha, Gamma and Halloween variants are collected where available. Original PNG/WebP/GIF formats are preserved. Every saved image records its individual Loomian wiki page, source file title and original image URL in manifest.json. Unavailable forms are not fabricated.\n\nLoomian Legacy artwork belongs to its respective owners, including Llama Train Studio. This is an unofficial fan simulator.\n",encoding="utf-8")
+    print(f"Finished: {len(saved)} variant images; {len(missing)} base entries missing.",flush=True)
 
-    report = {"sourceWiki": "https://loomian-legacy.fandom.com/", "retrievalMethod": "Public MediaWiki Action API; individual Loomian page and matching menu sprite queried together", "totalRosterEntries": total, "downloaded": len(manifest), "missing": len(missing), "sprites": manifest, "missingEntries": missing}
-    (OUT / "manifest.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    readme = "# Loomian Legacy Wiki sprites\n\nSprites are collected from the Loomian Legacy Fandom Wiki via its public MediaWiki API. Each manifest entry records the individual Loomian wiki page and original file URL. The collector never substitutes artwork from another source; unavailable sprites are listed in missingEntries.\n\nLoomian Legacy and its characters are the property of their respective owners, including Llama Train Studio. This is an unofficial fan simulator and does not claim ownership of the artwork.\n"
-    (OUT / "README.md").write_text(readme, encoding="utf-8")
-    print(f"Finished: {len(manifest)}/{total} sprites downloaded; {len(missing)} missing.", flush=True)
-
-if __name__ == "__main__":
-    main()
+if __name__=="__main__": main()
