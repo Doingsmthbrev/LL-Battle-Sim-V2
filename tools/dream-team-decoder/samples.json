@@ -1,0 +1,1027 @@
+{
+  "version": 1,
+  "updated": "2027-01-02",
+  "notes": "Public research samples only. Codes are retained exactly as published; no decoded content is claimed.",
+  "samples": [
+    {
+      "label": "Drudge",
+      "code": "RcVmmu2l2MIUtP8KPARRBIrhiBnKn",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Mixed Drudge",
+      "code": "20JmuffoOXZABY/DfS9SK0qUCzO2w",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Speciality Attacker",
+      "code": "uQazcSK+nEg5N9YzTmRwB6TdTjNJ",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Brawn Boost",
+      "code": "C48MAiB0fvfxhh+Sc5lsPKTMDFoKAJdK",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Magnify",
+      "code": "ES9BdNMUIcz413gPJg6eWq3gPpAWwyOO",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Specialty Attacker",
+      "code": "mSA52WaRZe6uBUZNqcGe5uglMUJFW0qC",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Utility Monkey",
+      "code": "aBu/qo4X0IDerhDJHD2sWNBBE7crwJC",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Specialty Attacker",
+      "code": "SNx6R017cSBwCACFBZMTZcZCgG8xw2A",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Brawn Boost",
+      "code": "nlB5AueSHn5Z85cGkeQr9IWH79rjIIC",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Toxic Spines",
+      "code": "yO5PlB+7oncxFVntqS5Dk+kOFvjtqpaD",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Bulk Up",
+      "code": "Boob2wPcuXHqbhBdZ9syYty626pC",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Bulky Attacker",
+      "code": "4qyodDAlWPBNRoWjy7kWKiAccyy3djRB1",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "The Motivator",
+      "code": "AMnXS4aW0xnBKlUeWJVzV5R1yeO3wVH0b",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Specialty Gloves",
+      "code": "oJO/E+LbkBmKbiqRVpoUjfBArQRFsPdN",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Specialty Boots",
+      "code": "CM8SuUBAUmS7r3pJWh2m7//BZoB",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Magnify",
+      "code": "QSo2PHOIiv4BnVWg24ulB6VY4e+Exy7M",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Vigorous",
+      "code": "S5lqjMKowYBvrT4LLmqQZO+8I1lu8hB",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Defensive Utility",
+      "code": "JTBy0SPdwYQB3PW9RcO9HrkAyeSP+",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Speedy Utility",
+      "code": "YN4ohrB2y61RsD0l8kA+K8MupsTrXUD",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Utility SB",
+      "code": "3SB38QBfKGT+RuHTNVkof9rPKwYftGvA",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Specialty Gloves",
+      "code": "pBEFaCKhSbBzPagvyCrFOfj0duLG1C6B",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Brawn Boost",
+      "code": "besMs1PdRUO8UA+Bzr5tUUiSjEAoygfP",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Magnify",
+      "code": "cKSVdepsbmoXrBUBowJ0Wjf8/WxGLQbiB",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Defensive Utility",
+      "code": "DMdO9gflLRi5z9BVEG7tgsp/dBmw+xGsEDD",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Specialty Goggles",
+      "code": "viYrauBJD3y8Ag+dGTpzO2pSrKHXDf4gm",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Mixed Defensive",
+      "code": "Ea7BmjP0p+zsdJe7pbUauZgB+KtTV/0OG",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Ranged Defensive",
+      "code": "CdHUMbBehtOeUMrqvCF7yKPfYEoXsltP",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Frail Armor",
+      "code": "LXdEjTmJjBCR6ylxEAKCM8rFkOvJ",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Vigorous",
+      "code": "TSFBw8oZ9k8oDTEcOQ1DLlgYJPaO",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Defensive Pivot",
+      "code": "X3jRFBBhpG8NMqaXz3X04opW0IlifWzvQDsH",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Specialty Attacker",
+      "code": "VKL/nHbcPhTBgPI9W8BCWh8d0AaqV",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Defensive Utility",
+      "code": "IqrhnPOQIZJCxXN/ZXBS2GRXby175VhI",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Mixed Attacker",
+      "code": "93B67mYRSb717Jq+jlqTZj4Q4Z5I",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Glass Cannon",
+      "code": "RUqY8YrAxf7juAPkwInzBt8YC2WsUDhL",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Sponge",
+      "code": "fgMOnx3L3BwVMzaSBxDn2HlQSmKHPYbC",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Spine Break",
+      "code": "MFt3I1odsKTBVZsuRmBsTi15dfjtHLKP",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Scapegoat + Dodge",
+      "code": "1XH+Zz6CBcG6a2Kc9B9v/kgqYibbb+brM",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Specialty Goggles",
+      "code": "wSL7gLGCybmJ6gHnNvBPrwveZTEjRZ9L",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Mixed",
+      "code": "oq2BWouGUBOFEXUbEWTvkxIKandEikD",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Ranged Defensive Pivot",
+      "code": "Y5ulh/Bz3sRMm9TlxSOPgm2xy0r8LoA",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Mixed Defensive Pivot",
+      "code": "XXxKvwBPw/CTholkUMvscBDa6P8UHJHK",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Fast Bulky Pivot",
+      "code": "WFBtea3oKgDmUJP2xTRAWMYjs6LnU2zF",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Magnify",
+      "code": "LuA115oaEBY21TfHaxNOTUH0yw4nNz9G",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Magnify",
+      "code": "yOqt1BC2VQ+6ZaanpbTfLHibIgEieveK",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Magnify",
+      "code": "YCB0o/BoSqACO9IzDgRAZ7yXc5rHdTC",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Magnify",
+      "code": "n2BSh5WFZ0g6P8AeCUkGhw2+in7OM6qO",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Ranged Defensive",
+      "code": "XKppi3BQI57yoLJ36BU4PzF5tvEdSBD",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Slightly Offensive",
+      "code": "H0kD0kIIGIRBJ4AlCKT4hpP0FLtnyZC",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Defensive Base",
+      "code": "0PHcMF9iTbVZ1zhV+x7TBLiYkQwz5n0/9",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "HO Counter-Lead",
+      "code": "JWm0o0ug0zdBTcySigcxlXwX5vSz7tB",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Melee Specialist",
+      "code": "RPDN1XpIXnjUtB4xeiNoByfAuSPTT2D",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Bulky Attacker",
+      "code": "GUBjWFG6EI58PR+l/RxW2TXX4Fc4W4AYs",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Clutch Plushie",
+      "code": "ngBOQUM87jrULto6Kd911CTruTb8w/+hcdC",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Ranged Defensive",
+      "code": "G1BJ7rZqRmBB44tXQsDsMW9xscGGz2Wf+sB",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Power Cuffs",
+      "code": "/BA/20SoMecUQC0ujurf/24XOrENluF4Q",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Peace of Mind",
+      "code": "BQ939aGhFDTUfxBcvJxbwDkNvk77XYC",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Fast Utility",
+      "code": "X88KIqBzYpIUrvffNrUY3AXX6fYc1qB",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Bulk Up",
+      "code": "8BSrbxpYVLfRf3dS6ir8hIgvl8LiVOD",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Specialty Gloves",
+      "code": "IAm0sxFwnczYfhWPgNBT0nuGTChujQB",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Specialty Boots",
+      "code": "mTSni8q50LxOBxejgJ9/L32Vme2yxFA",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Specialty Boots",
+      "code": "KkXZv5B3vf1pQj/Q7i9bneozWkxzrIA",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Ranged Defensive",
+      "code": "O7eiDgbDVzKtB1jOFyt9cD5zwz9GVsA",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Bulky Offensive",
+      "code": "So2SLWubigBgDjOIz49Nfum4RDUJDrjH",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Bane Of Haste Abuser",
+      "code": "XpBW/TByXcl+hpPLLjqu0F9tQTn6d69EP",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Bane Of Haste Abuser",
+      "code": "VTMKv1lempLaUOB5TcBF7Eeh+brlWac9jl4N",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Bane Of Haste Abuser",
+      "code": "fC+IlVaOqBe4PmMseqw0FNRHfC1eSQD",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Power Cuffs",
+      "code": "lHHvgv8BeqpTcf1FUq1ss+j5TZzAk0XC",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Gambolen",
+      "code": "+9Zz6IQKsxszbnc32BK9nWTMGXh5Ky5G",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Gambolen",
+      "code": "h44jBJSTjbVWSqE4P5tWolRwMYC3Dd3K",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Gambolen",
+      "code": "LY5ccRbj9BP0R3ebyyc6BdhuXq1kThtP",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Magnify",
+      "code": "A3f16z0lq8IBQpYyh3BqFv7BJ1rckKC",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Magnify",
+      "code": "n1BN/pQ8gpOJzRreFZW8NcilGHqJ",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Melee",
+      "code": "GYB7ujA4x/VhhAvLFSzssRruSa3mA/D",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Suicide Lead",
+      "code": "qCvvEB+iwc8pCBc7lqVwW0SvQcaDSi6xD",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Ranged Defensive",
+      "code": "YV6S75B6kpRme1Nw0s3fv9ufe0B9ZNRP",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Melee Defensive",
+      "code": "pUyf4UIz1iBhibhVtx7wdhG60rZzn98M",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Hotfoot",
+      "code": "XCGPX7B902G4xhA67/GQvPONBA2D7OA",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Wallbreaker",
+      "code": "5ek9yhfPqeXBeCHgClFAHYtY6Myxh5C",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Wallbreaker",
+      "code": "lfZD8ahBrQuwzzRj6DiZeQ9g/GaqiPfC",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Wallbreaker",
+      "code": "Z2nudQGBilUvdQSkOKnJ8cHWrlnCXcXse",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Wallbreaker",
+      "code": "6VRBzLNGgBfV+t5LqkYU3n4lh1F/LPCF",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Specialty Gloves",
+      "code": "kZXDW+lMyLT+olBCJp8MDkC4BbLNJ",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Brawn Boost",
+      "code": "TAsBvmdSNTDIK/PP3/IMo3XoZf7Rv",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Specialty Gloves",
+      "code": "pGbnJAIPyTBt0q/G2srUBAC0ojc9BSA",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Melee Defensive-Soulburst",
+      "code": "qg0rXjRF2WoG+BqE5muRZMKjylgCyrIJ",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Melee Defensive",
+      "code": "QorHnoKFgi8tSUE59mhiB5SWC2AiQ+tN",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Wallbreaker",
+      "code": "Bpb6yYBOA4FjyUBrBVt104XW+7WS74+41",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Wildfire",
+      "code": "RcBgFukKFfxTe4iA0yFPB9vwWq49kdB",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Peace of Mind",
+      "code": "VbXZI1uVamWRh91yOmBy0wbrH6OtB0A28",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Offensive",
+      "code": "UPB42eaY/y8CIp12UsasYjOVPI0L0",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Repugnant",
+      "code": "5OQTckJ32e1BGQXXDqxvhRdyqjwamUxM",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Melee Defensive Pivot",
+      "code": "V9V1+XB346l8OwTXgdBdteDQaxDM93DB",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Restrictive Armor",
+      "code": "BDxjQj8K3YgDcIBvGTr/gFUiICF2FWnI",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Restrictive Shield",
+      "code": "msmPLYHbDYWHBbR9z4mGfj5KtHNEgZBP",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Restrictive Shield",
+      "code": "mqsN82xR6i5HB0EJZ0x+k6sEQo0HofcMl",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Restrictive Shield",
+      "code": "u2ygYySQmNz4KQDyfRBGBuYNRrNfqSgI",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Barbs",
+      "code": "VXN7PIopLL/xjzwGuUBE7W6ecZgyE5B",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Bulky Pivot",
+      "code": "DeX9/kzQWoYPI7BIA7LE5xKHzoArAUA",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Peace of Mind",
+      "code": "mlZ6EzTiln77B//RGv66U1OJujNzHwA",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Power Cuffs",
+      "code": "5zS6oEqkTKdB6BFVGUiMPhEDaxpF6/C",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Facade",
+      "code": "IQCmTLpl94stjiWFrzBqIs/Rqx2q4",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Offensive",
+      "code": "i60sYUJ4elnOngjfdBvinhHSKatMmUaF",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Specialty Goggles",
+      "code": "Lki/TeqmZBzX4RMZfSeG/hTCz7mmtUA",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Bulky Offensive",
+      "code": "pjCrF0/D8PBmTnctd7hJdcyy/FeO8zA",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Rev Up",
+      "code": "ZHxkTTnBsgxjRl6o9TYF1Aq6Z1ev4m/J",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Specialization",
+      "code": "JV0c+A/9WbiBoGNitdojUhbzy",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Defensive",
+      "code": "WXB+VYGy/RydGeTck/Y0pwp5SbPDb9B",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Shadowbox",
+      "code": "Jl0hPL9w9umBrVqwxpGQ11bhW39X9",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Specialty Attacker",
+      "code": "yetakBVTlEuy0NMkjv83wUlsKOXP",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Peace of Mind",
+      "code": "K0eOQUBjB/MWDUW7Mjb4jpDvNy2UYKC",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Tamp",
+      "code": "+63UbNx20souDycocBTgTZxAI4AgXLzK",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Peace of Mind",
+      "code": "pDUgEUDDHqB3jpSRl2LJlY8FmxRINnuNrcC",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Melee Wall with Barbs",
+      "code": "fQ/xJEfULB3rk1zGVh6B6vjn6R/fCsD",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Melee Wall with Barbs",
+      "code": "sthOGMilyvnl8IUYKXFLBB7nPWy5p5B",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Bulky Offense",
+      "code": "cH8ODWVPcrTgNBR8jW/vV6K65C+RG+2agrB",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Overcharged",
+      "code": "FYPzMAHj+7zBofmu/LwcGy5JHL86ofA",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Malware",
+      "code": "LScFkZpbnBOFPd2ilmnJ/hGyXYkyyqeH",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Malware",
+      "code": "sruGFbHLwbCvT1YU9rHeBE7gmLC+rJA",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Defensive Sap Planter",
+      "code": "KkbT4iBifo5RO2TDGsb5VkDic7OfQCIivVA",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Specialty Goggles",
+      "code": "0G2NPXSKn/ZjTC2lE6MJB+Vf3Ho9ACC",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Power Cuffs",
+      "code": "BgKwYEt/+Xhs3xBQ8dWKtkFXeodbp2C",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Ranged Wall",
+      "code": "zcluWsORP71KHHeUXAK3Bv+ZYvPNOl8J",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Defensive",
+      "code": "8BmWJaG/XBe4kJsYgkOvz0et4IledjC",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Smartwing",
+      "code": "3dSm/tB02pR+GpKB7BNyMKEkuEe3vE8N",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Cleverwing",
+      "code": "HZi6v1InlLCB5ypODVNfhSwcwinkV8MF",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Restrictive Shield",
+      "code": "TZEBYWDpH5dI8g4vmhXbNE5zP+FpYaD",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Drudge Sear",
+      "code": "Y0iW8qBVnSeilkZMs8QP8LrbNYaXlNdN",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Thunderstorm Abuser",
+      "code": "YVFFzyBu9kdILMLVQWnxWmzxg82Af/8A",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Drudge",
+      "code": "kMwQongCN0wbwZBTQylsIJl/bPMC",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Drudge Cleaner",
+      "code": "+/lEMj2yUyI6wSPS9B2ABzxPifC0osB",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Offensive Utility",
+      "code": "ek1YjTMOVz8KECaDPoOuBcQeDO7mXskG",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Specialty Goggles",
+      "code": "qAvbUdIdj9oWwB559k1IsXHNtL8BMGmB",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Barbs",
+      "code": "rXCYA760ruBDGlp5pjlb3r10FLbUVrD",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Barbs",
+      "code": "qN68sg64LJx1hB5RnrXtbMkR7VRmGaC",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Bulky Hazard Setter",
+      "code": "/BaxwLFQYnfe/cZRpzAFM0IzPtX8K6C",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Specialty Goggles",
+      "code": "kVFHJS07EDRGeLBPI5uZp2E9ELq77ZxP",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Peace of Mind",
+      "code": "LstTH+EnTBi72BPArSoUg+b5FD+rpEn12",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Revenge Killer",
+      "code": "DLZliutepca4edBKJqg0eSX7Qp2gJoD",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Specialty Boots",
+      "code": "KKzemmB5UIOPGPs7wpAzwcvGUsF4DT0J",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Specialty Gloves",
+      "code": "XxI2EvBVW1dyBycR91naUiCGzs+Ly3hJ",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Bulky Pivoter",
+      "code": "bLEzHttLfqvcaXcB1y9j7mMQqBg/6aB",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Melee Attacker",
+      "code": "Qm54MFsIF7jGpaEa4rVKBjlM9GTYM4oL",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Melee Attacker",
+      "code": "61p6SKKMaBoVbHSCZu++6d9qJH3GQemH",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Slow Pivot",
+      "code": "Crgq6ABePpkj5qDSERHtrL6VP1TwIhfG",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Slow Pivot",
+      "code": "75CwWunBTayGfXrpKOta/K3c3vvv1gB",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Bulky Attacker",
+      "code": "JxVERishUCBBmhJv9n7fnkpy2tUa0WguO",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Wallbreaker",
+      "code": "ZicY+l1BuPhh/LZ9IRwKtMsr4oJlf+C",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Defensive Pivot",
+      "code": "c9NrW4cIDrekZBQixFVKTfE20cqJ3YD",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Ranged Defensive",
+      "code": "LQClBrFtRB7x72/eG/kyVMEDzmpRBvjO",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Melee Wall",
+      "code": "gRS/7etjzmAB7wHBMDWGuLV4QsTWyw3xihA",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Ranged Defensive",
+      "code": "wjvzAbHMqQ1aHND91KBhibJq0gpbyzUOC",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Ranged Defensive",
+      "code": "Q1JkHoKe03Tqicn8CQaiBhCcJFa1k1A",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Ranged Defensive",
+      "code": "i+t3+XskdqbKLjntAB2vkYle8FqRivrJ",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Ranged Defensive",
+      "code": "SuBGuc5ETwB2Jit0o9hBL5rYmaH5AIA",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Ranged Defensive",
+      "code": "SIU6wkQXMzBrwVbd/HK2Pd2w4hf/ZbA",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Offensive",
+      "code": "/BEt8JcVxil26uCUyPOIC70x/eiuhygbb",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Mycotic",
+      "code": "kfEl+ght5OZynLBXOvJj8MqO++vW/E5F",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Utility",
+      "code": "/BRxM6A5PqmQxNTXztIn2CoOHjV159Jy4",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Utility",
+      "code": "bQm1xeZxQgrHc/7BJbCvDHjTDa/Ws",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Utility",
+      "code": "OvKwoTzaH8bmB1dbvUDv9VlQLiygd",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Utilitrix",
+      "code": "wNqF/N/5OkgmLFrZkMBOUNJM/wTIfE1sf",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Specialty Goggles",
+      "code": "1k1a9k4fM6Hwq1fQWBj1K0iN01NI/6Fpy",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Utilitrix",
+      "code": "4DBgBd+P+bBoAge3O5KOBYaCK4+ST4j3V",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Locked into 1 move beast",
+      "code": "qKuMMxCIjm+/5BXKLKXEnWMz3RywyDCH",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Mixed",
+      "code": "HlTsGuwqqCRB8muCyvSV81ocM2AbDtA",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "Specialty Goggles",
+      "code": "N4PPMdZ5bmrNMOTzjhB+ieTi1vGgfihO",
+      "kind": "individual-set",
+      "source": "Ephraibe/Speed-Creep-Calculator: scripts/data/FreeSetsRaw.txt"
+    },
+    {
+      "label": "More High Ladder Ranking (1480+)",
+      "code": "MbrDCgPZxhRlLgRDtCBdAmX8SvnqswWsXtMiAapc9VhK1kBmPFDhkno0xUV29tEi5tIrmu6SbzeMU89qyzqzWuwSwvnAS8miD25ES5GeNA4d2T6r6imaEugNBnjS0pyIFJuYhWt5lW4SQwMtBcGgqAhLxW4vzni3f8xdFdvU4VxXJJxj6L7LvnSKKWu+1MGc78wtz4A",
+      "kind": "full-team",
+      "source": "Kilson YouTube description: https://www.youtube.com/watch?v=ThdiNAoY4hU"
+    },
+    {
+      "label": "Top 25 Tryhard Ranked Climb",
+      "code": "8BfSuQ/H/MPfmtrMaU2yFdqlK9/YcvfFbXwpxE1wVfsqwuq5Ww66Ev06vRZ6vPUAQ8gD0Eer1lITdjsNxR/nzqoR1W4pDUbZw5hEUJwZwbJqCumEdNll/JAcefKskEMClPhFPoy+A+boxdrSg7i+avYvGPxLjMleNTrUH4ZaBf8wANOe/xVvcdMsuNbpaS/Ud",
+      "kind": "full-team",
+      "source": "Kilson YouTube description: https://www.youtube.com/watch?v=4fsl74OuDB4"
+    },
+    {
+      "label": "Parasoul Team",
+      "code": "Fk3NFGYOz0/BM8G56eerL1qKe/NJKWumokoP7TO9PTzZJZbwo2j+lt5yZM0+zwUrO3Gw+lTsv2B0W6M9uhV8o0dKtsWHEJvSsQj0+RMsOKzc3X5tpkWDcYpcN0tNWzeo7kOBT41snqF5JQyg5nxsXuvJZcnh4/g1RR+uiWN/vH8fXOTRvLDkfwD",
+      "kind": "full-team",
+      "source": "Kilson YouTube description: https://www.youtube.com/watch?v=mmW_VfA-_3E"
+    },
+    {
+      "label": "Slivyce showcase set",
+      "code": "BV9vewjAhzj1kjBcMt98w62b9HD51wipQ",
+      "kind": "individual-set",
+      "source": "Speedersonicv YouTube description: https://www.youtube.com/watch?v=KfMPa4msEBc"
+    }
+  ]
+}
