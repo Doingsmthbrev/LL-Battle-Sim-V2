@@ -1,3 +1,10 @@
+## 2 January 2027 — Frontend startup repair
+- Fixed a stale event-handler binding to the removed `useProfile` control in `index.html`.
+- The missing element caused a runtime exception during script initialization, preventing later UI/data initialization. The binding is now conditional, so the removed control no longer blocks startup.
+- Updated the visible **Update Log → Development Changelog** with this repair.
+- JavaScript syntax validation: passed. Browser interaction/data verification: pending deployment.
+- GitHub commit: pending; Render deployment: pending.
+
 ## 2 January 2027 — Clean Incognito cloud-backup API rebuild
 - Created a separate Render Node.js web service, `ll-battle-sim-backup-api-v2`, from the canonical repository on `main` in Singapore, with `/healthz` health checks.
 - Isolated the new cloud backup at `backups/incognito-cloud-v1.json`; the previous backup file is not read, imported, overwritten or deleted.
