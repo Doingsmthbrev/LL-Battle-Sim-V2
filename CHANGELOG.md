@@ -1,3 +1,9 @@
+## 2 January 2027 — Showdown-style team builder layout
+- Reworked My Team and Opponent Team entries into compact horizontal Loomian rows inspired by Pokémon Showdown.
+- Grouped sprite, identity and battle controls on the left; arranged move, ability, personality, item and calculated-stat controls in aligned columns.
+- Added responsive stacking for narrow screens while retaining existing loadout and battle logic.
+- GitHub implementation commit: pending; Render deployment: pending verification.
+
 ## 2 January 2027 — Simplified team workspace
 - Removed the Team Preview heading and extra framing so the workspace presents only the **My Team** and **Opponent Team** sections.
 - Retained the existing roster management, loadout editing, profile loading, battle selection and saved-team controls.
