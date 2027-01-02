@@ -1,3 +1,9 @@
+## 2 January 2027 — Loomian Legacy Team Builder
+- Added a Pokémon Showdown-inspired team-management workflow to My Team: create, select, rename, duplicate, delete and save teams.
+- Selecting a saved team loads its seven Loomian slots, loadouts, lead and battle picks into the existing editor.
+- Retained Loomian-specific move, ability, personality, item, UP/TP and sprite controls.
+- GitHub implementation commit: pending; Render deployment: pending verification.
+
 ## 2 January 2027 — Restored Team Preview navigation
 - Restored one top-level **Team Preview** menu containing exactly two subtabs: **My Team** and **Opponent Team**.
 - Removed the independent My Team and Opponent Team navigation buttons.
